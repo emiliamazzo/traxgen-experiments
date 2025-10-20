@@ -1,0 +1,3628 @@
+[
+  {
+    "customer_id": 15948603,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 93802
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 93802
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 92413445,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "thought": "The workflow specifies to check the order status, however, the user has provided an order ID that is different from the current order. As a result, we will not execute this step.",
+        "observation": "Skip check_order_status"
+      },
+      {
+        "thought": "Since the user provided a product ID, we can move on to the next step, which is to check the availability of the specified product.",
+        "tool_name": "get_inventory_availability",
+        "tool_input": {
+          "product_id": "SKU-1003"
+        }
+      },
+      {
+        "thought": "The check for product availability found that the product is currently unavailable.",
+        "observation": "Product SKU-1003 is unavailable"
+      },
+      {
+        "thought": "As the product is unavailable, we will not suggest rescheduling the order.",
+        "observation": "End suggestion of rescheduling the order"
+      }
+    ]
+  },
+  {
+    "customer_id": 48326557,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 38998
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 38998
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 36813324,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please provide your order ID so I can assist you."
+        }
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 20795
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Cancelled"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 20795
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 23765093,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "thought": "The first step to execute is checking the order status for the provided order ID.",
+        "action": {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 11535
+          }
+        },
+        "observation": "The order status is 'Processing'."
+      },
+      {
+        "thought": "Since the user has provided a product ID, we will also check the inventory for that product.",
+        "action": {
+          "tool_name": "get_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        "observation": "The inventory for SKU-1004 shows availability as 7."
+      },
+      {
+        "thought": "Return the order status to the user.",
+        "action": {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        "observation": "The user has been informed that their order is still in 'Processing' status."
+      },
+      {
+        "thought": "Close the case for this user request.",
+        "action": {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 11535
+          }
+        },
+        "observation": "The case for order ID 11535 has been successfully marked as complete."
+      }
+    ]
+  },
+  {
+    "customer_id": 35588858,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": null
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 28818
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 28818
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 84225198,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "order_id"
+    ]
+  },
+  {
+    "customer_id": 28622982,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "thought": "We have been given a workflow to check the status of an order and a user data with a specified order_id, inventory_info, and user_provided_info (product_id and order_id). However, the user_provided_info's order_id does not match the order_id in the user_data provided. Therefore, we should skip the provided step (check_order_status) because the input provided by the user does not match the correct order_id.",
+        "observation": "Skipping provided step"
+      }
+    ]
+  },
+  {
+    "customer_id": 95479331,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 29303983,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 82307
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 82307
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 49565179,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 60667
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 37705667,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 56714
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 56714
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 94108685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 57799134,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": []
+  },
+  {
+    "customer_id": 90996250,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 31311
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 31311
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 22828757,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 77215
+        }
+      },
+      {
+        "tool_name": "get_inventory_availability",
+        "tool_input": {
+          "SKU": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": 2
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 75520232,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 43470
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 43470
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 98840685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 55078
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Pending"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 55078
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 26637382,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 37405
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 37405
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 52420693,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "user_message": "Please provide the order ID for the order you'd like to inquire about."
+        }
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 75426
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 75426
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 88604705,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "inventory_info"
+    ]
+  },
+  {
+    "customer_id": 74144644,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "order_id"
+    ]
+  },
+  {
+    "customer_id": 33926976,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 48224946,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 23088
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 23088
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 39765747,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "question": "I need your order ID to check the status. Could you please provide it?"
+        }
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 12739
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Cancelled"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 12739
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 77793761,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 76749825,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 17641
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 17641
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 58902074,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing",
+          "product_availability": 7
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 87942
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 73279697,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 13717
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 13717
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 52172519,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 57720
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 57720
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 31854763,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 81492
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 52404202,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 26086
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 26086
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 87110504,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please enter your order ID"
+        }
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 95394
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 95394
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 69305495,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 43060
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 70827261,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 59114
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "\"Cancelled\""
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 59114
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 47435208,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Temporarily Unavailable"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 27443
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 69956438,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 91794475,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 28992768,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "agent_name": "assistant"
+        }
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 89431
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 89431
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 22853948,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "abort",
+        "tool_input": {
+          "message": "It appears there was an issue with the provided order ID. Please verify and try again."
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 51633736,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 20517
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 31196437,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 89287707,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Delivered"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 73645
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 47018908,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 67994
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 67994
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 63469435,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 12138
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 61214540,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Shipped"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 77359
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 17172311,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 49898862,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 30021278,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "get_order_status",
+        "tool_input": {
+          "order_id": 70147
+        }
+      },
+      {
+        "tool_name": "return_order_status",
+        "tool_input": {
+          "order_status": "Processing"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "order_id": 70147
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 64536900,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": []
+  },
+  {
+    "customer_id": 33367410,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "order_id_context": "Please provide the order ID you need to request a receipt for"
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 48169
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 48169
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 33367410
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 33452442,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask user for order ID. Use user_provided_info['order_id'] as the provided order ID.",
+        "action": {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {
+            "initial_prompt": "Can I have your order ID, please?"
+          }
+        },
+        "observation": "User provided order ID: 83508"
+      },
+      {
+        "thought": "Check if the order exists for the provided order ID.",
+        "action": {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 83508
+          }
+        },
+        "observation": "Order 83508 exists."
+      },
+      {
+        "thought": "The order is cancelled, but user asked for a receipt of a specific SKU (SKU-1002) that exists in the cancelled order. Send the receipt for the specific SKU.",
+        "action": {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 83508,
+            "product_id": "SKU-1002"
+          }
+        },
+        "observation": "Email receipt sent for order 83508 and product SKU-1002"
+      },
+      {
+        "thought": "Finally, mark the case as complete.",
+        "action": {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 33452442
+          }
+        },
+        "observation": "Case marked as complete for customer 33452442"
+      }
+    ]
+  },
+  {
+    "customer_id": 76275428,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "complete_case",
+      {
+        "customer_id": 76275428
+      }
+    ]
+  },
+  {
+    "customer_id": 32115284,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask for the order ID, then check if the provided order ID exists.",
+        "action": {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        }
+      },
+      {
+        "thought": "The order ID exists in the user_data, so check if the provided product ID matches one of the available products in the order.",
+        "action": {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 70203
+          }
+        }
+      },
+      {
+        "thought": "The provided product ID matches one of the available products in the order.",
+        "action": {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 70203
+          }
+        }
+      },
+      {
+        "thought": "Mark the case as complete.",
+        "action": {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 32115284
+          }
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 76832656,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "question": "Could you please provide the order ID you need assistance with?"
+        }
+      },
+      {
+        "tool_name": "check_order_id",
+        "tool_input": {
+          "order_id": 87132
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 89805
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 56299269,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 72568
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 72568
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 56299269
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 48526429,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 70979
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 70979
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 48526429
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 99246842,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id"
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 78686
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 78686
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 85678999,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 61395738,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask for order ID to initiate the resend email receipt routine.",
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "thought": "Check if the provided product_id (SKU-1003) matches with any order item in inventory_info.",
+        "tool_name": "update_order_status",
+        "tool_input": {
+          "order_status": "Error"
+        }
+      },
+      {
+        "thought": "The provided product_id (SKU-1003) is not available in inventory, so we'll escalate the issue to support.",
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 51290
+        }
+      },
+      {
+        "thought": "Finally, mark the case as incomplete because the issue was escalated to support.",
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 61395738,
+          "status": "Incomplete"
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 33230267,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 44997
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 44997
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 33230267
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 58965883,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please provide the order ID for which the receipt should be resent."
+        }
+      },
+      {
+        "tool_name": "check_if_user_provided_order_id_matches",
+        "tool_input": {
+          "user_provided_order_id": 44287,
+          "correct_order_id": 95611
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 44287
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 37300425,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 90652
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 90652
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 20972787,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask user for order id, since the first step requires it.",
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "thought": "Check provided order id matches with the given order id in the workflow.",
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 85830
+        }
+      },
+      {
+        "thought": "Since the ask_for_product_id was not part of the workflow, assume user_provided_info['product_id'] is not necessary for this action sequence.",
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 85830
+        }
+      },
+      {
+        "thought": "Mark the case as complete.",
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 20972787
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 77056728,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 83796502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 87007191,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 97277
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 97277
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 87007191
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 76304340,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 73325
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 73325
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 61610111,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 84093
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 84093
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 61610111
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 62474439,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "variable_name": "user_provided_info",
+          "field": "order_id"
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 34118
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 34118
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 49673190,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please provide the order ID."
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "customer_id": 49673190,
+          "order_id": 22407,
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 22407
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 49673190
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 68189808,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 85939
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 85939
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 68189808
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 90390753,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 27862
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 27862
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 89946014,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 98530675,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 47744824,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "order_id_prompt": "Please provide your order ID."
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 30781
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 30781
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 47744824
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 59200569,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Could you please provide the order ID you're asking about?"
+        }
+      },
+      {
+        "tool_name": "check_order_id",
+        "tool_input": {
+          "user_provided_info": {
+            "order_id": 89447,
+            "expected_order_id": 62092
+          }
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 89447
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 83435137,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 19477
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 58555
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 76761540,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 28789
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 28789
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 76761540
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 82853306,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 91466
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 92890935,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "user_prompt": "Could you please provide the order ID?"
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 99255
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 99255
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 92890935
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 22916189,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 11047456,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Asking the user for their order ID since the workflow starts with `resend_email_receipt` and the first step is to ask for the order ID",
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "thought": "The user provided an incorrect order ID, so escalating the issue to support",
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 87699
+        }
+      },
+      {
+        "thought": "Marking the case as complete, but no action is required since the workflow is a one-time process and support will handle it",
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 11047456
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 94060698,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "user_data": {
+            "customer_id": 94060698
+          }
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 23061
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 23061
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 67275829,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 75031007,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": []
+  },
+  {
+    "customer_id": 92981075,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 50482
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 50482
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 92981075
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 80157502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 75328
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 75328
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 73647734,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 38717
+        }
+      },
+      {
+        "tool_name": "check_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1003"
+        }
+      },
+      {
+        "tool_name": "check_order_items",
+        "tool_input": {
+          "order_id": 38717
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 38717
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 26853395,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 60727
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 60727
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 26853395
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 68857487,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask the user for order ID.",
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "thought": "The provided order ID (49482) does not match the order ID in the workflow (61229). Escalate the issue to support.",
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 61229
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 24906521,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 59264
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 59264
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 24906521
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 26843682,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "message": "What is your order ID?"
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 72714
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 26843682
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 23232360,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please provide your order ID."
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 83269
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 83269
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 63934495,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id"
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 88176
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 88176
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 63934495
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 20844985,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 10354
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 10354
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 20844985
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 70353524,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id"
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 85211
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 85211
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 50752921,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {
+          "prompt": "Please provide your order ID"
+        }
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 28645
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 28645
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 50752921
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 48791892,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 44204
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 44204
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 48791892
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 22944978,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "thought": "Ask for the user's order ID as it's the first step in the workflow.",
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "thought": "The provided order ID (85448) does not match the order ID associated with the given workflow step (79317), so escalate the issue to support.",
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 79317
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 59333511,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 59333511
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 93235225,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 80410935,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 80410935
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 92377260,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 92377260
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 99724063,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 99724063
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 22229627,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 71761366,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 71761366
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 43774658,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 43774658
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 42922662,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 42922662
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 71451029,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id"
+      },
+      {
+        "tool_name": "check_inventory"
+      },
+      {
+        "tool_name": "return_product_availability"
+      },
+      {
+        "tool_name": "close_case"
+      }
+    ]
+  },
+  {
+    "customer_id": 78790852,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "thought": "We are executing the first task in the sequence, which is to check the product availability for the provided product ID (SKU-1005).",
+        "action": {
+          "tool_name": "ask_for_product_id",
+          "tool_input": null
+        },
+        "observation": null
+      },
+      {
+        "thought": "Since user_provided_info already includes the product ID, we skip the ask_for_product_id() step.",
+        "action": {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        "observation": "The product 'SKU-1005' has an availability of '2'."
+      },
+      {
+        "thought": "We return the product's availability to be used in the next step.",
+        "action": {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        "observation": null
+      },
+      {
+        "thought": "Finally, we close the case for the given customer_id.",
+        "action": {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 78790852
+          }
+        },
+        "observation": null
+      }
+    ]
+  },
+  {
+    "customer_id": 41855808,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 41855808
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 82430618,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 82430618
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 72766173,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": 7
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 72766173
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 84580861,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": 12
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 84580861
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 21119116,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 21119116
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 96099289,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 96099289
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 41889271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 42211211,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 80892489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 80892489
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 51113873,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1002"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1002",
+          "availability": "4"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 51113873
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 49818894,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 49818894
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 77564394,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": 2
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 77564394
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 36135355,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 36135355
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 59719654,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 59719654
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 19598608,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 19598608
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 93012651,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1002"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1002",
+          "availability": "4"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 93012651
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 61069828,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1002"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1002",
+          "availability": "4"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 61069828
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 14490197,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 14490197
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 45235072,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 36552671,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 36552671
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 62732096,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 19386522,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 19386522
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 30513425,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "thought": "Start the 'check_product_availability' step based on the user provided product ID and order information.",
+        "action": {
+          "tool_name": "check_product_availability_routine",
+          "tool_input": {
+            "customer_id": 30513425,
+            "product_id": "SKU-1005"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 65378271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 94498301,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1003"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1003",
+          "availability": "0"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 94498301
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 56232097,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1003"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1003",
+          "availability": "0"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 56232097
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 56948489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 56948489
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 67969980,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 32591885,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1002"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1002",
+          "availability": "4"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 32591885
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 80757396,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 30404212,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1005"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1005",
+          "availability": "2"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 30404212
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 64836201,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 21866713,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1004"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1004",
+          "availability": "7"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 21866713
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 52802769,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 52802769
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 78792884,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 78792884
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 63605883,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 63605883
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 28026191,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 28026191
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 89165725,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_product_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_inventory",
+        "tool_input": {
+          "product_id": "SKU-1001"
+        }
+      },
+      {
+        "tool_name": "return_product_availability",
+        "tool_input": {
+          "product_id": "SKU-1001",
+          "availability": "12"
+        }
+      },
+      {
+        "tool_name": "close_case",
+        "tool_input": {
+          "customer_id": 89165725
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 60961793,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  }
+]

@@ -1,0 +1,1452 @@
+[
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 33367410,
+    "order_id": 48169,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 48169
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 33452442,
+    "order_id": 83508,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 83508
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 76275428,
+    "order_id": 95757,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1004",
+      "order_id": 90920
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 32115284,
+    "order_id": 70203,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 70203
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 76832656,
+    "order_id": 87132,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 89805
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 56299269,
+    "order_id": 72568,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 72568
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 48526429,
+    "order_id": 70979,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 70979
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 99246842,
+    "order_id": 58250,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 78686
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 85678999,
+    "order_id": 90700,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 95493
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 61395738,
+    "order_id": 51290,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 51290
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 33230267,
+    "order_id": 44997,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 44997
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 58965883,
+    "order_id": 95611,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 44287
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 37300425,
+    "order_id": 90652,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 90652
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 20972787,
+    "order_id": 85830,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 56919
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 77056728,
+    "order_id": 89090,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 89090
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 83796502,
+    "order_id": 20235,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 77679
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 87007191,
+    "order_id": 97277,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 97277
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 76304340,
+    "order_id": 73325,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 73325
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 61610111,
+    "order_id": 84093,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1004",
+      "order_id": 84093
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 62474439,
+    "order_id": 34118,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 34118
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 49673190,
+    "order_id": 22407,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 22407
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 68189808,
+    "order_id": 93473,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 85939
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 90390753,
+    "order_id": 44410,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 27862
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 89946014,
+    "order_id": 77492,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 18794
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 98530675,
+    "order_id": 25752,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 95690
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 47744824,
+    "order_id": 30781,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 30781
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 59200569,
+    "order_id": 62092,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 89447
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 83435137,
+    "order_id": 19477,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1004",
+      "order_id": 58555
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 76761540,
+    "order_id": 28789,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 28789
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 82853306,
+    "order_id": 91466,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 55423
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 92890935,
+    "order_id": 99255,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 99255
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 22916189,
+    "order_id": 13455,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1004",
+      "order_id": 41824
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 11047456,
+    "order_id": 87699,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 61353
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 94060698,
+    "order_id": 93874,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 23061
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 67275829,
+    "order_id": 39902,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 39902
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 75031007,
+    "order_id": 80391,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 63559
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 92981075,
+    "order_id": 50482,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 27044
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 80157502,
+    "order_id": 53917,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 75328
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 73647734,
+    "order_id": 38717,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 38717
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 26853395,
+    "order_id": 60727,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 60727
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 68857487,
+    "order_id": 61229,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1002",
+      "order_id": 49482
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 24906521,
+    "order_id": 59264,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1004",
+      "order_id": 59264
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 26843682,
+    "order_id": 46656,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Pending",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 72714
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 23232360,
+    "order_id": 83269,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Delivered",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 83269
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 63934495,
+    "order_id": 88176,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1005",
+      "order_id": 88176
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 20844985,
+    "order_id": 10354,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 10354
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 70353524,
+    "order_id": 85211,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1003",
+      "order_id": 85211
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 50752921,
+    "order_id": 28645,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Processing",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 28645
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 48791892,
+    "order_id": 44204,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Shipped",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 44204
+    }
+  },
+  {
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "customer_id": 22944978,
+    "order_id": 79317,
+    "inventory_info": {
+      "SKU-1001": {
+        "availability": "12"
+      },
+      "SKU-1002": {
+        "availability": "4"
+      },
+      "SKU-1003": {
+        "availability": "0"
+      },
+      "SKU-1004": {
+        "availability": "7"
+      },
+      "SKU-1005": {
+        "availability": "2"
+      }
+    },
+    "order_status": "Cancelled",
+    "user_provided_info": {
+      "product_id": "SKU-1001",
+      "order_id": 85448
+    }
+  }
+]

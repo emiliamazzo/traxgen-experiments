@@ -1,0 +1,7402 @@
+[
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6352361,
+    "booking_info": {
+      "booking_id": 45718191,
+      "cabin_class": "Business",
+      "compensation_allowed": 398,
+      "destination": "YYZ",
+      "flight_date": "2025-06-16",
+      "flight_number": 7686,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": false,
+      "total_paid": 7269.06
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 36,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3759,
+      "fare_difference": 297.12,
+      "hotel_booking_id": 502940
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11677,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-16",
+      "destination": "YYZ",
+      "flight_number": 7686,
+      "origin": "CLT",
+      "selected_flight_id": 3759
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2133538,
+    "booking_info": {
+      "booking_id": 71758363,
+      "cabin_class": "Economy",
+      "compensation_allowed": 136,
+      "destination": "EZE",
+      "flight_date": "2025-06-06",
+      "flight_number": 3471,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 9342.34
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 399,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2116,
+      "fare_difference": 261.85,
+      "hotel_booking_id": 505454
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 9001,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-06",
+      "destination": "EZE",
+      "flight_number": 3471,
+      "origin": "ORD",
+      "selected_flight_id": 2116
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6993450,
+    "booking_info": {
+      "booking_id": 10255526,
+      "cabin_class": "First",
+      "compensation_allowed": 66,
+      "destination": "CDG",
+      "flight_date": "2025-07-06",
+      "flight_number": 7071,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 3004.86
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 20,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7012,
+      "fare_difference": 204.72,
+      "hotel_booking_id": 592397
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 6143,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-01",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-06",
+      "destination": "CDG",
+      "flight_number": 7071,
+      "origin": "JFK",
+      "selected_flight_id": 7012
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6155010,
+    "booking_info": {
+      "booking_id": 76396275,
+      "cabin_class": "First",
+      "compensation_allowed": 13,
+      "destination": "CDG",
+      "flight_date": "2025-07-14",
+      "flight_number": 8129,
+      "is_refundable": true,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 5220.53
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 126,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7936,
+      "fare_difference": 239.16,
+      "hotel_booking_id": 932849
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2973,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-14",
+      "destination": "CDG",
+      "flight_number": 8129,
+      "origin": "SEA",
+      "selected_flight_id": 7936
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6562108,
+    "booking_info": {
+      "booking_id": 40138997,
+      "cabin_class": "First",
+      "compensation_allowed": 11,
+      "destination": "EZE",
+      "flight_date": "2025-06-02",
+      "flight_number": 4105,
+      "is_refundable": true,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 1598.78
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 50,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7616,
+      "fare_difference": 193.77,
+      "hotel_booking_id": 577237
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5157,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-02",
+      "destination": "EZE",
+      "flight_number": 4105,
+      "origin": "LAX",
+      "selected_flight_id": 7616
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3429556,
+    "booking_info": {
+      "booking_id": 28345820,
+      "cabin_class": "Economy",
+      "compensation_allowed": 111,
+      "destination": "FRA",
+      "flight_date": "2025-06-03",
+      "flight_number": 2577,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 9260.95
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 132,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1289,
+      "fare_difference": 161.84,
+      "hotel_booking_id": 838740
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6418,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-05",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-03",
+      "destination": "FRA",
+      "flight_number": 2577,
+      "origin": "BOS",
+      "selected_flight_id": 1289
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7816172,
+    "booking_info": {
+      "booking_id": 75470092,
+      "cabin_class": "Economy",
+      "compensation_allowed": 71,
+      "destination": "YYZ",
+      "flight_date": "2025-06-05",
+      "flight_number": 2864,
+      "is_refundable": false,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 3329.36
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 179,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4750,
+      "fare_difference": 172.22,
+      "hotel_booking_id": 976141
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 1880,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-05",
+      "destination": "YYZ",
+      "flight_number": 2864,
+      "origin": "SEA",
+      "selected_flight_id": 4750
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5805422,
+    "booking_info": {
+      "booking_id": 69891595,
+      "cabin_class": "Business",
+      "compensation_allowed": 158,
+      "destination": "SYD",
+      "flight_date": "2025-06-25",
+      "flight_number": 3542,
+      "is_refundable": true,
+      "origin": "SEA",
+      "purchased_insurance": true,
+      "total_paid": 4277.59
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 523,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1126,
+      "fare_difference": 264.75,
+      "hotel_booking_id": 563684
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11133,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-15",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-25",
+      "destination": "SYD",
+      "flight_number": 3542,
+      "origin": "SEA",
+      "selected_flight_id": 1126
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7638492,
+    "booking_info": {
+      "booking_id": 2275475,
+      "cabin_class": "Economy",
+      "compensation_allowed": 170,
+      "destination": "FRA",
+      "flight_date": "2025-06-09",
+      "flight_number": 7012,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 1587.07
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 111,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8995,
+      "fare_difference": 290.45,
+      "hotel_booking_id": 741279
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 8696,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-09",
+      "destination": "FRA",
+      "flight_number": 7012,
+      "origin": "JFK",
+      "selected_flight_id": 8995
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6481734,
+    "booking_info": {
+      "booking_id": 50559807,
+      "cabin_class": "Economy",
+      "compensation_allowed": 61,
+      "destination": "LHR",
+      "flight_date": "2025-06-20",
+      "flight_number": 233,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9998.56
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 33,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 1133,
+      "fare_difference": 165.84,
+      "hotel_booking_id": 583547
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 9092,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-20",
+      "destination": "LHR",
+      "flight_number": 233,
+      "origin": "JFK",
+      "selected_flight_id": 1133
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4328182,
+    "booking_info": {
+      "booking_id": 84360712,
+      "cabin_class": "Economy",
+      "compensation_allowed": 17,
+      "destination": "SYD",
+      "flight_date": "2025-07-04",
+      "flight_number": 529,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 6266.54
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 537,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 7319,
+      "fare_difference": 276.21,
+      "hotel_booking_id": 895733
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 3801,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-10",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-04",
+      "destination": "SYD",
+      "flight_number": 529,
+      "origin": "ORD",
+      "selected_flight_id": 7319
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2171282,
+    "booking_info": {
+      "booking_id": 80088278,
+      "cabin_class": "Economy",
+      "compensation_allowed": 28,
+      "destination": "EZE",
+      "flight_date": "2025-06-22",
+      "flight_number": 4153,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9551.55
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 50,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1541,
+      "fare_difference": 267.57,
+      "hotel_booking_id": 750994
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 682,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-22",
+      "destination": "EZE",
+      "flight_number": 4153,
+      "origin": "JFK",
+      "selected_flight_id": 1541
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8287897,
+    "booking_info": {
+      "booking_id": 10468188,
+      "cabin_class": "Economy",
+      "compensation_allowed": 103,
+      "destination": "YYZ",
+      "flight_date": "2025-06-25",
+      "flight_number": 5612,
+      "is_refundable": true,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 8218.98
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 9,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6727,
+      "fare_difference": 186.78,
+      "hotel_booking_id": 544320
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 5904,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-25",
+      "destination": "YYZ",
+      "flight_number": 5612,
+      "origin": "ATL",
+      "selected_flight_id": 6727
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7305015,
+    "booking_info": {
+      "booking_id": 13217459,
+      "cabin_class": "First",
+      "compensation_allowed": 407,
+      "destination": "CDG",
+      "flight_date": "2025-07-07",
+      "flight_number": 7367,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": true,
+      "total_paid": 6304.98
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 136,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8454,
+      "fare_difference": 234.89,
+      "hotel_booking_id": 638359
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3338,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-07",
+      "destination": "CDG",
+      "flight_number": 7367,
+      "origin": "ATL",
+      "selected_flight_id": 8454
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8252872,
+    "booking_info": {
+      "booking_id": 98036587,
+      "cabin_class": "First",
+      "compensation_allowed": 31,
+      "destination": "SYD",
+      "flight_date": "2025-06-14",
+      "flight_number": 2275,
+      "is_refundable": true,
+      "origin": "RDU",
+      "purchased_insurance": false,
+      "total_paid": 1067.19
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 584,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8431,
+      "fare_difference": 156.94,
+      "hotel_booking_id": 901126
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 6627,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-14",
+      "destination": "SYD",
+      "flight_number": 2275,
+      "origin": "RDU",
+      "selected_flight_id": 8431
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3916124,
+    "booking_info": {
+      "booking_id": 49703106,
+      "cabin_class": "Economy",
+      "compensation_allowed": 89,
+      "destination": "GRU",
+      "flight_date": "2025-06-06",
+      "flight_number": 8898,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 4068.64
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 26,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9020,
+      "fare_difference": 173.18,
+      "hotel_booking_id": 814678
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6716,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-06",
+      "destination": "GRU",
+      "flight_number": 8898,
+      "origin": "SFO",
+      "selected_flight_id": 9020
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6746975,
+    "booking_info": {
+      "booking_id": 40615321,
+      "cabin_class": "Economy",
+      "compensation_allowed": 174,
+      "destination": "NRT",
+      "flight_date": "2025-06-23",
+      "flight_number": 6993,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 8765.64
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 58,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 483,
+      "fare_difference": 224.42,
+      "hotel_booking_id": 805788
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3981,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-23",
+      "destination": "NRT",
+      "flight_number": 6993,
+      "origin": "ORD",
+      "selected_flight_id": 483
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6541237,
+    "booking_info": {
+      "booking_id": 52122742,
+      "cabin_class": "Business",
+      "compensation_allowed": 121,
+      "destination": "YYZ",
+      "flight_date": "2025-07-01",
+      "flight_number": 2772,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6216.9
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 167,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7406,
+      "fare_difference": 230.76,
+      "hotel_booking_id": 674957
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 5026,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-01",
+      "destination": "YYZ",
+      "flight_number": 2772,
+      "origin": "SFO",
+      "selected_flight_id": 7406
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2134982,
+    "booking_info": {
+      "booking_id": 49183803,
+      "cabin_class": "First",
+      "compensation_allowed": 185,
+      "destination": "CDG",
+      "flight_date": "2025-06-04",
+      "flight_number": 7480,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 6237.61
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 98,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9933,
+      "fare_difference": 277.34,
+      "hotel_booking_id": 515100
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 5137,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-04",
+      "destination": "CDG",
+      "flight_number": 7480,
+      "origin": "JFK",
+      "selected_flight_id": 9933
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8877843,
+    "booking_info": {
+      "booking_id": 52082538,
+      "cabin_class": "First",
+      "compensation_allowed": 198,
+      "destination": "YYZ",
+      "flight_date": "2025-06-21",
+      "flight_number": 601,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 4598.59
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 443,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8054,
+      "fare_difference": 233.2,
+      "hotel_booking_id": 690166
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 10474,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-21",
+      "destination": "YYZ",
+      "flight_number": 601,
+      "origin": "ATL",
+      "selected_flight_id": 8054
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9822745,
+    "booking_info": {
+      "booking_id": 50793083,
+      "cabin_class": "Economy",
+      "compensation_allowed": 65,
+      "destination": "LHR",
+      "flight_date": "2025-06-02",
+      "flight_number": 3021,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 2834.7
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 137,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6068,
+      "fare_difference": 188.85,
+      "hotel_booking_id": 668466
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 541,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-02",
+      "destination": "LHR",
+      "flight_number": 3021,
+      "origin": "BOS",
+      "selected_flight_id": 6068
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6156266,
+    "booking_info": {
+      "booking_id": 67383416,
+      "cabin_class": "First",
+      "compensation_allowed": 581,
+      "destination": "EZE",
+      "flight_date": "2025-06-23",
+      "flight_number": 5298,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 5298.01
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 50,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3267,
+      "fare_difference": 273.9,
+      "hotel_booking_id": 589972
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 4731,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-23",
+      "destination": "EZE",
+      "flight_number": 5298,
+      "origin": "ATL",
+      "selected_flight_id": 3267
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8207027,
+    "booking_info": {
+      "booking_id": 31468632,
+      "cabin_class": "Economy",
+      "compensation_allowed": 138,
+      "destination": "NRT",
+      "flight_date": "2025-07-04",
+      "flight_number": 2442,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 4058.38
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 58,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2287,
+      "fare_difference": 286.64,
+      "hotel_booking_id": 546206
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 9219,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-09",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-04",
+      "destination": "NRT",
+      "flight_number": 2442,
+      "origin": "MIA",
+      "selected_flight_id": 2287
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2084149,
+    "booking_info": {
+      "booking_id": 85639639,
+      "cabin_class": "Economy",
+      "compensation_allowed": 81,
+      "destination": "CDG",
+      "flight_date": "2025-06-08",
+      "flight_number": 1613,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 5961.01
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 522,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 795,
+      "fare_difference": 204.74,
+      "hotel_booking_id": 528658
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 10247,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-08",
+      "destination": "CDG",
+      "flight_number": 1613,
+      "origin": "ATL",
+      "selected_flight_id": 795
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3761172,
+    "booking_info": {
+      "booking_id": 2368546,
+      "cabin_class": "Business",
+      "compensation_allowed": 48,
+      "destination": "NRT",
+      "flight_date": "2025-07-02",
+      "flight_number": 9556,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 6533.04
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 536,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9366,
+      "fare_difference": 194.07,
+      "hotel_booking_id": 931304
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 2389,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-06",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-02",
+      "destination": "NRT",
+      "flight_number": 9556,
+      "origin": "LAX",
+      "selected_flight_id": 9366
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1917484,
+    "booking_info": {
+      "booking_id": 97097206,
+      "cabin_class": "Economy",
+      "compensation_allowed": 181,
+      "destination": "NRT",
+      "flight_date": "2025-06-20",
+      "flight_number": 3957,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 9387.56
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 393,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 4443,
+      "fare_difference": 199.82,
+      "hotel_booking_id": 911910
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 603,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-20",
+      "destination": "NRT",
+      "flight_number": 3957,
+      "origin": "MIA",
+      "selected_flight_id": 4443
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2500003,
+    "booking_info": {
+      "booking_id": 34128858,
+      "cabin_class": "Economy",
+      "compensation_allowed": 4,
+      "destination": "EZE",
+      "flight_date": "2025-07-03",
+      "flight_number": 411,
+      "is_refundable": false,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 6888.97
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 119,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6031,
+      "fare_difference": 186.62,
+      "hotel_booking_id": 508134
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 4834,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-03",
+      "destination": "EZE",
+      "flight_number": 411,
+      "origin": "MIA",
+      "selected_flight_id": 6031
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6310646,
+    "booking_info": {
+      "booking_id": 17515291,
+      "cabin_class": "Economy",
+      "compensation_allowed": 73,
+      "destination": "CDG",
+      "flight_date": "2025-07-13",
+      "flight_number": 5822,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": true,
+      "total_paid": 5811.19
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 5,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 2243,
+      "fare_difference": 185.78,
+      "hotel_booking_id": 661996
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 394,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-08",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-13",
+      "destination": "CDG",
+      "flight_number": 5822,
+      "origin": "ATL",
+      "selected_flight_id": 2243
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2849064,
+    "booking_info": {
+      "booking_id": 43913073,
+      "cabin_class": "Economy",
+      "compensation_allowed": 151,
+      "destination": "LHR",
+      "flight_date": "2025-06-02",
+      "flight_number": 7077,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": false,
+      "total_paid": 3611.6
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 241,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6953,
+      "fare_difference": 281.94,
+      "hotel_booking_id": 753592
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 7935,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-02",
+      "destination": "LHR",
+      "flight_number": 7077,
+      "origin": "CLT",
+      "selected_flight_id": 6953
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4654885,
+    "booking_info": {
+      "booking_id": 59661057,
+      "cabin_class": "Economy",
+      "compensation_allowed": 129,
+      "destination": "LHR",
+      "flight_date": "2025-07-13",
+      "flight_number": 9321,
+      "is_refundable": false,
+      "origin": "SEA",
+      "purchased_insurance": true,
+      "total_paid": 890.54
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 34,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7029,
+      "fare_difference": 277.62,
+      "hotel_booking_id": 797108
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 10251,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-13",
+      "destination": "LHR",
+      "flight_number": 9321,
+      "origin": "SEA",
+      "selected_flight_id": 7029
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4340540,
+    "booking_info": {
+      "booking_id": 83832850,
+      "cabin_class": "Business",
+      "compensation_allowed": 198,
+      "destination": "LHR",
+      "flight_date": "2025-06-10",
+      "flight_number": 9110,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 5548.43
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 349,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2999,
+      "fare_difference": 227.72,
+      "hotel_booking_id": 919361
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 11092,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-10",
+      "destination": "LHR",
+      "flight_number": 9110,
+      "origin": "ATL",
+      "selected_flight_id": 2999
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5019877,
+    "booking_info": {
+      "booking_id": 33008195,
+      "cabin_class": "First",
+      "compensation_allowed": 270,
+      "destination": "FRA",
+      "flight_date": "2025-06-21",
+      "flight_number": 143,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 3706.39
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 77,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3813,
+      "fare_difference": 271.29,
+      "hotel_booking_id": 737333
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 4172,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-21",
+      "destination": "FRA",
+      "flight_number": 143,
+      "origin": "ORD",
+      "selected_flight_id": 3813
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6100948,
+    "booking_info": {
+      "booking_id": 9794684,
+      "cabin_class": "Business",
+      "compensation_allowed": 73,
+      "destination": "EZE",
+      "flight_date": "2025-06-21",
+      "flight_number": 7790,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 936.25
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 129,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 1877,
+      "fare_difference": 166.16,
+      "hotel_booking_id": 635718
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 10911,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-21",
+      "destination": "EZE",
+      "flight_number": 7790,
+      "origin": "BOS",
+      "selected_flight_id": 1877
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8291541,
+    "booking_info": {
+      "booking_id": 57969251,
+      "cabin_class": "Economy",
+      "compensation_allowed": 344,
+      "destination": "CDG",
+      "flight_date": "2025-07-09",
+      "flight_number": 3980,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 2936.33
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 388,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9710,
+      "fare_difference": 239.59,
+      "hotel_booking_id": 618079
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 8718,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-09",
+      "destination": "CDG",
+      "flight_number": 3980,
+      "origin": "ORD",
+      "selected_flight_id": 9710
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9139195,
+    "booking_info": {
+      "booking_id": 16419873,
+      "cabin_class": "Economy",
+      "compensation_allowed": 146,
+      "destination": "SYD",
+      "flight_date": "2025-07-08",
+      "flight_number": 4890,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": true,
+      "total_paid": 3989.05
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 25,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1774,
+      "fare_difference": 285.2,
+      "hotel_booking_id": 553688
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 2927,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-08",
+      "destination": "SYD",
+      "flight_number": 4890,
+      "origin": "JFK",
+      "selected_flight_id": 1774
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5005801,
+    "booking_info": {
+      "booking_id": 64500130,
+      "cabin_class": "Economy",
+      "compensation_allowed": 428,
+      "destination": "LHR",
+      "flight_date": "2025-06-23",
+      "flight_number": 667,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9346.02
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 152,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8857,
+      "fare_difference": 287.27,
+      "hotel_booking_id": 802629
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6831,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-23",
+      "destination": "LHR",
+      "flight_number": 667,
+      "origin": "JFK",
+      "selected_flight_id": 8857
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7901183,
+    "booking_info": {
+      "booking_id": 9050030,
+      "cabin_class": "Economy",
+      "compensation_allowed": 101,
+      "destination": "GRU",
+      "flight_date": "2025-06-20",
+      "flight_number": 1821,
+      "is_refundable": true,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 1259.67
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 129,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6861,
+      "fare_difference": 181.83,
+      "hotel_booking_id": 628168
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 254,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-09",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-20",
+      "destination": "GRU",
+      "flight_number": 1821,
+      "origin": "ATL",
+      "selected_flight_id": 6861
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7912114,
+    "booking_info": {
+      "booking_id": 72565795,
+      "cabin_class": "Economy",
+      "compensation_allowed": 163,
+      "destination": "LHR",
+      "flight_date": "2025-07-11",
+      "flight_number": 674,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 1293.78
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 34,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7266,
+      "fare_difference": 282.38,
+      "hotel_booking_id": 697674
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2846,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-11",
+      "destination": "LHR",
+      "flight_number": 674,
+      "origin": "ATL",
+      "selected_flight_id": 7266
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1351343,
+    "booking_info": {
+      "booking_id": 26037424,
+      "cabin_class": "Economy",
+      "compensation_allowed": 100,
+      "destination": "MAD",
+      "flight_date": "2025-07-02",
+      "flight_number": 7027,
+      "is_refundable": false,
+      "origin": "RDU",
+      "purchased_insurance": false,
+      "total_paid": 5356.73
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 51,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5437,
+      "fare_difference": 171.48,
+      "hotel_booking_id": 737332
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11952,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-02",
+      "destination": "MAD",
+      "flight_number": 7027,
+      "origin": "RDU",
+      "selected_flight_id": 5437
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8646784,
+    "booking_info": {
+      "booking_id": 10068952,
+      "cabin_class": "Economy",
+      "compensation_allowed": 376,
+      "destination": "NRT",
+      "flight_date": "2025-06-24",
+      "flight_number": 4857,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 680.41
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 35,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9025,
+      "fare_difference": 291.64,
+      "hotel_booking_id": 674254
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3671,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-24",
+      "destination": "NRT",
+      "flight_number": 4857,
+      "origin": "LAX",
+      "selected_flight_id": 9025
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1717159,
+    "booking_info": {
+      "booking_id": 74440100,
+      "cabin_class": "Economy",
+      "compensation_allowed": 123,
+      "destination": "CDG",
+      "flight_date": "2025-07-12",
+      "flight_number": 6920,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 5729.03
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 126,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6330,
+      "fare_difference": 269.34,
+      "hotel_booking_id": 622634
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 7408,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-12",
+      "destination": "CDG",
+      "flight_number": 6920,
+      "origin": "ORD",
+      "selected_flight_id": 6330
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8658159,
+    "booking_info": {
+      "booking_id": 57663997,
+      "cabin_class": "Economy",
+      "compensation_allowed": 2,
+      "destination": "GRU",
+      "flight_date": "2025-06-15",
+      "flight_number": 6655,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 6517.82
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 130,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 758,
+      "fare_difference": 243.33,
+      "hotel_booking_id": 991286
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 5646,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-15",
+      "destination": "GRU",
+      "flight_number": 6655,
+      "origin": "JFK",
+      "selected_flight_id": 758
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3219870,
+    "booking_info": {
+      "booking_id": 36241567,
+      "cabin_class": "Business",
+      "compensation_allowed": 152,
+      "destination": "EZE",
+      "flight_date": "2025-06-26",
+      "flight_number": 2229,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5251.66
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 57,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 7364,
+      "fare_difference": 177.97,
+      "hotel_booking_id": 739825
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6829,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-01",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-26",
+      "destination": "EZE",
+      "flight_number": 2229,
+      "origin": "JFK",
+      "selected_flight_id": 7364
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9528716,
+    "booking_info": {
+      "booking_id": 68798873,
+      "cabin_class": "Economy",
+      "compensation_allowed": 64,
+      "destination": "MAD",
+      "flight_date": "2025-07-07",
+      "flight_number": 4394,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 3393.94
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 15,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6275,
+      "fare_difference": 171.29,
+      "hotel_booking_id": 502921
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 9124,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-13",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-07",
+      "destination": "MAD",
+      "flight_number": 4394,
+      "origin": "ORD",
+      "selected_flight_id": 6275
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3305081,
+    "booking_info": {
+      "booking_id": 6247416,
+      "cabin_class": "First",
+      "compensation_allowed": 145,
+      "destination": "LHR",
+      "flight_date": "2025-07-07",
+      "flight_number": 5505,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9909.01
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 48,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3055,
+      "fare_difference": 222.72,
+      "hotel_booking_id": 586686
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 1746,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-07",
+      "destination": "LHR",
+      "flight_number": 5505,
+      "origin": "JFK",
+      "selected_flight_id": 3055
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6400358,
+    "booking_info": {
+      "booking_id": 99058128,
+      "cabin_class": "Business",
+      "compensation_allowed": 64,
+      "destination": "MAD",
+      "flight_date": "2025-07-05",
+      "flight_number": 2975,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 5088.14
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 32,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 4496,
+      "fare_difference": 286.04,
+      "hotel_booking_id": 658139
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 1013,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-05",
+      "destination": "MAD",
+      "flight_number": 2975,
+      "origin": "BOS",
+      "selected_flight_id": 4496
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7541546,
+    "booking_info": {
+      "booking_id": 29645077,
+      "cabin_class": "First",
+      "compensation_allowed": 13,
+      "destination": "EZE",
+      "flight_date": "2025-06-12",
+      "flight_number": 4309,
+      "is_refundable": true,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 6700.55
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 50,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3253,
+      "fare_difference": 230.44,
+      "hotel_booking_id": 895598
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 7726,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-12",
+      "destination": "EZE",
+      "flight_number": 4309,
+      "origin": "LAX",
+      "selected_flight_id": 3253
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6942139,
+    "booking_info": {
+      "booking_id": 44143021,
+      "cabin_class": "Economy",
+      "compensation_allowed": 204,
+      "destination": "LHR",
+      "flight_date": "2025-07-09",
+      "flight_number": 1027,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": false,
+      "total_paid": 4652.4
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 70,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3166,
+      "fare_difference": 224.69,
+      "hotel_booking_id": 793912
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 3042,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-09",
+      "destination": "LHR",
+      "flight_number": 1027,
+      "origin": "CLT",
+      "selected_flight_id": 3166
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2818135,
+    "booking_info": {
+      "booking_id": 9693253,
+      "cabin_class": "Business",
+      "compensation_allowed": 175,
+      "destination": "NRT",
+      "flight_date": "2025-07-13",
+      "flight_number": 8892,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6665.92
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 44,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6702,
+      "fare_difference": 282.03,
+      "hotel_booking_id": 882552
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2940,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-13",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-13",
+      "destination": "NRT",
+      "flight_number": 8892,
+      "origin": "SFO",
+      "selected_flight_id": 6702
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4101147,
+    "booking_info": {
+      "booking_id": 90980319,
+      "cabin_class": "Business",
+      "compensation_allowed": 61,
+      "destination": "FRA",
+      "flight_date": "2025-07-10",
+      "flight_number": 3121,
+      "is_refundable": true,
+      "origin": "SEA",
+      "purchased_insurance": true,
+      "total_paid": 7034.46
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 133,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4699,
+      "fare_difference": 222.66,
+      "hotel_booking_id": 641085
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11051,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-02",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-10",
+      "destination": "FRA",
+      "flight_number": 3121,
+      "origin": "SEA",
+      "selected_flight_id": 4699
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9315431,
+    "booking_info": {
+      "booking_id": 24845609,
+      "cabin_class": "Business",
+      "compensation_allowed": 13,
+      "destination": "EZE",
+      "flight_date": "2025-07-06",
+      "flight_number": 3614,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 563.65
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 230,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 8525,
+      "fare_difference": 241.2,
+      "hotel_booking_id": 912507
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 8132,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-06",
+      "destination": "EZE",
+      "flight_number": 3614,
+      "origin": "LAX",
+      "selected_flight_id": 8525
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1297515,
+    "booking_info": {
+      "booking_id": 41998153,
+      "cabin_class": "Business",
+      "compensation_allowed": 124,
+      "destination": "EZE",
+      "flight_date": "2025-06-10",
+      "flight_number": 3473,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": true,
+      "total_paid": 3524.59
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 142,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3025,
+      "fare_difference": 227.03,
+      "hotel_booking_id": 531253
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2541,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-10",
+      "destination": "EZE",
+      "flight_number": 3473,
+      "origin": "SFO",
+      "selected_flight_id": 3025
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3833112,
+    "booking_info": {
+      "booking_id": 75985039,
+      "cabin_class": "Economy",
+      "compensation_allowed": 176,
+      "destination": "NRT",
+      "flight_date": "2025-07-14",
+      "flight_number": 3273,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 6424.15
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 91,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 7744,
+      "fare_difference": 204.73,
+      "hotel_booking_id": 720420
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6733,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-14",
+      "destination": "NRT",
+      "flight_number": 3273,
+      "origin": "ORD",
+      "selected_flight_id": 7744
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2260066,
+    "booking_info": {
+      "booking_id": 52354445,
+      "cabin_class": "Economy",
+      "compensation_allowed": 875,
+      "destination": "EZE",
+      "flight_date": "2025-06-17",
+      "flight_number": 1701,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 2997.34
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 48,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 762,
+      "fare_difference": 266.66,
+      "hotel_booking_id": 898063
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 9171,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-17",
+      "destination": "EZE",
+      "flight_number": 1701,
+      "origin": "SFO",
+      "selected_flight_id": 762
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4727722,
+    "booking_info": {
+      "booking_id": 42341480,
+      "cabin_class": "Economy",
+      "compensation_allowed": 93,
+      "destination": "MAD",
+      "flight_date": "2025-06-30",
+      "flight_number": 4769,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 8552.59
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 142,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3333,
+      "fare_difference": 293.85,
+      "hotel_booking_id": 533437
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 6540,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-30",
+      "destination": "MAD",
+      "flight_number": 4769,
+      "origin": "JFK",
+      "selected_flight_id": 3333
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8233634,
+    "booking_info": {
+      "booking_id": 45043139,
+      "cabin_class": "Economy",
+      "compensation_allowed": 126,
+      "destination": "GRU",
+      "flight_date": "2025-06-04",
+      "flight_number": 602,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 2478.82
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 177,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1959,
+      "fare_difference": 210.9,
+      "hotel_booking_id": 547909
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 9875,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-04",
+      "destination": "GRU",
+      "flight_number": 602,
+      "origin": "BOS",
+      "selected_flight_id": 1959
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4825646,
+    "booking_info": {
+      "booking_id": 64337830,
+      "cabin_class": "Business",
+      "compensation_allowed": 85,
+      "destination": "NRT",
+      "flight_date": "2025-06-30",
+      "flight_number": 9790,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 4157.97
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 153,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4594,
+      "fare_difference": 200.88,
+      "hotel_booking_id": 924759
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 1009,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-30",
+      "destination": "NRT",
+      "flight_number": 9790,
+      "origin": "SFO",
+      "selected_flight_id": 4594
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9092906,
+    "booking_info": {
+      "booking_id": 91787199,
+      "cabin_class": "Economy",
+      "compensation_allowed": 18,
+      "destination": "CDG",
+      "flight_date": "2025-06-01",
+      "flight_number": 8568,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 5963.98
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 569,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9952,
+      "fare_difference": 182.81,
+      "hotel_booking_id": 811036
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 1981,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-01",
+      "destination": "CDG",
+      "flight_number": 8568,
+      "origin": "ORD",
+      "selected_flight_id": 9952
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3345450,
+    "booking_info": {
+      "booking_id": 12983254,
+      "cabin_class": "Business",
+      "compensation_allowed": 19,
+      "destination": "LHR",
+      "flight_date": "2025-07-13",
+      "flight_number": 7915,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 8192.92
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 453,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6577,
+      "fare_difference": 256.05,
+      "hotel_booking_id": 770888
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5953,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-13",
+      "destination": "LHR",
+      "flight_number": 7915,
+      "origin": "JFK",
+      "selected_flight_id": 6577
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1595286,
+    "booking_info": {
+      "booking_id": 87830701,
+      "cabin_class": "Economy",
+      "compensation_allowed": 12,
+      "destination": "LHR",
+      "flight_date": "2025-06-14",
+      "flight_number": 3964,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 6697.72
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 145,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8976,
+      "fare_difference": 241.38,
+      "hotel_booking_id": 850744
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 4847,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-14",
+      "destination": "LHR",
+      "flight_number": 3964,
+      "origin": "ORD",
+      "selected_flight_id": 8976
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6280156,
+    "booking_info": {
+      "booking_id": 30398271,
+      "cabin_class": "First",
+      "compensation_allowed": 114,
+      "destination": "SYD",
+      "flight_date": "2025-07-02",
+      "flight_number": 2722,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 2376.26
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 594,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9352,
+      "fare_difference": 201.65,
+      "hotel_booking_id": 553933
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 11927,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-02",
+      "destination": "SYD",
+      "flight_number": 2722,
+      "origin": "ORD",
+      "selected_flight_id": 9352
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7864520,
+    "booking_info": {
+      "booking_id": 5757399,
+      "cabin_class": "Economy",
+      "compensation_allowed": 76,
+      "destination": "DXB",
+      "flight_date": "2025-07-10",
+      "flight_number": 280,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 1825.91
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 175,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1017,
+      "fare_difference": 254.23,
+      "hotel_booking_id": 657220
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 1770,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-10",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-10",
+      "destination": "DXB",
+      "flight_number": 280,
+      "origin": "JFK",
+      "selected_flight_id": 1017
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3673633,
+    "booking_info": {
+      "booking_id": 23297625,
+      "cabin_class": "Business",
+      "compensation_allowed": 63,
+      "destination": "GRU",
+      "flight_date": "2025-06-19",
+      "flight_number": 4842,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5486.32
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 296,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9716,
+      "fare_difference": 221.15,
+      "hotel_booking_id": 545572
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 8497,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-19",
+      "destination": "GRU",
+      "flight_number": 4842,
+      "origin": "JFK",
+      "selected_flight_id": 9716
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5034920,
+    "booking_info": {
+      "booking_id": 6721120,
+      "cabin_class": "Business",
+      "compensation_allowed": 92,
+      "destination": "DXB",
+      "flight_date": "2025-06-21",
+      "flight_number": 9593,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 1311.43
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 52,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2910,
+      "fare_difference": 251.32,
+      "hotel_booking_id": 974194
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 9958,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-21",
+      "destination": "DXB",
+      "flight_number": 9593,
+      "origin": "ORD",
+      "selected_flight_id": 2910
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9833084,
+    "booking_info": {
+      "booking_id": 72820181,
+      "cabin_class": "Economy",
+      "compensation_allowed": 31,
+      "destination": "GRU",
+      "flight_date": "2025-07-08",
+      "flight_number": 6701,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6215.15
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 146,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6225,
+      "fare_difference": 153.86,
+      "hotel_booking_id": 542111
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 10724,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-08",
+      "destination": "GRU",
+      "flight_number": 6701,
+      "origin": "SFO",
+      "selected_flight_id": 6225
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6623657,
+    "booking_info": {
+      "booking_id": 98315896,
+      "cabin_class": "Business",
+      "compensation_allowed": 108,
+      "destination": "LHR",
+      "flight_date": "2025-06-25",
+      "flight_number": 5993,
+      "is_refundable": true,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 4011.12
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 586,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1741,
+      "fare_difference": 154.88,
+      "hotel_booking_id": 790711
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 11378,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-25",
+      "destination": "LHR",
+      "flight_number": 5993,
+      "origin": "LAX",
+      "selected_flight_id": 1741
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5292992,
+    "booking_info": {
+      "booking_id": 43915749,
+      "cabin_class": "Economy",
+      "compensation_allowed": 117,
+      "destination": "NRT",
+      "flight_date": "2025-06-19",
+      "flight_number": 4036,
+      "is_refundable": true,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 7196.2
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 44,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3103,
+      "fare_difference": 220.98,
+      "hotel_booking_id": 540943
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3491,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-19",
+      "destination": "NRT",
+      "flight_number": 4036,
+      "origin": "SEA",
+      "selected_flight_id": 3103
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4569385,
+    "booking_info": {
+      "booking_id": 13632559,
+      "cabin_class": "First",
+      "compensation_allowed": 72,
+      "destination": "EZE",
+      "flight_date": "2025-06-19",
+      "flight_number": 3490,
+      "is_refundable": false,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 8036.68
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 127,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 8951,
+      "fare_difference": 191.98,
+      "hotel_booking_id": 892771
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 89,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-19",
+      "destination": "EZE",
+      "flight_number": 3490,
+      "origin": "MIA",
+      "selected_flight_id": 8951
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7506981,
+    "booking_info": {
+      "booking_id": 57364369,
+      "cabin_class": "First",
+      "compensation_allowed": 109,
+      "destination": "LHR",
+      "flight_date": "2025-07-14",
+      "flight_number": 7285,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 1981.06
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 502,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3051,
+      "fare_difference": 210.82,
+      "hotel_booking_id": 890737
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2927,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-14",
+      "destination": "LHR",
+      "flight_number": 7285,
+      "origin": "JFK",
+      "selected_flight_id": 3051
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7368595,
+    "booking_info": {
+      "booking_id": 78005833,
+      "cabin_class": "Economy",
+      "compensation_allowed": 61,
+      "destination": "DXB",
+      "flight_date": "2025-06-06",
+      "flight_number": 7486,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 6758.21
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 105,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5131,
+      "fare_difference": 191.0,
+      "hotel_booking_id": 574812
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 3514,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-06",
+      "destination": "DXB",
+      "flight_number": 7486,
+      "origin": "BOS",
+      "selected_flight_id": 5131
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6543857,
+    "booking_info": {
+      "booking_id": 5977884,
+      "cabin_class": "Economy",
+      "compensation_allowed": 438,
+      "destination": "LHR",
+      "flight_date": "2025-06-01",
+      "flight_number": 1211,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": true,
+      "total_paid": 8898.38
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 148,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3830,
+      "fare_difference": 254.27,
+      "hotel_booking_id": 517108
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 9933,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-01",
+      "destination": "LHR",
+      "flight_number": 1211,
+      "origin": "BOS",
+      "selected_flight_id": 3830
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9291874,
+    "booking_info": {
+      "booking_id": 40859310,
+      "cabin_class": "First",
+      "compensation_allowed": 2,
+      "destination": "EZE",
+      "flight_date": "2025-07-04",
+      "flight_number": 4733,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 4185.23
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 185,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1790,
+      "fare_difference": 222.82,
+      "hotel_booking_id": 980149
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 3345,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-12",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-04",
+      "destination": "EZE",
+      "flight_number": 4733,
+      "origin": "ORD",
+      "selected_flight_id": 1790
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9953370,
+    "booking_info": {
+      "booking_id": 82618671,
+      "cabin_class": "Economy",
+      "compensation_allowed": 32,
+      "destination": "EZE",
+      "flight_date": "2025-06-08",
+      "flight_number": 1446,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 1099.32
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 41,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5353,
+      "fare_difference": 187.36,
+      "hotel_booking_id": 790073
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11042,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-08",
+      "destination": "EZE",
+      "flight_number": 1446,
+      "origin": "SFO",
+      "selected_flight_id": 5353
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9992073,
+    "booking_info": {
+      "booking_id": 91880344,
+      "cabin_class": "Business",
+      "compensation_allowed": 23,
+      "destination": "FRA",
+      "flight_date": "2025-06-26",
+      "flight_number": 4861,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 6505.95
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 94,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 7288,
+      "fare_difference": 182.13,
+      "hotel_booking_id": 792720
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11509,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-26",
+      "destination": "FRA",
+      "flight_number": 4861,
+      "origin": "LAX",
+      "selected_flight_id": 7288
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4299156,
+    "booking_info": {
+      "booking_id": 43125013,
+      "cabin_class": "Economy",
+      "compensation_allowed": 185,
+      "destination": "FRA",
+      "flight_date": "2025-07-04",
+      "flight_number": 6762,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 8853.71
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 415,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6010,
+      "fare_difference": 253.26,
+      "hotel_booking_id": 762034
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 68,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-04",
+      "destination": "FRA",
+      "flight_number": 6762,
+      "origin": "JFK",
+      "selected_flight_id": 6010
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7867835,
+    "booking_info": {
+      "booking_id": 21967096,
+      "cabin_class": "Business",
+      "compensation_allowed": 116,
+      "destination": "CDG",
+      "flight_date": "2025-06-07",
+      "flight_number": 2684,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 7792.24
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 113,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9708,
+      "fare_difference": 273.04,
+      "hotel_booking_id": 842586
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 7181,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-07",
+      "destination": "CDG",
+      "flight_number": 2684,
+      "origin": "JFK",
+      "selected_flight_id": 9708
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8488825,
+    "booking_info": {
+      "booking_id": 98001124,
+      "cabin_class": "Economy",
+      "compensation_allowed": 142,
+      "destination": "GRU",
+      "flight_date": "2025-07-12",
+      "flight_number": 386,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": true,
+      "total_paid": 6609.61
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 37,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3377,
+      "fare_difference": 291.82,
+      "hotel_booking_id": 590490
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 4915,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-12",
+      "destination": "GRU",
+      "flight_number": 386,
+      "origin": "LAX",
+      "selected_flight_id": 3377
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4470877,
+    "booking_info": {
+      "booking_id": 40703826,
+      "cabin_class": "Economy",
+      "compensation_allowed": 58,
+      "destination": "CDG",
+      "flight_date": "2025-07-11",
+      "flight_number": 2846,
+      "is_refundable": true,
+      "origin": "ATL",
+      "purchased_insurance": true,
+      "total_paid": 3162.51
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 43,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 209,
+      "fare_difference": 248.5,
+      "hotel_booking_id": 882240
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 1767,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-11",
+      "destination": "CDG",
+      "flight_number": 2846,
+      "origin": "ATL",
+      "selected_flight_id": 209
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8770121,
+    "booking_info": {
+      "booking_id": 19175442,
+      "cabin_class": "Economy",
+      "compensation_allowed": 119,
+      "destination": "FRA",
+      "flight_date": "2025-06-09",
+      "flight_number": 2271,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 5203.11
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 79,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5243,
+      "fare_difference": 189.97,
+      "hotel_booking_id": 637724
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 10410,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-09",
+      "destination": "FRA",
+      "flight_number": 2271,
+      "origin": "SFO",
+      "selected_flight_id": 5243
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6353590,
+    "booking_info": {
+      "booking_id": 47863348,
+      "cabin_class": "First",
+      "compensation_allowed": 580,
+      "destination": "SYD",
+      "flight_date": "2025-07-11",
+      "flight_number": 6970,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 836.18
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 148,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 5326,
+      "fare_difference": 150.27,
+      "hotel_booking_id": 705500
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6065,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-11",
+      "destination": "SYD",
+      "flight_number": 6970,
+      "origin": "BOS",
+      "selected_flight_id": 5326
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1557626,
+    "booking_info": {
+      "booking_id": 61020378,
+      "cabin_class": "Economy",
+      "compensation_allowed": 902,
+      "destination": "EZE",
+      "flight_date": "2025-06-08",
+      "flight_number": 4777,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 9581.35
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 33,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8134,
+      "fare_difference": 151.7,
+      "hotel_booking_id": 756652
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 5219,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-08",
+      "destination": "EZE",
+      "flight_number": 4777,
+      "origin": "ATL",
+      "selected_flight_id": 8134
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5031417,
+    "booking_info": {
+      "booking_id": 46036394,
+      "cabin_class": "First",
+      "compensation_allowed": 287,
+      "destination": "LHR",
+      "flight_date": "2025-06-13",
+      "flight_number": 9739,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 7446.5
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 20,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5214,
+      "fare_difference": 292.21,
+      "hotel_booking_id": 713431
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 8059,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-13",
+      "destination": "LHR",
+      "flight_number": 9739,
+      "origin": "SFO",
+      "selected_flight_id": 5214
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9913595,
+    "booking_info": {
+      "booking_id": 16174864,
+      "cabin_class": "Economy",
+      "compensation_allowed": 106,
+      "destination": "EZE",
+      "flight_date": "2025-06-28",
+      "flight_number": 5737,
+      "is_refundable": true,
+      "origin": "ATL",
+      "purchased_insurance": true,
+      "total_paid": 9548.74
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 17,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9646,
+      "fare_difference": 151.36,
+      "hotel_booking_id": 921291
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 8506,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-28",
+      "destination": "EZE",
+      "flight_number": 5737,
+      "origin": "ATL",
+      "selected_flight_id": 9646
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 8008055,
+    "booking_info": {
+      "booking_id": 89179704,
+      "cabin_class": "First",
+      "compensation_allowed": 267,
+      "destination": "LHR",
+      "flight_date": "2025-06-22",
+      "flight_number": 1219,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6263.96
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 127,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6885,
+      "fare_difference": 228.91,
+      "hotel_booking_id": 869663
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11103,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-02",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-22",
+      "destination": "LHR",
+      "flight_number": 1219,
+      "origin": "SFO",
+      "selected_flight_id": 6885
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4008937,
+    "booking_info": {
+      "booking_id": 1970269,
+      "cabin_class": "Business",
+      "compensation_allowed": 59,
+      "destination": "CDG",
+      "flight_date": "2025-06-20",
+      "flight_number": 8291,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 1589.13
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 296,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5165,
+      "fare_difference": 161.27,
+      "hotel_booking_id": 876657
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 5854,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-20",
+      "destination": "CDG",
+      "flight_number": 8291,
+      "origin": "SFO",
+      "selected_flight_id": 5165
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 1634609,
+    "booking_info": {
+      "booking_id": 5763252,
+      "cabin_class": "Economy",
+      "compensation_allowed": 308,
+      "destination": "CDG",
+      "flight_date": "2025-07-01",
+      "flight_number": 5247,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 2422.61
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 40,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1659,
+      "fare_difference": 183.91,
+      "hotel_booking_id": 501012
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 9398,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-01",
+      "destination": "CDG",
+      "flight_number": 5247,
+      "origin": "BOS",
+      "selected_flight_id": 1659
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5864130,
+    "booking_info": {
+      "booking_id": 91913319,
+      "cabin_class": "Business",
+      "compensation_allowed": 59,
+      "destination": "EZE",
+      "flight_date": "2025-06-04",
+      "flight_number": 2199,
+      "is_refundable": false,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 1826.65
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 12,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 9892,
+      "fare_difference": 192.0,
+      "hotel_booking_id": 517804
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 10092,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-04",
+      "destination": "EZE",
+      "flight_number": 2199,
+      "origin": "ORD",
+      "selected_flight_id": 9892
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3825556,
+    "booking_info": {
+      "booking_id": 26541726,
+      "cabin_class": "Business",
+      "compensation_allowed": 141,
+      "destination": "SYD",
+      "flight_date": "2025-06-29",
+      "flight_number": 5544,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 8945.08
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 123,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4088,
+      "fare_difference": 266.21,
+      "hotel_booking_id": 885047
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 4509,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-29",
+      "destination": "SYD",
+      "flight_number": 5544,
+      "origin": "SFO",
+      "selected_flight_id": 4088
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3949961,
+    "booking_info": {
+      "booking_id": 82637671,
+      "cabin_class": "First",
+      "compensation_allowed": 82,
+      "destination": "FRA",
+      "flight_date": "2025-06-03",
+      "flight_number": 4808,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": true,
+      "total_paid": 9091.45
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 45,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9226,
+      "fare_difference": 166.91,
+      "hotel_booking_id": 511526
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 7566,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-03",
+      "destination": "FRA",
+      "flight_number": 4808,
+      "origin": "SFO",
+      "selected_flight_id": 9226
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4791375,
+    "booking_info": {
+      "booking_id": 38099399,
+      "cabin_class": "Economy",
+      "compensation_allowed": 94,
+      "destination": "CDG",
+      "flight_date": "2025-06-20",
+      "flight_number": 3096,
+      "is_refundable": false,
+      "origin": "LAX",
+      "purchased_insurance": false,
+      "total_paid": 7530.34
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 2,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4128,
+      "fare_difference": 197.4,
+      "hotel_booking_id": 960101
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11484,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-08",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-20",
+      "destination": "CDG",
+      "flight_number": 3096,
+      "origin": "LAX",
+      "selected_flight_id": 4128
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 9753480,
+    "booking_info": {
+      "booking_id": 66162847,
+      "cabin_class": "Economy",
+      "compensation_allowed": 114,
+      "destination": "EZE",
+      "flight_date": "2025-06-05",
+      "flight_number": 9372,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9213.16
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 39,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 655,
+      "fare_difference": 204.99,
+      "hotel_booking_id": 735767
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5705,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-05",
+      "destination": "EZE",
+      "flight_number": 9372,
+      "origin": "JFK",
+      "selected_flight_id": 655
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 4829567,
+    "booking_info": {
+      "booking_id": 32224081,
+      "cabin_class": "Economy",
+      "compensation_allowed": 77,
+      "destination": "EZE",
+      "flight_date": "2025-06-24",
+      "flight_number": 1051,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": false,
+      "total_paid": 369.88
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 29,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3344,
+      "fare_difference": 162.21,
+      "hotel_booking_id": 768921
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11165,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-24",
+      "destination": "EZE",
+      "flight_number": 1051,
+      "origin": "CLT",
+      "selected_flight_id": 3344
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7356850,
+    "booking_info": {
+      "booking_id": 58700982,
+      "cabin_class": "Business",
+      "compensation_allowed": 151,
+      "destination": "SYD",
+      "flight_date": "2025-06-17",
+      "flight_number": 1863,
+      "is_refundable": false,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 2286.27
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 303,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6685,
+      "fare_difference": 258.07,
+      "hotel_booking_id": 840217
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5519,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-17",
+      "destination": "SYD",
+      "flight_number": 1863,
+      "origin": "SEA",
+      "selected_flight_id": 6685
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5046290,
+    "booking_info": {
+      "booking_id": 44463421,
+      "cabin_class": "First",
+      "compensation_allowed": 538,
+      "destination": "NRT",
+      "flight_date": "2025-06-04",
+      "flight_number": 5819,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": true,
+      "total_paid": 7294.96
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 486,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3948,
+      "fare_difference": 184.22,
+      "hotel_booking_id": 900195
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 6483,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-04",
+      "destination": "NRT",
+      "flight_number": 5819,
+      "origin": "BOS",
+      "selected_flight_id": 3948
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 5511570,
+    "booking_info": {
+      "booking_id": 3475012,
+      "cabin_class": "First",
+      "compensation_allowed": 65,
+      "destination": "YYZ",
+      "flight_date": "2025-06-12",
+      "flight_number": 7701,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 7545.91
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 22,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 7040,
+      "fare_difference": 157.61,
+      "hotel_booking_id": 967546
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 9118,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-15",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-12",
+      "destination": "YYZ",
+      "flight_number": 7701,
+      "origin": "SFO",
+      "selected_flight_id": 7040
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 2666611,
+    "booking_info": {
+      "booking_id": 53249458,
+      "cabin_class": "Business",
+      "compensation_allowed": 51,
+      "destination": "CDG",
+      "flight_date": "2025-06-18",
+      "flight_number": 1063,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 7533.22
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 156,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9507,
+      "fare_difference": 283.77,
+      "hotel_booking_id": 764609
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 8581,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-18",
+      "destination": "CDG",
+      "flight_number": 1063,
+      "origin": "SFO",
+      "selected_flight_id": 9507
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 6965660,
+    "booking_info": {
+      "booking_id": 71266728,
+      "cabin_class": "Business",
+      "compensation_allowed": 95,
+      "destination": "YYZ",
+      "flight_date": "2025-07-02",
+      "flight_number": 2454,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 9553.45
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 8,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6317,
+      "fare_difference": 267.09,
+      "hotel_booking_id": 686737
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5376,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-02",
+      "destination": "YYZ",
+      "flight_number": 2454,
+      "origin": "ATL",
+      "selected_flight_id": 6317
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3410028,
+    "booking_info": {
+      "booking_id": 54701521,
+      "cabin_class": "Economy",
+      "compensation_allowed": 62,
+      "destination": "FRA",
+      "flight_date": "2025-07-04",
+      "flight_number": 1020,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 3209.36
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 166,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7400,
+      "fare_difference": 279.79,
+      "hotel_booking_id": 941375
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 8318,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-04",
+      "destination": "FRA",
+      "flight_number": 1020,
+      "origin": "JFK",
+      "selected_flight_id": 7400
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 3064253,
+    "booking_info": {
+      "booking_id": 24320688,
+      "cabin_class": "Economy",
+      "compensation_allowed": 700,
+      "destination": "EZE",
+      "flight_date": "2025-06-01",
+      "flight_number": 4772,
+      "is_refundable": true,
+      "origin": "LAX",
+      "purchased_insurance": true,
+      "total_paid": 5995.5
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 33,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8761,
+      "fare_difference": 243.82,
+      "hotel_booking_id": 672498
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 6741,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-05",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-01",
+      "destination": "EZE",
+      "flight_number": 4772,
+      "origin": "LAX",
+      "selected_flight_id": 8761
+    }
+  },
+  {
+    "agent_sequence": [
+      "cancel_flight"
+    ],
+    "customer_id": 7466758,
+    "booking_info": {
+      "booking_id": 91915494,
+      "cabin_class": "First",
+      "compensation_allowed": 73,
+      "destination": "CDG",
+      "flight_date": "2025-06-02",
+      "flight_number": 2189,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 3458.04
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 31,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 1879,
+      "fare_difference": 211.14,
+      "hotel_booking_id": 926105
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 8653,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-09",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-02",
+      "destination": "CDG",
+      "flight_number": 2189,
+      "origin": "ATL",
+      "selected_flight_id": 1879
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1211469,
+    "booking_info": {
+      "booking_id": 45664460,
+      "cabin_class": "First",
+      "compensation_allowed": 474,
+      "destination": "CDG",
+      "flight_date": "2025-07-07",
+      "flight_number": 9006,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": false,
+      "total_paid": 114.67
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 131,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5602,
+      "fare_difference": 255.64,
+      "hotel_booking_id": 517833
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3634,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-07",
+      "destination": "CDG",
+      "flight_number": 9006,
+      "origin": "CLT",
+      "selected_flight_id": 5602
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8835843,
+    "booking_info": {
+      "booking_id": 82426611,
+      "cabin_class": "Business",
+      "compensation_allowed": 25,
+      "destination": "EZE",
+      "flight_date": "2025-06-05",
+      "flight_number": 9556,
+      "is_refundable": true,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 5139.54
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 164,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 4241,
+      "fare_difference": 169.68,
+      "hotel_booking_id": 940285
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 3108,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-05",
+      "destination": "EZE",
+      "flight_number": 9556,
+      "origin": "SEA",
+      "selected_flight_id": 4241
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3870566,
+    "booking_info": {
+      "booking_id": 2954193,
+      "cabin_class": "Business",
+      "compensation_allowed": 156,
+      "destination": "LHR",
+      "flight_date": "2025-06-10",
+      "flight_number": 4105,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 2512.42
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 104,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2165,
+      "fare_difference": 237.84,
+      "hotel_booking_id": 607715
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 6208,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-14",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-10",
+      "destination": "LHR",
+      "flight_number": 4105,
+      "origin": "JFK",
+      "selected_flight_id": 2165
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2608033,
+    "booking_info": {
+      "booking_id": 68510261,
+      "cabin_class": "Economy",
+      "compensation_allowed": 648,
+      "destination": "YYZ",
+      "flight_date": "2025-07-14",
+      "flight_number": 4160,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 6130.55
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 192,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 876,
+      "fare_difference": 244.19,
+      "hotel_booking_id": 510597
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 7394,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-14",
+      "destination": "YYZ",
+      "flight_number": 4160,
+      "origin": "MIA",
+      "selected_flight_id": 876
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 4475959,
+    "booking_info": {
+      "booking_id": 37822890,
+      "cabin_class": "Business",
+      "compensation_allowed": 352,
+      "destination": "GRU",
+      "flight_date": "2025-06-19",
+      "flight_number": 4551,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 4622.83
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 114,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1184,
+      "fare_difference": 235.69,
+      "hotel_booking_id": 638617
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 223,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-19",
+      "destination": "GRU",
+      "flight_number": 4551,
+      "origin": "SFO",
+      "selected_flight_id": 1184
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3183285,
+    "booking_info": {
+      "booking_id": 54160086,
+      "cabin_class": "Business",
+      "compensation_allowed": 146,
+      "destination": "CDG",
+      "flight_date": "2025-06-02",
+      "flight_number": 8426,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": true,
+      "total_paid": 1798.33
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 63,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6422,
+      "fare_difference": 229.54,
+      "hotel_booking_id": 823055
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 7693,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-02",
+      "destination": "CDG",
+      "flight_number": 8426,
+      "origin": "MIA",
+      "selected_flight_id": 6422
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8532089,
+    "booking_info": {
+      "booking_id": 65414311,
+      "cabin_class": "First",
+      "compensation_allowed": 13,
+      "destination": "CDG",
+      "flight_date": "2025-07-09",
+      "flight_number": 7450,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 1993.31
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 85,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2890,
+      "fare_difference": 299.68,
+      "hotel_booking_id": 624750
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 10850,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-09",
+      "destination": "CDG",
+      "flight_number": 7450,
+      "origin": "MIA",
+      "selected_flight_id": 2890
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3308881,
+    "booking_info": {
+      "booking_id": 65959870,
+      "cabin_class": "Economy",
+      "compensation_allowed": 620,
+      "destination": "GRU",
+      "flight_date": "2025-07-14",
+      "flight_number": 9903,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 8947.04
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 19,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6142,
+      "fare_difference": 159.3,
+      "hotel_booking_id": 738044
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5744,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-14",
+      "destination": "GRU",
+      "flight_number": 9903,
+      "origin": "ORD",
+      "selected_flight_id": 6142
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2533247,
+    "booking_info": {
+      "booking_id": 19662723,
+      "cabin_class": "Economy",
+      "compensation_allowed": 148,
+      "destination": "CDG",
+      "flight_date": "2025-06-10",
+      "flight_number": 6128,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 8058.63
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 10,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3750,
+      "fare_difference": 287.96,
+      "hotel_booking_id": 772931
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 904,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-10",
+      "destination": "CDG",
+      "flight_number": 6128,
+      "origin": "JFK",
+      "selected_flight_id": 3750
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 7851425,
+    "booking_info": {
+      "booking_id": 81438591,
+      "cabin_class": "Business",
+      "compensation_allowed": 654,
+      "destination": "MAD",
+      "flight_date": "2025-06-04",
+      "flight_number": 7809,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 3414.69
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 48,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4278,
+      "fare_difference": 270.38,
+      "hotel_booking_id": 987595
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 5215,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-04",
+      "destination": "MAD",
+      "flight_number": 7809,
+      "origin": "ORD",
+      "selected_flight_id": 4278
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8395523,
+    "booking_info": {
+      "booking_id": 74472064,
+      "cabin_class": "First",
+      "compensation_allowed": 169,
+      "destination": "YYZ",
+      "flight_date": "2025-06-02",
+      "flight_number": 1080,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": true,
+      "total_paid": 5132.1
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 19,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6528,
+      "fare_difference": 219.11,
+      "hotel_booking_id": 946834
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 2234,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-09",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-02",
+      "destination": "YYZ",
+      "flight_number": 1080,
+      "origin": "SFO",
+      "selected_flight_id": 6528
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 9388325,
+    "booking_info": {
+      "booking_id": 90410469,
+      "cabin_class": "Business",
+      "compensation_allowed": 37,
+      "destination": "CDG",
+      "flight_date": "2025-06-11",
+      "flight_number": 2056,
+      "is_refundable": false,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 6210.35
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 46,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8089,
+      "fare_difference": 158.33,
+      "hotel_booking_id": 526457
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 5045,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-11",
+      "destination": "CDG",
+      "flight_number": 2056,
+      "origin": "MIA",
+      "selected_flight_id": 8089
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 9815045,
+    "booking_info": {
+      "booking_id": 78777806,
+      "cabin_class": "Business",
+      "compensation_allowed": 28,
+      "destination": "NRT",
+      "flight_date": "2025-07-03",
+      "flight_number": 1390,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 4592.75
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 468,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 242,
+      "fare_difference": 226.84,
+      "hotel_booking_id": 674211
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 4022,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-03",
+      "destination": "NRT",
+      "flight_number": 1390,
+      "origin": "SFO",
+      "selected_flight_id": 242
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2194017,
+    "booking_info": {
+      "booking_id": 80216544,
+      "cabin_class": "Economy",
+      "compensation_allowed": 164,
+      "destination": "DXB",
+      "flight_date": "2025-07-13",
+      "flight_number": 5888,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": true,
+      "total_paid": 9279.04
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 140,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6647,
+      "fare_difference": 270.32,
+      "hotel_booking_id": 965542
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 11275,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-13",
+      "destination": "DXB",
+      "flight_number": 5888,
+      "origin": "MIA",
+      "selected_flight_id": 6647
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 7878074,
+    "booking_info": {
+      "booking_id": 58676975,
+      "cabin_class": "Business",
+      "compensation_allowed": 412,
+      "destination": "EZE",
+      "flight_date": "2025-07-04",
+      "flight_number": 1106,
+      "is_refundable": false,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 741.81
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 600,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8493,
+      "fare_difference": 244.02,
+      "hotel_booking_id": 691502
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 10570,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-04",
+      "destination": "EZE",
+      "flight_number": 1106,
+      "origin": "MIA",
+      "selected_flight_id": 8493
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 5085495,
+    "booking_info": {
+      "booking_id": 94417479,
+      "cabin_class": "Economy",
+      "compensation_allowed": 11,
+      "destination": "LHR",
+      "flight_date": "2025-06-27",
+      "flight_number": 3857,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 761.89
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 272,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 2164,
+      "fare_difference": 215.42,
+      "hotel_booking_id": 742475
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 3930,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-27",
+      "destination": "LHR",
+      "flight_number": 3857,
+      "origin": "ORD",
+      "selected_flight_id": 2164
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2148764,
+    "booking_info": {
+      "booking_id": 30643094,
+      "cabin_class": "First",
+      "compensation_allowed": 937,
+      "destination": "SYD",
+      "flight_date": "2025-06-06",
+      "flight_number": 8781,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5298.7
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 36,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 3113,
+      "fare_difference": 207.75,
+      "hotel_booking_id": 816531
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11535,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-08",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-06",
+      "destination": "SYD",
+      "flight_number": 8781,
+      "origin": "JFK",
+      "selected_flight_id": 3113
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 5157031,
+    "booking_info": {
+      "booking_id": 18984355,
+      "cabin_class": "Economy",
+      "compensation_allowed": 889,
+      "destination": "GRU",
+      "flight_date": "2025-06-27",
+      "flight_number": 7162,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 3686.02
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 168,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 3333,
+      "fare_difference": 216.28,
+      "hotel_booking_id": 942576
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 8824,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-27",
+      "destination": "GRU",
+      "flight_number": 7162,
+      "origin": "BOS",
+      "selected_flight_id": 3333
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 6449624,
+    "booking_info": {
+      "booking_id": 61540890,
+      "cabin_class": "Economy",
+      "compensation_allowed": 93,
+      "destination": "EZE",
+      "flight_date": "2025-06-03",
+      "flight_number": 8563,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 7887.54
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 100,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6439,
+      "fare_difference": 227.96,
+      "hotel_booking_id": 926436
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 1204,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-03",
+      "destination": "EZE",
+      "flight_number": 8563,
+      "origin": "MIA",
+      "selected_flight_id": 6439
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1236572,
+    "booking_info": {
+      "booking_id": 65455782,
+      "cabin_class": "Economy",
+      "compensation_allowed": 5,
+      "destination": "DXB",
+      "flight_date": "2025-06-09",
+      "flight_number": 3829,
+      "is_refundable": true,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 5214.88
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 583,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1776,
+      "fare_difference": 175.1,
+      "hotel_booking_id": 909391
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 8550,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-09",
+      "destination": "DXB",
+      "flight_number": 3829,
+      "origin": "BOS",
+      "selected_flight_id": 1776
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3981043,
+    "booking_info": {
+      "booking_id": 23401439,
+      "cabin_class": "Business",
+      "compensation_allowed": 163,
+      "destination": "EZE",
+      "flight_date": "2025-07-08",
+      "flight_number": 9025,
+      "is_refundable": true,
+      "origin": "ORD",
+      "purchased_insurance": false,
+      "total_paid": 3666.14
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 284,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 1232,
+      "fare_difference": 254.93,
+      "hotel_booking_id": 786697
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 9631,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-13",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-08",
+      "destination": "EZE",
+      "flight_number": 9025,
+      "origin": "ORD",
+      "selected_flight_id": 1232
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 9083507,
+    "booking_info": {
+      "booking_id": 82725201,
+      "cabin_class": "Economy",
+      "compensation_allowed": 139,
+      "destination": "DXB",
+      "flight_date": "2025-06-02",
+      "flight_number": 8842,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6175.49
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 48,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6703,
+      "fare_difference": 295.67,
+      "hotel_booking_id": 790231
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2133,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-02",
+      "destination": "DXB",
+      "flight_number": 8842,
+      "origin": "SFO",
+      "selected_flight_id": 6703
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 6994568,
+    "booking_info": {
+      "booking_id": 86315969,
+      "cabin_class": "Economy",
+      "compensation_allowed": 957,
+      "destination": "SYD",
+      "flight_date": "2025-06-20",
+      "flight_number": 158,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 3604.84
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 28,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 379,
+      "fare_difference": 293.59,
+      "hotel_booking_id": 862648
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 7094,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-20",
+      "destination": "SYD",
+      "flight_number": 158,
+      "origin": "BOS",
+      "selected_flight_id": 379
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 6916894,
+    "booking_info": {
+      "booking_id": 58313522,
+      "cabin_class": "Economy",
+      "compensation_allowed": 200,
+      "destination": "MAD",
+      "flight_date": "2025-07-08",
+      "flight_number": 3236,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 1457.39
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 185,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4312,
+      "fare_difference": 224.65,
+      "hotel_booking_id": 736015
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6137,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-04",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-08",
+      "destination": "MAD",
+      "flight_number": 3236,
+      "origin": "JFK",
+      "selected_flight_id": 4312
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8421741,
+    "booking_info": {
+      "booking_id": 14115838,
+      "cabin_class": "Business",
+      "compensation_allowed": 127,
+      "destination": "EZE",
+      "flight_date": "2025-06-10",
+      "flight_number": 4765,
+      "is_refundable": false,
+      "origin": "RDU",
+      "purchased_insurance": false,
+      "total_paid": 6008.25
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 13,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 200,
+      "fare_difference": 235.23,
+      "hotel_booking_id": 624453
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 7099,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-10",
+      "destination": "EZE",
+      "flight_number": 4765,
+      "origin": "RDU",
+      "selected_flight_id": 200
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 4159637,
+    "booking_info": {
+      "booking_id": 5385116,
+      "cabin_class": "Business",
+      "compensation_allowed": 115,
+      "destination": "CDG",
+      "flight_date": "2025-07-15",
+      "flight_number": 8686,
+      "is_refundable": false,
+      "origin": "SEA",
+      "purchased_insurance": false,
+      "total_paid": 9746.76
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 9,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 9819,
+      "fare_difference": 245.4,
+      "hotel_booking_id": 828594
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 5449,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-01",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-15",
+      "destination": "CDG",
+      "flight_number": 8686,
+      "origin": "SEA",
+      "selected_flight_id": 9819
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2872183,
+    "booking_info": {
+      "booking_id": 79548116,
+      "cabin_class": "Economy",
+      "compensation_allowed": 151,
+      "destination": "YYZ",
+      "flight_date": "2025-07-12",
+      "flight_number": 7016,
+      "is_refundable": false,
+      "origin": "RDU",
+      "purchased_insurance": false,
+      "total_paid": 8191.61
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 180,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 4408,
+      "fare_difference": 186.67,
+      "hotel_booking_id": 546635
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 7018,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-07",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-12",
+      "destination": "YYZ",
+      "flight_number": 7016,
+      "origin": "RDU",
+      "selected_flight_id": 4408
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1966560,
+    "booking_info": {
+      "booking_id": 93399285,
+      "cabin_class": "First",
+      "compensation_allowed": 137,
+      "destination": "LHR",
+      "flight_date": "2025-06-18",
+      "flight_number": 2552,
+      "is_refundable": true,
+      "origin": "RDU",
+      "purchased_insurance": false,
+      "total_paid": 5659.3
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 11,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 1342,
+      "fare_difference": 168.8,
+      "hotel_booking_id": 606115
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 1231,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-14",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-18",
+      "destination": "LHR",
+      "flight_number": 2552,
+      "origin": "RDU",
+      "selected_flight_id": 1342
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1095693,
+    "booking_info": {
+      "booking_id": 90414791,
+      "cabin_class": "Economy",
+      "compensation_allowed": 4,
+      "destination": "EZE",
+      "flight_date": "2025-06-24",
+      "flight_number": 6997,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 9295.21
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 86,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 4825,
+      "fare_difference": 245.35,
+      "hotel_booking_id": 880665
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 5234,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-09",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-24",
+      "destination": "EZE",
+      "flight_number": 6997,
+      "origin": "JFK",
+      "selected_flight_id": 4825
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8338249,
+    "booking_info": {
+      "booking_id": 81192750,
+      "cabin_class": "Business",
+      "compensation_allowed": 20,
+      "destination": "EZE",
+      "flight_date": "2025-06-06",
+      "flight_number": 3839,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 4868.99
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 39,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 866,
+      "fare_difference": 296.32,
+      "hotel_booking_id": 824702
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": true,
+      "loyalty_points": 10561,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-06",
+      "destination": "EZE",
+      "flight_number": 3839,
+      "origin": "JFK",
+      "selected_flight_id": 866
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2401320,
+    "booking_info": {
+      "booking_id": 9602149,
+      "cabin_class": "Economy",
+      "compensation_allowed": 135,
+      "destination": "CDG",
+      "flight_date": "2025-06-11",
+      "flight_number": 5081,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 563.27
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 59,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7470,
+      "fare_difference": 182.51,
+      "hotel_booking_id": 753618
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 9242,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-11",
+      "destination": "CDG",
+      "flight_number": 5081,
+      "origin": "MIA",
+      "selected_flight_id": 7470
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1744091,
+    "booking_info": {
+      "booking_id": 51962216,
+      "cabin_class": "First",
+      "compensation_allowed": 143,
+      "destination": "FRA",
+      "flight_date": "2025-06-25",
+      "flight_number": 2216,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 4111.5
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 134,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 8613,
+      "fare_difference": 154.15,
+      "hotel_booking_id": 770203
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 4361,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-06-25",
+      "destination": "FRA",
+      "flight_number": 2216,
+      "origin": "SFO",
+      "selected_flight_id": 8613
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 5664113,
+    "booking_info": {
+      "booking_id": 77098212,
+      "cabin_class": "Business",
+      "compensation_allowed": 69,
+      "destination": "EZE",
+      "flight_date": "2025-06-10",
+      "flight_number": 6153,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": true,
+      "total_paid": 213.48
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 154,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6592,
+      "fare_difference": 232.99,
+      "hotel_booking_id": 945789
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 10403,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-10",
+      "destination": "EZE",
+      "flight_number": 6153,
+      "origin": "SFO",
+      "selected_flight_id": 6592
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3480638,
+    "booking_info": {
+      "booking_id": 74273851,
+      "cabin_class": "Economy",
+      "compensation_allowed": 150,
+      "destination": "NRT",
+      "flight_date": "2025-06-16",
+      "flight_number": 4048,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5095.1
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 141,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6363,
+      "fare_difference": 261.78,
+      "hotel_booking_id": 813271
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 10346,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-06",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-16",
+      "destination": "NRT",
+      "flight_number": 4048,
+      "origin": "JFK",
+      "selected_flight_id": 6363
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1481988,
+    "booking_info": {
+      "booking_id": 70061935,
+      "cabin_class": "Business",
+      "compensation_allowed": 680,
+      "destination": "GRU",
+      "flight_date": "2025-06-13",
+      "flight_number": 7760,
+      "is_refundable": false,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 1260.95
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 179,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 5759,
+      "fare_difference": 260.92,
+      "hotel_booking_id": 739936
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 1081,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-10",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-13",
+      "destination": "GRU",
+      "flight_number": 7760,
+      "origin": "ATL",
+      "selected_flight_id": 5759
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3585465,
+    "booking_info": {
+      "booking_id": 16321427,
+      "cabin_class": "Economy",
+      "compensation_allowed": 136,
+      "destination": "SYD",
+      "flight_date": "2025-07-09",
+      "flight_number": 4034,
+      "is_refundable": false,
+      "origin": "SEA",
+      "purchased_insurance": true,
+      "total_paid": 4016.66
+    },
+    "flight_info": {
+      "delay_reason": "Air Traffic Control",
+      "estimated_delay_minutes": 36,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8504,
+      "fare_difference": 254.48,
+      "hotel_booking_id": 728901
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": true,
+      "loyalty_points": 1855,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-09",
+      "destination": "SYD",
+      "flight_number": 4034,
+      "origin": "SEA",
+      "selected_flight_id": 8504
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 7069913,
+    "booking_info": {
+      "booking_id": 24394872,
+      "cabin_class": "Business",
+      "compensation_allowed": 97,
+      "destination": "NRT",
+      "flight_date": "2025-06-01",
+      "flight_number": 9128,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5726.83
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 103,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 5879,
+      "fare_difference": 243.51,
+      "hotel_booking_id": 812664
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 2958,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-15",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-01",
+      "destination": "NRT",
+      "flight_number": 9128,
+      "origin": "JFK",
+      "selected_flight_id": 5879
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 5150577,
+    "booking_info": {
+      "booking_id": 35836683,
+      "cabin_class": "Business",
+      "compensation_allowed": 116,
+      "destination": "CDG",
+      "flight_date": "2025-06-21",
+      "flight_number": 7022,
+      "is_refundable": false,
+      "origin": "BOS",
+      "purchased_insurance": false,
+      "total_paid": 2348.87
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 5,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 7563,
+      "fare_difference": 290.34,
+      "hotel_booking_id": 938024
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 1945,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-07",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-21",
+      "destination": "CDG",
+      "flight_number": 7022,
+      "origin": "BOS",
+      "selected_flight_id": 7563
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 5172075,
+    "booking_info": {
+      "booking_id": 57832923,
+      "cabin_class": "Economy",
+      "compensation_allowed": 890,
+      "destination": "NRT",
+      "flight_date": "2025-06-25",
+      "flight_number": 3776,
+      "is_refundable": true,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 3103.6
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 52,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2380,
+      "fare_difference": 289.35,
+      "hotel_booking_id": 714708
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11962,
+      "special_assistance": "Visual Assistance"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-25",
+      "destination": "NRT",
+      "flight_number": 3776,
+      "origin": "JFK",
+      "selected_flight_id": 2380
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3490460,
+    "booking_info": {
+      "booking_id": 19545175,
+      "cabin_class": "Economy",
+      "compensation_allowed": 177,
+      "destination": "DXB",
+      "flight_date": "2025-06-23",
+      "flight_number": 2750,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": true,
+      "total_paid": 4645.01
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 291,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 625,
+      "fare_difference": 265.65,
+      "hotel_booking_id": 589411
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 1473,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-05",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-23",
+      "destination": "DXB",
+      "flight_number": 2750,
+      "origin": "MIA",
+      "selected_flight_id": 625
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8192272,
+    "booking_info": {
+      "booking_id": 15578852,
+      "cabin_class": "Economy",
+      "compensation_allowed": 139,
+      "destination": "CDG",
+      "flight_date": "2025-06-24",
+      "flight_number": 2708,
+      "is_refundable": true,
+      "origin": "MIA",
+      "purchased_insurance": false,
+      "total_paid": 6375.01
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 76,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 1141,
+      "fare_difference": 193.8,
+      "hotel_booking_id": 566148
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 4482,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-05",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-24",
+      "destination": "CDG",
+      "flight_number": 2708,
+      "origin": "MIA",
+      "selected_flight_id": 1141
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3374965,
+    "booking_info": {
+      "booking_id": 78004052,
+      "cabin_class": "Business",
+      "compensation_allowed": 81,
+      "destination": "LHR",
+      "flight_date": "2025-06-29",
+      "flight_number": 8903,
+      "is_refundable": true,
+      "origin": "ATL",
+      "purchased_insurance": false,
+      "total_paid": 5668.56
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 76,
+      "status": "On Time"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5386,
+      "fare_difference": 265.77,
+      "hotel_booking_id": 773298
+    },
+    "traveler_info": {
+      "frequent_traveler_status": null,
+      "is_blacklisted": false,
+      "loyalty_points": 1005,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Middle",
+      "wants_rebook": true,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-29",
+      "destination": "LHR",
+      "flight_number": 8903,
+      "origin": "ATL",
+      "selected_flight_id": 5386
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 8649905,
+    "booking_info": {
+      "booking_id": 50063031,
+      "cabin_class": "Economy",
+      "compensation_allowed": 170,
+      "destination": "EZE",
+      "flight_date": "2025-06-28",
+      "flight_number": 3711,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6788.41
+    },
+    "flight_info": {
+      "delay_reason": "Crew Issue",
+      "estimated_delay_minutes": 131,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 5725,
+      "fare_difference": 198.36,
+      "hotel_booking_id": 678574
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 8827,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-03",
+      "seat_preference": "Window",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-28",
+      "destination": "EZE",
+      "flight_number": 3711,
+      "origin": "SFO",
+      "selected_flight_id": 5725
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 3731957,
+    "booking_info": {
+      "booking_id": 68132520,
+      "cabin_class": "Economy",
+      "compensation_allowed": 409,
+      "destination": "DXB",
+      "flight_date": "2025-07-09",
+      "flight_number": 9307,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 6493.48
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 9,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 6355,
+      "fare_difference": 250.34,
+      "hotel_booking_id": 942319
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 7064,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-07-09",
+      "destination": "DXB",
+      "flight_number": 9307,
+      "origin": "SFO",
+      "selected_flight_id": 6355
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 4675908,
+    "booking_info": {
+      "booking_id": 52254707,
+      "cabin_class": "First",
+      "compensation_allowed": 138,
+      "destination": "SYD",
+      "flight_date": "2025-07-09",
+      "flight_number": 3810,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 5365.93
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 9,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6810,
+      "fare_difference": 203.23,
+      "hotel_booking_id": 847275
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Platinum",
+      "is_blacklisted": false,
+      "loyalty_points": 8665,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": true,
+      "return_date": "2025-08-01",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-09",
+      "destination": "SYD",
+      "flight_number": 3810,
+      "origin": "JFK",
+      "selected_flight_id": 6810
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 4260851,
+    "booking_info": {
+      "booking_id": 5749195,
+      "cabin_class": "Economy",
+      "compensation_allowed": 18,
+      "destination": "YYZ",
+      "flight_date": "2025-06-18",
+      "flight_number": 8820,
+      "is_refundable": false,
+      "origin": "CLT",
+      "purchased_insurance": true,
+      "total_paid": 3680.38
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 34,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 8576,
+      "fare_difference": 160.72,
+      "hotel_booking_id": 684340
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 6064,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-11",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-18",
+      "destination": "YYZ",
+      "flight_number": 8820,
+      "origin": "CLT",
+      "selected_flight_id": 8576
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 9271597,
+    "booking_info": {
+      "booking_id": 92790700,
+      "cabin_class": "Economy",
+      "compensation_allowed": 159,
+      "destination": "DXB",
+      "flight_date": "2025-06-13",
+      "flight_number": 6739,
+      "is_refundable": false,
+      "origin": "JFK",
+      "purchased_insurance": false,
+      "total_paid": 4021.35
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 53,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Debit Card"
+    },
+    "search_results": {
+      "alternate_flights": 6542,
+      "fare_difference": 170.63,
+      "hotel_booking_id": 779457
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 11737,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-02",
+      "seat_preference": "Window",
+      "wants_rebook": true,
+      "cabin_preference": "Economy",
+      "departure_date": "2025-06-13",
+      "destination": "DXB",
+      "flight_number": 6739,
+      "origin": "JFK",
+      "selected_flight_id": 6542
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 1743503,
+    "booking_info": {
+      "booking_id": 34638894,
+      "cabin_class": "Business",
+      "compensation_allowed": 520,
+      "destination": "MAD",
+      "flight_date": "2025-06-03",
+      "flight_number": 6786,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 1060.2
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 117,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 5069,
+      "fare_difference": 272.12,
+      "hotel_booking_id": 869718
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 5143,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-08",
+      "seat_preference": "Middle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-06-03",
+      "destination": "MAD",
+      "flight_number": 6786,
+      "origin": "SFO",
+      "selected_flight_id": 5069
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 2445062,
+    "booking_info": {
+      "booking_id": 94403769,
+      "cabin_class": "Business",
+      "compensation_allowed": 3,
+      "destination": "YYZ",
+      "flight_date": "2025-07-05",
+      "flight_number": 7043,
+      "is_refundable": true,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 7824.21
+    },
+    "flight_info": {
+      "delay_reason": "Weather",
+      "estimated_delay_minutes": 74,
+      "status": "Cancelled"
+    },
+    "payment_method": {
+      "payment_type": "Credit Card"
+    },
+    "search_results": {
+      "alternate_flights": 2041,
+      "fare_difference": 270.44,
+      "hotel_booking_id": 819292
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": false,
+      "loyalty_points": 538,
+      "special_assistance": "Wheelchair"
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-12",
+      "seat_preference": "Aisle",
+      "wants_rebook": false,
+      "cabin_preference": "Business",
+      "departure_date": "2025-07-05",
+      "destination": "YYZ",
+      "flight_number": 7043,
+      "origin": "SFO",
+      "selected_flight_id": 2041
+    }
+  },
+  {
+    "agent_sequence": [
+      "book_flight",
+      "cancel_flight"
+    ],
+    "customer_id": 7424977,
+    "booking_info": {
+      "booking_id": 22036424,
+      "cabin_class": "First",
+      "compensation_allowed": 46,
+      "destination": "DXB",
+      "flight_date": "2025-07-13",
+      "flight_number": 7731,
+      "is_refundable": false,
+      "origin": "SFO",
+      "purchased_insurance": false,
+      "total_paid": 8512.43
+    },
+    "flight_info": {
+      "delay_reason": "Mechanical",
+      "estimated_delay_minutes": 52,
+      "status": "Delayed"
+    },
+    "payment_method": {
+      "payment_type": "Points"
+    },
+    "search_results": {
+      "alternate_flights": 520,
+      "fare_difference": 222.35,
+      "hotel_booking_id": 786689
+    },
+    "traveler_info": {
+      "frequent_traveler_status": "Gold",
+      "is_blacklisted": true,
+      "loyalty_points": 10310,
+      "special_assistance": null
+    },
+    "user_provided_info": {
+      "change_flight": false,
+      "return_date": "2025-08-03",
+      "seat_preference": "Aisle",
+      "wants_rebook": true,
+      "cabin_preference": "First",
+      "departure_date": "2025-07-13",
+      "destination": "DXB",
+      "flight_number": 7731,
+      "origin": "SFO",
+      "selected_flight_id": 520
+    }
+  }
+]

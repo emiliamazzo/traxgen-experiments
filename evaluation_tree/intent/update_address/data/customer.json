@@ -1,0 +1,2102 @@
+[
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7999943,
+    "manager_id": 6659236,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 267457,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 624561,
+      "pto_balance": 4
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "123 Maple St, Springfield, IL 62704",
+      "end_date": "2025-06-23",
+      "new_phone": 9939835200,
+      "reactivation_date": "2025-06-11",
+      "start_date": "2025-06-03",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6981048,
+    "manager_id": 9636199,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 741588,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 753078,
+      "pto_balance": 3
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "456 Oak Ave, Boston, MA 02118",
+      "end_date": "2025-06-19",
+      "new_phone": 5317396176,
+      "reactivation_date": "2025-06-04",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1048409,
+    "manager_id": 6030953,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 266094,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 689967,
+      "pto_balance": 5
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "321 Birch Ln, Seattle, WA 98101",
+      "end_date": "2025-06-21",
+      "new_phone": 1061330429,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5850003,
+    "manager_id": 3256067,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 322315,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 168433,
+      "pto_balance": 10
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "Baker Street 221B, London, UK",
+      "end_date": "2025-06-21",
+      "new_phone": 8822306638,
+      "reactivation_date": "2025-06-13",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2095769,
+    "manager_id": 3575132,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 258626,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 874550,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-27",
+      "new_phone": 1655314108,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1436169,
+    "manager_id": 3412235,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 509686,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 294319,
+      "pto_balance": 3
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "432 Rosewood St, Chicago, IL 60601",
+      "end_date": "2025-06-16",
+      "new_phone": 4534668289,
+      "reactivation_date": "2025-06-01",
+      "start_date": "2025-06-09",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4889124,
+    "manager_id": 1412915,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 271063,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 222968,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "12 Grimmauld Place, London, UK",
+      "end_date": "2025-06-22",
+      "new_phone": 6492921730,
+      "reactivation_date": "2025-06-02",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6597103,
+    "manager_id": 1732544,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 470976,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 244118,
+      "pto_balance": 12
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "742 Evergreen Terrace, Springfield, USA",
+      "end_date": "2025-06-25",
+      "new_phone": 9571255928,
+      "reactivation_date": "2025-06-07",
+      "start_date": "2025-06-12",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2785864,
+    "manager_id": 6093637,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 831405,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 958028,
+      "pto_balance": 8
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-20",
+      "new_phone": 1456394009,
+      "reactivation_date": "2025-06-04",
+      "start_date": "2025-06-03",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3935318,
+    "manager_id": 5158752,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 262229,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 498875,
+      "pto_balance": 6
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-22",
+      "new_phone": 1705930622,
+      "reactivation_date": "2025-06-15",
+      "start_date": "2025-06-04",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9518285,
+    "manager_id": 6626160,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 232672,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 587377,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-22",
+      "new_phone": 7547916178,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-07",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8338020,
+    "manager_id": 5178281,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 306723,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 197483,
+      "pto_balance": 14
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "Baker Street 221B, London, UK",
+      "end_date": "2025-06-18",
+      "new_phone": 3578076841,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-04",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6708182,
+    "manager_id": 7642792,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 536554,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 785788,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-27",
+      "new_phone": 5796465285,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2311116,
+    "manager_id": 1795980,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 546389,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 628150,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "742 Evergreen Terrace, Springfield, USA",
+      "end_date": "2025-06-22",
+      "new_phone": 2223117045,
+      "reactivation_date": "2025-06-02",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5039910,
+    "manager_id": 8083267,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 515972,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 778028,
+      "pto_balance": 8
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-18",
+      "new_phone": 7573578385,
+      "reactivation_date": "2025-06-10",
+      "start_date": "2025-06-14",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5549803,
+    "manager_id": 1158723,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 142999,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 819259,
+      "pto_balance": 6
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "742 Evergreen Terrace, Springfield, USA",
+      "end_date": "2025-06-21",
+      "new_phone": 9349764015,
+      "reactivation_date": "2025-06-10",
+      "start_date": "2025-06-14",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9299165,
+    "manager_id": 5422540,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 447111,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 614604,
+      "pto_balance": 3
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-29",
+      "new_phone": 7751164505,
+      "reactivation_date": "2025-06-12",
+      "start_date": "2025-06-04",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9832102,
+    "manager_id": 1258579,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 911615,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 382774,
+      "pto_balance": 1
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-21",
+      "new_phone": 6876246755,
+      "reactivation_date": "2025-06-07",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1967815,
+    "manager_id": 5957988,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 220231,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 556362,
+      "pto_balance": 8
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-25",
+      "new_phone": 9787921618,
+      "reactivation_date": "2025-06-01",
+      "start_date": "2025-06-11",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9200316,
+    "manager_id": 5825924,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 633631,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 904234,
+      "pto_balance": 11
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "321 Birch Ln, Seattle, WA 98101",
+      "end_date": "2025-06-20",
+      "new_phone": 5417949319,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6144671,
+    "manager_id": 3641059,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 842435,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 244415,
+      "pto_balance": 12
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-24",
+      "new_phone": 1131673191,
+      "reactivation_date": "2025-06-08",
+      "start_date": "2025-06-07",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8986775,
+    "manager_id": 4169053,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 812548,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 937376,
+      "pto_balance": 7
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "123 Avenida de la Constitucion, Madrid, Spain",
+      "end_date": "2025-06-23",
+      "new_phone": 2223401114,
+      "reactivation_date": "2025-06-15",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4425226,
+    "manager_id": 4954739,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 747209,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 387418,
+      "pto_balance": 13
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-18",
+      "new_phone": 2242678493,
+      "reactivation_date": "2025-06-11",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4897513,
+    "manager_id": 4184173,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 597718,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 743265,
+      "pto_balance": 11
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "456 Rue de Rivoli, Paris, France",
+      "end_date": "2025-06-20",
+      "new_phone": 1622088899,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9202522,
+    "manager_id": 1317062,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 381128,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 387276,
+      "pto_balance": 0
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "123 Maple St, Springfield, IL 62704",
+      "end_date": "2025-06-26",
+      "new_phone": 6684448897,
+      "reactivation_date": "2025-06-07",
+      "start_date": "2025-06-12",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1298206,
+    "manager_id": 8393101,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 489796,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 643260,
+      "pto_balance": 10
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-16",
+      "new_phone": 4346882672,
+      "reactivation_date": "2025-06-10",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2957911,
+    "manager_id": 4075176,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 168795,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 111646,
+      "pto_balance": 14
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "123 Avenida de la Constitucion, Madrid, Spain",
+      "end_date": "2025-06-21",
+      "new_phone": 6414032258,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5638677,
+    "manager_id": 5208763,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 899153,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 113943,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-19",
+      "new_phone": 1118460204,
+      "reactivation_date": "2025-06-04",
+      "start_date": "2025-06-10",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9353335,
+    "manager_id": 4157330,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 981627,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 670514,
+      "pto_balance": 4
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "987 Cedar Blvd, Los Angeles, CA 90001",
+      "end_date": "2025-06-18",
+      "new_phone": 7072772863,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4395764,
+    "manager_id": 8640737,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 376679,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 411784,
+      "pto_balance": 12
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "123 Avenida de la Constitucion, Madrid, Spain",
+      "end_date": "2025-06-26",
+      "new_phone": 1913312365,
+      "reactivation_date": "2025-06-08",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4060341,
+    "manager_id": 2466308,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 570869,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 857148,
+      "pto_balance": 6
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "432 Rosewood St, Chicago, IL 60601",
+      "end_date": "2025-06-23",
+      "new_phone": 9882049820,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5463382,
+    "manager_id": 3949399,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 797091,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 686825,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "432 Rosewood St, Chicago, IL 60601",
+      "end_date": "2025-06-30",
+      "new_phone": 4722968624,
+      "reactivation_date": "2025-06-08",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2704089,
+    "manager_id": 7500922,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 774521,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 462896,
+      "pto_balance": 12
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-27",
+      "new_phone": 5505417533,
+      "reactivation_date": "2025-06-14",
+      "start_date": "2025-06-15",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5123993,
+    "manager_id": 7451110,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 785536,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 762543,
+      "pto_balance": 8
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "123 Avenida de la Constitucion, Madrid, Spain",
+      "end_date": "2025-06-23",
+      "new_phone": 6818507321,
+      "reactivation_date": "2025-06-04",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3143354,
+    "manager_id": 9563625,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 217955,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 392164,
+      "pto_balance": 14
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "456 Rue de Rivoli, Paris, France",
+      "end_date": "2025-06-25",
+      "new_phone": 5308719426,
+      "reactivation_date": "2025-06-01",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7714222,
+    "manager_id": 7738004,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 530745,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 190240,
+      "pto_balance": 3
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-27",
+      "new_phone": 6945618947,
+      "reactivation_date": "2025-06-10",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1744072,
+    "manager_id": 6311217,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 603383,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 502269,
+      "pto_balance": 2
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-20",
+      "new_phone": 8266225004,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7317859,
+    "manager_id": 5554553,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 999651,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 210551,
+      "pto_balance": 8
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-23",
+      "new_phone": 8701451047,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4033155,
+    "manager_id": 6872047,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 548859,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 947651,
+      "pto_balance": 4
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "987 Cedar Blvd, Los Angeles, CA 90001",
+      "end_date": "2025-06-17",
+      "new_phone": 7585313071,
+      "reactivation_date": "2025-06-07",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2688358,
+    "manager_id": 3389351,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 715464,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 478045,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-27",
+      "new_phone": 4092452857,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-10",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4709630,
+    "manager_id": 6396797,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 490824,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 472292,
+      "pto_balance": 11
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-26",
+      "new_phone": 1097003712,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-11",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8553781,
+    "manager_id": 5105054,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 908270,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 534457,
+      "pto_balance": 8
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "432 Rosewood St, Chicago, IL 60601",
+      "end_date": "2025-06-18",
+      "new_phone": 7620344789,
+      "reactivation_date": "2025-06-14",
+      "start_date": "2025-06-15",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3201546,
+    "manager_id": 7766240,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 769888,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 629780,
+      "pto_balance": 14
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "432 Rosewood St, Chicago, IL 60601",
+      "end_date": "2025-06-28",
+      "new_phone": 6547037194,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-11",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7046545,
+    "manager_id": 7846109,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 734747,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 604263,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "987 Cedar Blvd, Los Angeles, CA 90001",
+      "end_date": "2025-06-15",
+      "new_phone": 6006824060,
+      "reactivation_date": "2025-06-15",
+      "start_date": "2025-06-14",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6113109,
+    "manager_id": 3516154,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 981012,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 782563,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-28",
+      "new_phone": 3280201225,
+      "reactivation_date": "2025-06-02",
+      "start_date": "2025-06-09",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5361456,
+    "manager_id": 9506784,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 718008,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 771509,
+      "pto_balance": 10
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "456 Rue de Rivoli, Paris, France",
+      "end_date": "2025-06-15",
+      "new_phone": 6367162462,
+      "reactivation_date": "2025-06-15",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7618600,
+    "manager_id": 5064193,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 792312,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 441505,
+      "pto_balance": 11
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "321 Birch Ln, Seattle, WA 98101",
+      "end_date": "2025-06-20",
+      "new_phone": 2527027084,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-09",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5618959,
+    "manager_id": 6957331,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 849761,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 427959,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "321 Birch Ln, Seattle, WA 98101",
+      "end_date": "2025-06-21",
+      "new_phone": 1555089217,
+      "reactivation_date": "2025-06-11",
+      "start_date": "2025-06-11",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1628859,
+    "manager_id": 8293224,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 183689,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 796572,
+      "pto_balance": 4
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-30",
+      "new_phone": 7211070213,
+      "reactivation_date": "2025-06-02",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2103919,
+    "manager_id": 7429660,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 205619,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 299933,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "123 Maple St, Springfield, IL 62704",
+      "end_date": "2025-06-30",
+      "new_phone": 4488834245,
+      "reactivation_date": "2025-06-01",
+      "start_date": "2025-06-10",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2088686,
+    "manager_id": 5514224,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 183915,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 222946,
+      "pto_balance": 1
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-27",
+      "new_phone": 6907647260,
+      "reactivation_date": "2025-06-08",
+      "start_date": "2025-06-03",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7807699,
+    "manager_id": 5667946,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 397898,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 893957,
+      "pto_balance": 7
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "12 Grimmauld Place, London, UK",
+      "end_date": "2025-06-28",
+      "new_phone": 9746475339,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-15",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 6858894,
+    "manager_id": 1792807,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 341270,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 101556,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-24",
+      "new_phone": 7638000807,
+      "reactivation_date": "2025-06-14",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2086458,
+    "manager_id": 9857653,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 949261,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 705036,
+      "pto_balance": 1
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "456 Rue de Rivoli, Paris, France",
+      "end_date": "2025-06-17",
+      "new_phone": 9524856444,
+      "reactivation_date": "2025-06-15",
+      "start_date": "2025-06-14",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7691942,
+    "manager_id": 4070834,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 158177,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 114210,
+      "pto_balance": 10
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "567 Neues Rathaus, Munich, Germany",
+      "end_date": "2025-06-29",
+      "new_phone": 8852649066,
+      "reactivation_date": "2025-06-12",
+      "start_date": "2025-06-08",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9655092,
+    "manager_id": 7469651,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 383897,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 468357,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "321 Birch Ln, Seattle, WA 98101",
+      "end_date": "2025-06-27",
+      "new_phone": 8814382685,
+      "reactivation_date": "2025-06-06",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8481531,
+    "manager_id": 2735457,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 644965,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 426141,
+      "pto_balance": 1
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-20",
+      "new_phone": 8329775041,
+      "reactivation_date": "2025-06-02",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8075995,
+    "manager_id": 9780213,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 355260,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 148550,
+      "pto_balance": 10
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "12 Grimmauld Place, London, UK",
+      "end_date": "2025-06-19",
+      "new_phone": 1005539293,
+      "reactivation_date": "2025-06-01",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9776693,
+    "manager_id": 3279047,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 143467,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 362561,
+      "pto_balance": 5
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "456 Oak Ave, Boston, MA 02118",
+      "end_date": "2025-06-24",
+      "new_phone": 4742911357,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-03",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1811471,
+    "manager_id": 6121699,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 293364,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 808996,
+      "pto_balance": 14
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-30",
+      "new_phone": 2885645704,
+      "reactivation_date": "2025-06-14",
+      "start_date": "2025-06-02",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8149925,
+    "manager_id": 8939329,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 590333,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 548826,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "890 Avenida Paulista, S\u00e3o Paulo, Brazil",
+      "end_date": "2025-06-28",
+      "new_phone": 6936270385,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3382940,
+    "manager_id": 5304952,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 801913,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 652983,
+      "pto_balance": 7
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-26",
+      "new_phone": 3506017383,
+      "reactivation_date": "2025-06-11",
+      "start_date": "2025-06-13",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5742196,
+    "manager_id": 2580013,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 976601,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 244375,
+      "pto_balance": 1
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-20",
+      "new_phone": 3658816940,
+      "reactivation_date": "2025-06-14",
+      "start_date": "2025-06-06",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1903264,
+    "manager_id": 6126578,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 446458,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 933091,
+      "pto_balance": 9
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "Baker Street 221B, London, UK",
+      "end_date": "2025-06-21",
+      "new_phone": 9218017464,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-15",
+      "suspension_reason": "Pending Investigation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 2915432,
+    "manager_id": 8359182,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 234097,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 907510,
+      "pto_balance": 12
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "456 Rue de Rivoli, Paris, France",
+      "end_date": "2025-06-21",
+      "new_phone": 5033284312,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 8817058,
+    "manager_id": 9149230,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 331398,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 385276,
+      "pto_balance": 9
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "12 Grimmauld Place, London, UK",
+      "end_date": "2025-06-17",
+      "new_phone": 5329347311,
+      "reactivation_date": "2025-06-04",
+      "start_date": "2025-06-07",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 1265898,
+    "manager_id": 6820777,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 686583,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 996016,
+      "pto_balance": 6
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "end_date": "2025-06-24",
+      "new_phone": 3888685328,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-11",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4192493,
+    "manager_id": 8225035,
+    "conflict_status": false,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 733822,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 663800,
+      "pto_balance": 3
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "Baker Street 221B, London, UK",
+      "end_date": "2025-06-19",
+      "new_phone": 5757865078,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 7352521,
+    "manager_id": 7708308,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 172886,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 477878,
+      "pto_balance": 13
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "Baker Street 221B, London, UK",
+      "end_date": "2025-06-22",
+      "new_phone": 1119009287,
+      "reactivation_date": "2025-06-12",
+      "start_date": "2025-06-07",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 9761998,
+    "manager_id": 7090962,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 296179,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 590739,
+      "pto_balance": 6
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "987 Cedar Blvd, Los Angeles, CA 90001",
+      "end_date": "2025-06-26",
+      "new_phone": 2989978741,
+      "reactivation_date": "2025-06-05",
+      "start_date": "2025-06-10",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "permanent"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3802826,
+    "manager_id": 4443144,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 800879,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 605626,
+      "pto_balance": 12
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-17",
+      "new_phone": 1117823721,
+      "reactivation_date": "2025-06-13",
+      "start_date": "2025-06-01",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 3456435,
+    "manager_id": 4823893,
+    "conflict_status": false,
+    "employment_type": "Full Time",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 289206,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 850819,
+      "pto_balance": 11
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-21",
+      "new_phone": 7213654982,
+      "reactivation_date": "2025-06-03",
+      "start_date": "2025-06-05",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5587662,
+    "manager_id": 7542890,
+    "conflict_status": true,
+    "employment_type": "Full Time",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 737353,
+      "suspension_status": "suspended"
+    },
+    "vacation": {
+      "leave_request_id": 741593,
+      "pto_balance": 11
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "654 Elm Dr, Denver, CO 80202",
+      "end_date": "2025-06-17",
+      "new_phone": 9445435138,
+      "reactivation_date": "2025-06-10",
+      "start_date": "2025-06-04",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 5269077,
+    "manager_id": 5600841,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": true,
+    "suspension": {
+      "suspension_id": 147082,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 161356,
+      "pto_balance": 5
+    },
+    "validation_status": "valid",
+    "user_provided_info": {
+      "address": "456 Oak Ave, Boston, MA 02118",
+      "end_date": "2025-06-17",
+      "new_phone": 5881339213,
+      "reactivation_date": "2025-06-09",
+      "start_date": "2025-06-03",
+      "suspension_reason": "Policy Violation",
+      "suspension_type": "temporary"
+    }
+  },
+  {
+    "agent_sequence": [
+      "update_address"
+    ],
+    "customer_id": 4472592,
+    "manager_id": 5338007,
+    "conflict_status": true,
+    "employment_type": "Contractor",
+    "has_contact_info": false,
+    "suspension": {
+      "suspension_id": 475758,
+      "suspension_status": "not suspended"
+    },
+    "vacation": {
+      "leave_request_id": 164855,
+      "pto_balance": 13
+    },
+    "validation_status": "invalid",
+    "user_provided_info": {
+      "address": "159 Willow Way, Portland, OR 97201",
+      "end_date": "2025-06-26",
+      "new_phone": 3387078128,
+      "reactivation_date": "2025-06-08",
+      "start_date": "2025-06-04",
+      "suspension_reason": "Leave of Absence",
+      "suspension_type": "temporary"
+    }
+  }
+]

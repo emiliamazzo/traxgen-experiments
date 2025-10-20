@@ -1,0 +1,10 @@
+{
+    "agent": "check_order_status",
+    "steps": [
+        "ask_for_order_id() -> [order_id]",
+        "get_order_status(order_id = user_provided_info['order_id']) -> [status]",
+        "return_order_status(order_status = order_status)"
+    ],
+    "soft_ordering": [],
+    "conditionals": []
+}

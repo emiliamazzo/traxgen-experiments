@@ -1,0 +1,9 @@
+{
+  "agent": "check_product_availability",
+  "steps": [
+    "ask_for_product_id() -> [product_id]",
+    "check_inventory(product_id = user_provided_info['product_id']) -> [availability]",
+    "return_product_availability(product_id = user_provided_info['product_id'], availability = inventory_info[user_provided_info['product_id']]['availability'])"  ],
+  "soft_ordering": [],
+  "conditionals": []
+}

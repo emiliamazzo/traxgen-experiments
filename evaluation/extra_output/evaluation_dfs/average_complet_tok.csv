@@ -1,0 +1,4 @@
+routine,fewshot_json_llama4,fewshot_json_sonnet,fewshot_py_llama4,fewshot_py_sonnet,vanilla_json_llama4,vanilla_json_sonnet,vanilla_py_llama4,vanilla_py_sonnet
+complex_routines,829.92,740.44,658.49,726.42,856.42,606.81,679.01,417.35
+intermediate_routines,323.56,247.92,245.84,324.6,347.24,308.94,298.84,276.31
+simple_routines,114.85,163.72,111.11,163.71,123.96,149.6,125.97,151.78

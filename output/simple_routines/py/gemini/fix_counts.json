@@ -1,0 +1,5 @@
+{
+    "check_order_status": 50,
+    "resend_email_receipt": 50,
+    "check_product_availability": 50
+}

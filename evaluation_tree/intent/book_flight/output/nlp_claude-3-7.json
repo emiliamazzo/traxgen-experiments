@@ -1,0 +1,6448 @@
+[
+  {
+    "customer_id": 1802531,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1802531
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1802531
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1802531
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1802531,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1802531
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 594860,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4968205,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4968205
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4968205
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4968205
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4968205,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4968205
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 906679,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4240337,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4240337
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4240337
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4240337
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4240337,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4240337
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4697453,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4697453
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4697453
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4697453
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4697453,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4697453
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9559801,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9559801
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9559801
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9559801
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9559801,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9559801
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9559801
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7897512,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7897512
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7897512
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7897512
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7897512,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7897512
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 864939,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1240453,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1240453
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1240453
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1240453
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1240453,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1240453
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 727323,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8621670,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8621670
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8621670
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8621670
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8621670,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8621670
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 968750,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4066527,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4066527
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4066527
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4066527
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4066527,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4066527
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 106972,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2122054,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2122054
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2122054
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2122054
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2122054,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2122054
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 243316,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4847955,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4847955
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4847955
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4847955
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4847955,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4847955
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1349803,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1349803
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1349803
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1349803
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1349803,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1349803
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1349803
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1929301,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1929301
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1929301
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1929301
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1929301,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4242493,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4242493
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4242493
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4242493
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4242493,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4242493
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8407151,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8407151
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8407151
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8407151
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8407151,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5874739,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5874739
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5874739
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5874739
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5874739,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 5874739
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 931544,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2670473,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2670473
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2670473
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2670473
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2670473,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2670473
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 149821,
+              "service_type": "None"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4094822,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4094822
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4094822
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4094822
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4094822,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4094822
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1096750,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1096750
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1096750
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1096750
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1096750,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1096750
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1096750
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6430656,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6430656
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6430656
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6430656
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6430656,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6430656
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7083292,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7083292
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7083292
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7083292
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7083292,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7083292
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 852933,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1946900,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1946900
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1946900
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1946900
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1946900,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1946900
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 607736,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7457700,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7457700
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7457700
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7457700
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7457700,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7457700
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "notify_airport_ground_team",
+            "tool_input": {
+              "customer_id": 7457700,
+              "booking_id": 425443,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5971720,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5971720
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5971720
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5971720
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5971720,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 5971720
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5971720
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2401265,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2401265
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2401265
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2401265
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2401265,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2401265
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1220851,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1220851
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1220851
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1220851
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1220851,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1220851
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 547145,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8781298,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8781298
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8781298
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8781298
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8781298,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8781298
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1262629,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1262629
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1262629
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1262629
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1262629,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1262629
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 552286,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9484442,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9484442
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9484442
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9484442
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9484442,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9484442
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9416511,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9416511
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9416511
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9416511
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9416511,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9416511
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 290698,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7510009,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7510009
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7510009
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7510009
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7510009,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7510009
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7695475,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7695475
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7695475
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7695475
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7695475,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7695475
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9658948,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9658948
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9658948
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9658948
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9658948,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9658948
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8007339,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8007339
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8007339
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8007339
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8007339,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8007339
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 920432,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9190401,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9190401
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9190401
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9190401
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9190401,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9190401
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 129685,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6348281,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6348281
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6348281
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6348281
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6348281,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5943319,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5943319
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5943319
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5943319,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 5943319
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5943319
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 741208,
+              "service_type": "None"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2359197,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2359197
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2359197
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2359197
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2359197,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2359197
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 685819,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9454967,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9454967
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9454967
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9454967
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9454967,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9454967
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 616630,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2550380,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2550380
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2550380
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2550380
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2550380,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2550380
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6359493,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6359493
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6359493
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6359493
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6359493,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6359493
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3933130,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3933130
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3933130
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3933130
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3933130,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1367458,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1367458
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1367458
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1367458
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1367458,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1367458
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8576981,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8576981
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8576981
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8576981
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8576981,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8576981
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1037288,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1037288
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1037288
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1037288
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1037288,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1037288
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1037288
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1627290,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1627290
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1627290
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1627290
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1627290,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1627290
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2704598,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2704598
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2704598
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2704598
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2704598,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2704598
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 377613,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1461175,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1461175
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1461175
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1461175
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1461175,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1461175
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 985233,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3252873,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3252873
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3252873
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3252873
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3252873,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3252873
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3252873
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6082446,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6082446
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6082446
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6082446
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6082446,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6082446
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 534523,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4894906,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4894906
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4894906
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4894906
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4894906,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4894906
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 155159,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7535624,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7535624
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7535624
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7535624
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7535624,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7535624
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 868311,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4216528,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4216528
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4216528
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4216528,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4216528
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4216528
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6303572,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6303572
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6303572
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6303572
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6303572,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6303572
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 197639,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1494925,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1494925
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1494925
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1494925
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1494925,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1494925
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 744719,
+              "service_type": "null"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3337799,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3337799
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3337799
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3337799
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3337799,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3337799
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5912700,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5912700
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5912700
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5912700
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5912700,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7040512,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7040512
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7040512
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7040512
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7040512,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8570537,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8570537
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8570537
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8570537
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8570537,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8570537
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8570537
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3605512,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3605512
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3605512
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3605512
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3605512,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3605512
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9065883,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9065883
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9065883
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9065883
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9065883,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9065883
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 256410,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4365880,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4365880
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4365880
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4365880
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4365880,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4365880
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6172036,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6172036
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6172036
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6172036,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6172036
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6172036
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6792768,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6792768
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6792768
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6792768
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6792768,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6792768
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8496552,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8496552
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8496552
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8496552
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8496552,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8496552
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9772814,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9772814
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9772814
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9772814
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9772814,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9772814
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 448814,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2359876,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2359876
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2359876
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2359876
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2359876,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2359876
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4795701,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4795701
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4795701
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4795701
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4795701,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1439559,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1439559
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1439559
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1439559
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1439559,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1439559
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1794215,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1794215
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1794215
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1794215
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1794215,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1794215
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 346046,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8115949,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8115949
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8115949
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8115949
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8115949,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8115949
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "notify_airport_ground_team",
+            "tool_input": {
+              "customer_id": 8115949,
+              "booking_id": 108662,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9345088,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9345088
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9345088
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9345088
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9345088,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9345088
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 480987,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1404225,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1404225
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1404225
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1404225
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1404225,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1404225
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8098175,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8098175
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8098175
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8098175
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8098175,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8098175
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4492772,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4492772
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4492772
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4492772,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4492772
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4492772
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1943935,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1943935
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1943935
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1943935,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1943935
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1943935
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 710243,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6345503,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6345503
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6345503
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6345503
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6345503,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9377515,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9377515
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9377515
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9377515
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9377515,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9377515
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 714909,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4029014,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4029014
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4029014
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4029014
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4029014,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4029014
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7761153,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7761153
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7761153
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7761153
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7761153,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7761153
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3319755,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3319755
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3319755
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3319755
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3319755,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3319755
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5813079,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5813079
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5813079
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5813079
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5813079,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 5813079
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5813079
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9921788,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9921788
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9921788
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9921788
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9921788,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9921788
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 147260,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5378221,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5378221
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 5378221
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 5378221
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 5378221,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 5378221
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 5378221
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7846011,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7846011
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7846011
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7846011
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7846011,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7846011
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1212420,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1212420
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1212420
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Middle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1212420
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1212420,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1212420
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 114521,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9098477,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 9098477
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 9098477
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 9098477
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 9098477,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 9098477
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 207736,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6466360,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6466360
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6466360
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6466360
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6466360,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6466360
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4563981,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4563981
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4563981
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4563981
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4563981,
+              "destination": "EZE"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6720245,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6720245
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6720245
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6720245
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6720245,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6720245
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3157025,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3157025
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3157025
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3157025
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3157025,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3157025
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3157025
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6493556,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6493556
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6493556
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "First",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6493556
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6493556,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6493556
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 920598,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1881209,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 1881209
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 1881209
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 1881209,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 1881209
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 1881209
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3425059,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 3425059
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 3425059
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 3425059
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 3425059,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 3425059
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 181086,
+              "service_type": "Visual Assistance"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4900871,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4900871
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4900871
+            }
+          },
+          {
+            "tool_name": "search_regular_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4900871
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4900871,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4900871
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4518741,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 4518741
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 4518741
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Business",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 4518741
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 4518741,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 4518741
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "add_special_services",
+            "tool_input": {
+              "booking_id": 371015,
+              "service_type": "Wheelchair"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8485418,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 8485418
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8485418
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 8485418
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 8485418,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 8485418
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 8485418
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2196504,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 2196504
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 2196504
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Window"
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 2196504,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2196504
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 2196504
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6630068,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6630068
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 6630068
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 6630068
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 6630068,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 6630068
+            }
+          },
+          {
+            "tool_name": "create_booking_with_points",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 6630068
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7037223,
+    "agent_sequence": "book_flight_new",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_basic_flight_details",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7037223
+            }
+          },
+          {
+            "tool_name": "get_customer_frequent_traveler_status",
+            "tool_input": {
+              "customer_id": 7037223
+            }
+          },
+          {
+            "tool_name": "search_priority_flights",
+            "tool_input": {
+              "origin": "SEA",
+              "destination": "EZE",
+              "departure_date": "2025-06-17",
+              "return_date": "2025-08-07",
+              "cabin_preference": "Economy",
+              "seat_preference": "Aisle"
+            }
+          },
+          {
+            "tool_name": "get_passport_visa_info",
+            "tool_input": {
+              "customer_id": 7037223
+            }
+          },
+          {
+            "tool_name": "check_visa_requirements",
+            "tool_input": {
+              "customer_id": 7037223,
+              "destination": "EZE"
+            }
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 7037223
+            }
+          },
+          {
+            "tool_name": "create_booking",
+            "tool_input": {
+              "flight_number": 5421
+            }
+          },
+          {
+            "tool_name": "get_customer_preferences",
+            "tool_input": {
+              "customer_id": 7037223
+            }
+          }
+        ]
+      ]
+    }
+  }
+]

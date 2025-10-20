@@ -1,0 +1,1057 @@
+[
+  {
+    "customer_id": 1088788,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6553481,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4096863,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2651486,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4912120,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1737302,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 1737302
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 1737302,
+              "flight_number": 7413,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 13
+            }
+          },
+          {
+            "tool_name": "ask_rebooking_preference",
+            "tool_input": {
+              "customer_id": 1737302
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1737302,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6904550,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6904550
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6904550,
+              "flight_number": 1784,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 37
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6904550,
+              "delay": 37
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6904550,
+              "delay_reason": "Mechanical"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7603973,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6797458,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9767263,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6171846,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3741896,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9326300,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2639776,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 2965,
+              "flight_date": "2025-07-13"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2639776,
+              "flight_number": 2965,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 50
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2639776,
+              "delay": 50
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2639776,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7650045,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4425934,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6995519,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8984033,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5169818,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9302330,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6371383,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6291853,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4460669,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5081869,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2767639,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 2767639
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2767639,
+              "flight_number": 3583,
+              "status": "On Time",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 27
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2767639,
+              "delay": 27
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2767639,
+              "delay_reason": "Mechanical"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6041495,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6041495
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6041495,
+              "flight_number": 2058,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 106
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6041495,
+              "delay": 106
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6041495,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4943184,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7662859,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1473168,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6618681,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2503359,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5700566,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4618778,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5840683,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4860712,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7825539,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3498841,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8319702,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1017983,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9595865,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4064713,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3534216,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6478848,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2729704,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5209144,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1356932,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8215073,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2730508,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9715496,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4446847,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1088788,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6553481,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4096863,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2651486,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4912120,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1737302,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6904550,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7603973,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6797458,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9767263,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6171846,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3741896,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9326300,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2639776,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7650045,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4425934,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6995519,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8984033,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5169818,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9302330,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6371383,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6291853,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4460669,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5081869,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2767639,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6041495,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4943184,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7662859,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1473168,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6618681,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2503359,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5700566,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4618778,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5840683,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4860712,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7825539,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3498841,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8319702,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1017983,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9595865,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4064713,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3534216,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6478848,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2729704,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5209144,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1356932,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8215073,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2730508,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9715496,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4446847,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  }
+]

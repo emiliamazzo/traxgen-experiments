@@ -1,0 +1,2380 @@
+[
+  {
+    "customer_id": 6553481,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 22317971,
+              "new_flight_id": 2933
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 6553481,
+              "fare_difference": "202.78"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6553481,
+              "flight_number": 319,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 23
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6553481,
+              "delay": 23
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4096863,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 6377445,
+              "new_flight_id": 9035
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 4096863,
+              "fare_difference": "249.95"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4096863,
+              "flight_number": 3472,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 29
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 4096863,
+              "delay": 29
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2651486,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 65714918,
+              "new_flight_id": 9097
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 2651486,
+              "fare_difference": "200.6"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2651486,
+              "delay": 60
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2651486,
+              "flight_number": 7787,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 60
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4912120,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4912120,
+              "flight_number": 2408,
+              "status": "Cancelled",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 171
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4912120,
+              "delay_reason": "Crew Issue",
+              "extra_miles": 0
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 171
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 4912120,
+              "fare_difference": "200.82"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1737302,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 7413,
+              "flight_date": "2025-07-14"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 1737302,
+              "flight_number": 7413,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 13
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 1737302,
+              "delay": 13
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1737302,
+              "delay_reason": "Weather",
+              "extra_miles": 0
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6904550,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 1784,
+              "flight_date": "2025-06-06"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6904550,
+              "flight_number": 1784,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 37
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6904550,
+              "delay": 37
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6904550,
+              "delay_reason": "Mechanical"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7603973,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 7603973,
+              "flight_number": 7961,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 484
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 484
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 7603973,
+              "delay": 484
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 92684871,
+              "new_flight_id": 6549
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6797458,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6797458,
+              "flight_number": 9902,
+              "status": "Cancelled",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 15
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 71558613,
+              "new_flight_id": 6613
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 6797458,
+              "fare_difference": "198.01"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6797458,
+              "delay_reason": "Mechanical"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9767263,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 9767263,
+              "flight_number": 1301,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 145
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 145
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 29782773,
+              "new_flight_id": 1209
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 9767263,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6171846,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6171846,
+              "flight_number": 504,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 545
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 545
+            }
+          },
+          {
+            "tool_name": "arrange_accommodation",
+            "tool_input": {
+              "customer_id": 6171846
+            }
+          },
+          {
+            "tool_name": "arrange_transport",
+            "tool_input": {
+              "customer_id": 6171846,
+              "hotel_booking_id": 934914
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3741896,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 3741896,
+              "flight_number": 9368,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 506
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 506
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 3741896,
+              "delay": 506
+            }
+          },
+          {
+            "tool_name": "arrange_accommodation",
+            "tool_input": {
+              "customer_id": 3741896
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9326300,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 9326300,
+              "flight_number": 990,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 549
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 61037126,
+              "new_flight_id": 8447
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2639776,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2639776,
+              "flight_number": 2965,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 50
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2639776,
+              "delay": 50
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2639776,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7650045,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 7650045,
+              "flight_number": 8504,
+              "status": "Cancelled",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 42
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 7650045,
+              "delay_reason": "Weather"
+            }
+          },
+          {
+            "tool_name": "offer_flight_options_to_customer",
+            "tool_input": {
+              "customer_id": 7650045,
+              "flights": "[4648]"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4425934,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4425934,
+              "flight_number": 2318,
+              "status": "Cancelled",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 52
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 62110919,
+              "new_flight_id": 6344
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 4425934,
+              "fare_difference": "188.05"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4425934,
+              "delay_reason": "Mechanical",
+              "extra_miles": 0
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6995519,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6995519,
+              "flight_number": 2696,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 21
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6995519,
+              "delay_reason": "Mechanical",
+              "extra_miles": 164
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 88632021,
+              "new_flight_id": 2628
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 6995519,
+              "fare_difference": "194.18"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8984033,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 780,
+              "flight_date": "2025-06-08"
+            }
+          },
+          {
+            "tool_name": "offer_flight_options_to_customer",
+            "tool_input": {
+              "customer_id": 8984033,
+              "flights": "[1784]"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 27643299,
+              "new_flight_id": 1784
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 8984033,
+              "fare_difference": "234.59"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5169818,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 5169818,
+              "flight_number": 9208,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 322
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 322
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 36446948,
+              "new_flight_id": 8831
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 5169818,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9302330,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 55326779,
+              "new_flight_id": 5496
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 9302330,
+              "fare_difference": "193.58"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 9302330,
+              "flight_number": 316,
+              "status": "Cancelled",
+              "delay_reason": "Weather"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 9302330,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6371383,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 32265871,
+              "new_flight_id": 6839
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 6371383,
+              "fare_difference": "168.89"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6371383,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6371383,
+              "delay": 139
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6291853,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6291853,
+              "flight_number": 5487,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 98
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6291853,
+              "delay": 98
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6291853,
+              "delay_reason": "Weather"
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 98
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4460669,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_rebooking_preference",
+            "tool_input": {
+              "customer_id": 4460669
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 43684634,
+              "new_flight_id": 4406
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 4460669,
+              "fare_difference": "193.7"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4460669,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5081869,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 5081869,
+              "flight_number": 9176,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 27
+            }
+          },
+          {
+            "tool_name": "ask_rebooking_preference",
+            "tool_input": {
+              "customer_id": 5081869
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 87773423,
+              "new_flight_id": 2639
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 5081869,
+              "delay_reason": "Weather",
+              "extra_miles": 0
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2767639,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 56615245,
+              "new_flight_id": 1565
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 2767639,
+              "fare_difference": "200.71"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2767639,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2767639,
+              "delay": 27
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6041495,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 2058,
+              "flight_date": "2025-06-21"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6041495,
+              "flight_number": 2058,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 106
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 6041495,
+              "delay": 106
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6041495,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4943184,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4943184,
+              "flight_number": 1201,
+              "status": "On Time",
+              "delay_reason": "Air Traffic Control",
+              "estimated_delay_minutes": 49
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 20182331,
+              "new_flight_id": 984
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4943184,
+              "delay_reason": "Air Traffic Control"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 4943184,
+              "delay": 49
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7662859,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 8603,
+              "flight_date": "2025-06-02"
+            }
+          },
+          {
+            "tool_name": "offer_flight_options_to_customer",
+            "tool_input": {
+              "customer_id": 7662859,
+              "flights": "[8649]"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 15015173,
+              "new_flight_id": 8649
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1473168,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 1473168,
+              "flight_number": 4947,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 26
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1473168,
+              "delay_reason": "Crew Issue"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 1473168,
+              "delay": 26
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 26
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6618681,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6618681,
+              "flight_number": 9402,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 10
+            }
+          },
+          {
+            "tool_name": "ask_rebooking_preference",
+            "tool_input": {
+              "customer_id": 6618681
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 75730647,
+              "new_flight_id": 6062
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2503359,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 9858,
+              "flight_date": "2025-06-09"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2503359,
+              "flight_number": 9858,
+              "status": "Cancelled",
+              "delay_reason": "Air Traffic Control",
+              "estimated_delay_minutes": 148
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 148
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2503359,
+              "delay": 148
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5700566,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 7747,
+              "flight_date": "2025-07-06"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 5700566,
+              "flight_number": 7747,
+              "status": "On Time",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 126
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 5700566,
+              "delay": 126
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 5700566,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4860712,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4860712,
+              "flight_number": 6894,
+              "status": "Cancelled",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 56
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4860712,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 15090639,
+              "new_flight_id": 2863
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 4860712,
+              "delay": 56
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7825539,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 7825539,
+              "flight_number": 6560,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 98
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 7825539,
+              "delay_reason": "Weather",
+              "extra_miles": 0
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 7825539,
+              "delay": 98
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3498841,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 3498841,
+              "flight_number": 7050,
+              "status": "Cancelled",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 285
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 285
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 3498841,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 51636207,
+              "new_flight_id": 4614
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8319702,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 8319702,
+              "flight_number": 503,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 19
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 95935659,
+              "new_flight_id": 9875
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 8319702,
+              "fare_difference": "271.68"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 8319702,
+              "delay": 19
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1017983,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_flight_status",
+            "tool_input": {
+              "flight_number": 8523,
+              "flight_date": "2025-06-07"
+            }
+          },
+          {
+            "tool_name": "ask_rebooking_preference",
+            "tool_input": {
+              "customer_id": 1017983
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1017983,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 1017983,
+              "delay": 105
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9595865,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 9595865,
+              "flight_number": 4413,
+              "status": "Delayed",
+              "delay_reason": "Air Traffic Control",
+              "estimated_delay_minutes": 150
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 61562685,
+              "new_flight_id": 3882
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 9595865,
+              "fare_difference": "225.28"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 9595865,
+              "delay_reason": "Air Traffic Control"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4064713,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4064713,
+              "flight_number": 3811,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 6
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 97959989,
+              "new_flight_id": 1592
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 4064713,
+              "fare_difference": "234.48"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4064713,
+              "delay_reason": "Mechanical"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3534216,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "offer_flight_options_to_customer",
+            "tool_input": {
+              "customer_id": 3534216,
+              "flights": "[3249]"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 14061426,
+              "new_flight_id": 3249
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 3534216,
+              "flight_number": 1691,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 51
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 3534216,
+              "fare_difference": "276.75"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6478848,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 5549828,
+              "new_flight_id": 3501
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 6478848,
+              "fare_difference": "265.31"
+            }
+          },
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 6478848,
+              "flight_number": 7733,
+              "status": "Rebooked",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 6
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 6478848,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2729704,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2729704,
+              "flight_number": 7648,
+              "status": "Cancelled",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 116
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 21735043,
+              "new_flight_id": 3605
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2729704,
+              "delay_reason": "Weather",
+              "extra_miles": 0
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 2729704,
+              "delay": 116
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5209144,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 5209144,
+              "flight_number": 2574,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 91
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 22073255,
+              "new_flight_id": 1786
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 5209144,
+              "fare_difference": "298.18"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 5209144,
+              "delay_reason": "Weather"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1356932,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 1356932,
+              "fare_difference": "208.56"
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1356932,
+              "delay_reason": "Mechanical"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 1356932,
+              "delay": 20
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8215073,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 91508603,
+              "new_flight_id": 9653
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 8215073,
+              "fare_difference": "259.68"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 8215073,
+              "delay": 448
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 8215073,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2730508,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 2730508,
+              "flight_number": 7061,
+              "status": "Delayed",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 271
+            }
+          },
+          {
+            "tool_name": "check_overnight_need",
+            "tool_input": {
+              "estimated_delay_minutes": 271
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 79009669,
+              "new_flight_id": 6584
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 2730508,
+              "delay_reason": "Crew Issue",
+              "extra_miles": 2000
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9715496,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 9715496,
+              "flight_number": 8852,
+              "status": "Cancelled",
+              "delay_reason": "Crew Issue",
+              "estimated_delay_minutes": 28
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 59047671,
+              "new_flight_id": 3769
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 9715496,
+              "delay": 28
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 9715496,
+              "delay_reason": "Crew Issue"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4446847,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4446847,
+              "flight_number": 9272,
+              "status": "Cancelled",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 22
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4446847,
+              "delay_reason": "Weather",
+              "extra_miles": 0
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 4446847,
+              "delay": 22
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1088788,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 1088788,
+              "flight_number": 8872,
+              "status": "Cancelled",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 28
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 1088788,
+              "delay_reason": "Weather"
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 50495756,
+              "new_flight_id": 8011
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 1088788,
+              "delay": 28
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6553481,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4096863,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2651486,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4912120,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1737302,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6904550,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7603973,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6797458,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9767263,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6171846,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3741896,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9326300,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2639776,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7650045,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4425934,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6995519,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8984033,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5169818,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9302330,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6371383,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6291853,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4460669,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5081869,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2767639,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6041495,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4943184,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7662859,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1473168,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6618681,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2503359,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5700566,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4618778,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 4618778,
+              "flight_number": 9366,
+              "status": "Delayed",
+              "delay_reason": "Mechanical",
+              "estimated_delay_minutes": 73
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 60763552,
+              "new_flight_id": 2284
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 4618778,
+              "delay": 73
+            }
+          },
+          {
+            "tool_name": "offer_compensation",
+            "tool_input": {
+              "customer_id": 4618778,
+              "delay_reason": "Mechanical",
+              "extra_miles": 0
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5840683,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "notify_customer_disruption",
+            "tool_input": {
+              "customer_id": 5840683,
+              "flight_number": 1042,
+              "status": "Delayed",
+              "delay_reason": "Weather",
+              "estimated_delay_minutes": 35
+            }
+          },
+          {
+            "tool_name": "create_rebooking",
+            "tool_input": {
+              "original_booking_id": 27683648,
+              "new_flight_id": 6328
+            }
+          },
+          {
+            "tool_name": "process_fare_difference",
+            "tool_input": {
+              "customer_id": 5840683,
+              "fare_difference": "268.13"
+            }
+          },
+          {
+            "tool_name": "issue_meal_vouchers",
+            "tool_input": {
+              "customer_id": 5840683,
+              "delay": 35
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4860712,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7825539,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3498841,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8319702,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1017983,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9595865,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4064713,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 3534216,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6478848,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2729704,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5209144,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1356932,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8215073,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 2730508,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9715496,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4446847,
+    "agent_sequence": "flight_disruption",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  }
+]

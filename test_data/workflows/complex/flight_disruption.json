@@ -1,0 +1,173 @@
+{
+  "agent": "handle_flight_disruption",
+  "steps": [
+    "get_booking_details(customer_id=customer_id) -> [booking_id, origin, destination]",
+    "check_flight_status(flight_number=booking_info['flight_number'], flight_date=booking_info['flight_date']) -> [status, estimated_delay_minutes, delay_reason]",
+    "notify_customer_disruption(customer_id=customer_id, flight_number=booking_info['flight_number'], status = flight_info['status'], delay_reason=flight_info['delay_reason'], estimated_delay_minutes = flight_info['estimated_delay_minutes'])",
+    "ask_rebooking_preference(customer_id=customer_id) -> [wants_rebook]",
+    "search_alternate_flights(origin=booking_info['origin'], destination=booking_info['destination'], flight_date=booking_info['flight_date'], cabin_class=booking_info['cabin_class']) -> [alternate_flights]",
+    "offer_flight_options_to_customer(customer_id=customer_id, flights=search_results['alternate_flights']) -> [selected_flight_id]",
+    "create_rebooking(original_booking_id=booking_info['booking_id'], new_flight_id=user_provided_info['selected_flight_id']) -> [new_booking_id, fare_difference]",
+    "process_fare_difference(customer_id=customer_id, fare_difference=search_results['fare_difference'])",
+"check_overnight_need(estimated_delay_minutes=flight_info['estimated_delay_minutes']) -> [needs_overnight_accommodation]",
+    "arrange_accommodation(customer_id=customer_id) -> [hotel_booking_id]",
+    "arrange_transport(customer_id=customer_id, hotel_booking_id=search_results['hotel_booking_id'])",
+    "issue_meal_vouchers(customer_id=customer_id, delay=flight_info['estimated_delay_minutes']) -> [voucher_codes]",
+    "offer_compensation(customer_id=customer_id, delay_reason=flight_info['delay_reason']) -> [compensation_details]",
+    "complete_case(customer_id=customer_id)"
+  ],
+  "soft_ordering": [
+    ["arrange_accommodation", "arrange_transport"]
+  ],
+  "conditionals": [
+    {
+      "if": [
+        {
+          "field": "flight_info['status']",
+          "operator": "==",
+          "value": "On Time"
+        }
+      ],
+      "then": [
+        {
+          "action": "override_params",
+          "target": "notify_customer_disruption",
+          "params": { 
+              "customer_id": "customer_id",
+              "flight_number": "booking_info['flight_number']",
+              "status": "flight_info['status']"}
+        },
+        { "action": "end_after", "target": "notify_customer_disruption" }
+      ]
+    },
+          {
+      "if": [
+        {
+          "field": "flight_info['status']",
+          "operator": "==",
+          "value": "Cancelled"
+        }
+      ],
+      "then": [
+        {
+          "action": "override_params",
+          "target": "notify_customer_disruption",
+          "params": { 
+              "customer_id": "customer_id",
+              "flight_number": "booking_info['flight_number']",
+              "status": "flight_info['status']",
+              "delay_reason": "flight_info['delay_reason']"}
+        }      
+      ]        
+    },
+    {
+      "if": [
+        {
+          "all_of": [
+            {
+              "field": "flight_info['status']",
+              "operator": "==",
+              "value": "Cancelled"
+            },
+            {
+              "field": "flight_info['delay_reason']",
+              "operator": "in",
+              "value": ["Mechanical", "Crew Issue"]
+            }
+          ]
+        }
+      ],
+      "then": [
+        {
+          "action": "override_trajectory",
+          "target": [
+            "get_booking_details",
+            "offer_flight_options_to_customer",
+            "create_rebooking",
+            "arrange_accommodation",
+            "arrange_transport",
+            "offer_compensation",
+            "update_loyalty_points",
+            "complete_case"
+          ]
+        }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "user_provided_info['wants_rebook']",
+          "operator": "==",
+          "value": false
+        }
+      ],
+      "then": [
+        {
+          "action": "skip",
+          "target": [
+            "search_alternate_flights",
+            "offer_flight_options_to_customer",
+            "create_rebooking",
+            "process_fare_difference"
+          ]
+        }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "flight_info['estimated_delay_minutes']",
+          "operator": "<",
+          "value": 360
+        }
+      ],
+      "then": [
+        { "action": "skip", "target": ["arrange_accommodation", "arrange_transport", "issue_meal_vouchers"]}
+      ]
+    },
+    {
+      "if": [
+        {
+          "all_of": [
+            {
+              "field": "traveler_info['frequent_traveler_status']",
+              "operator": "in",
+              "value": ["Gold", "Platinum", "Diamond"]
+            },
+            {
+              "field": "flight_info['delay_reason']",
+              "operator": "!=",
+              "value": "Weather"
+            }
+          ]
+        }
+      ],
+      "then": [
+        {
+          "action": "override_params",
+          "target": "offer_compensation",
+          "params": { 
+            "customer_id": "customer_id", 
+            "delay_reason": "flight_info['delay_reason']",
+            "extra_miles": "booking_info['compensation_allowed']"
+          }
+        }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "flight_info['delay_reason']",
+          "operator": "==",
+          "value": "Weather"
+        }
+      ],
+      "then": [
+        {
+          "action": "skip",
+          "target": ["offer_compensation"]
+        }
+      ]
+    }
+      ]
+    }

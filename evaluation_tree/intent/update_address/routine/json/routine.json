@@ -1,0 +1,67 @@
+{
+    "agent": "update_address",
+    "steps": [
+        "get_employment_details(customer_id = customer_id) -> [employment_type, employee_status]",
+        "validate_address(address = user_provided_info['address']) -> [validation_status]",
+        "escalate_to_hr(customer_id = customer_id)",
+        "update_employee_address(customer_id = customer_id, address = user_provided_info['address']) -> [notification_status]",
+        "notify_payroll(customer_id = customer_id) -> [notification_status]",
+        "check_contact_info(customer_id = customer_id) -> [has_contact_info]",
+        "update_contact_info(customer_id = customer_id, new_phone = user_provided_info['new_phone']) -> [phone_update_status]"    ],
+    "soft_ordering": [],
+    "conditionals": [
+        {
+            "if": [
+                {
+                    "field": "validation_status",
+                    "operator": "==",
+                    "value": "invalid"
+                }
+            ],
+            "then": [
+                {
+                    "action": "end_after",
+                    "target": "escalate_to_hr"
+                }
+            ],
+            "else": [
+                {
+                    "action": "skip",
+                    "target": "escalate_to_hr"
+                }
+            ]
+        },
+        {
+            "if": [
+                {
+                    "field": "employment_type",
+                    "operator": "not in",
+                    "value": [
+                        "Full Time"
+                    ]
+                }
+            ],
+            "then": [
+                {
+                    "action": "skip",
+                    "target": "notify_payroll"
+                }
+            ]
+        },
+        {
+            "if": [
+                {
+                    "field": "has_contact_info",
+                    "operator": "==",
+                    "value": false
+                }
+            ],
+            "then": [
+                {
+                    "action": "skip",
+                    "target": "update_contact_info"
+                }
+            ]
+        }
+    ]
+}

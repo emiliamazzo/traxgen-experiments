@@ -1,0 +1,7 @@
+{
+    "book_flight": 100,
+    "cancel_flight": 100,
+    "flight_disruption": 100,
+    "book_flight_cancel_flight": 50,
+    "book_flight_flight_disruption": 50
+}

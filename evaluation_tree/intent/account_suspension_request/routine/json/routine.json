@@ -1,0 +1,63 @@
+{
+  "agent": "account_suspension_request",
+  "steps": [
+    "ask_suspension_type() -> [suspension_type]",
+    "ask_suspension_reason() -> [reason]",
+    "get_user_status(customer_id = customer_id) -> [status]",
+    "notify_already_suspended(customer_id = customer_id)",
+    "ask_reactivation_date() -> [reactivation_date]",
+    "suspend_account(customer_id = customer_id, type = user_provided_info['suspension_type'], reason = user_provided_info['suspension_reason'])",
+    "send_suspension_confirmation(customer_id = customer_id)"  ],
+  "soft_ordering": [
+    ["ask_suspension_type", "ask_suspension_reason"]
+  ],
+  "conditionals": [
+    {
+      "if": [
+        {
+          "field": "suspension['suspension_status']",
+          "operator": "==",
+          "value": "suspended"
+        }
+      ],
+      "then": [
+        {
+          "action": "end_after",
+          "target": "notify_already_suspended"
+        }
+      ],
+      "else": [
+        {
+          "action": "skip",
+          "target": "notify_already_suspended"
+        }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "user_provided_info['suspension_type']",
+          "operator": "!=",
+          "value": "temporary"
+        }
+      ],
+      "then": [
+        {
+          "action": "skip",
+          "target": "ask_reactivation_date"
+        }],
+      "else": [
+        {
+          "action": "override_params",
+          "target": "suspend_account",
+          "params": {
+            "customer_id": "customer_id = customer_id",
+            "type": "user_provided_info['suspension_type']",
+            "reason": "user_provided_info['suspension_reason']",
+            "reactivation_date": "user_provided_info['reactivation_date']"
+          }
+        }
+      ]
+    }
+  ]
+}

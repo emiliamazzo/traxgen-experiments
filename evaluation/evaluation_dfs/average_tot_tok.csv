@@ -1,0 +1,4 @@
+routine,json_deepseek,json_gemini,json_gpt4.1,json_llama4,json_mistral,json_sonnet,py_deepseek,py_gemini,py_gpt4.1,py_llama4,py_mistral,py_sonnet
+complex_routines,2703.58,3371.62,2429.05,2872.32,3528.3,2921.56,2615.45,3366.92,2425.3,2621.34,3279.63,2818.16
+intermediate_routines,1445.4,1707.81,1307.93,1388.18,1722.44,1536.91,1041.62,1357.16,1001.81,1034.91,1448.38,1224.04
+simple_routines,868.06,984.62,786.44,791.65,1123.87,977.76,869.46,941.53,771.91,801.27,1133.48,953.47

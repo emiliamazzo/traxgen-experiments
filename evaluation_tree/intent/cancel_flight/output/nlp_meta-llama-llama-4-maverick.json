@@ -1,0 +1,979 @@
+[
+  {
+    "customer_id": 6352361,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6352361
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6352361
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2133538,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6993450,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6155010,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6562108,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6562108
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6562108
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3429556,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 3429556
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7816172,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 5805422,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 5805422
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 5805422
+            }
+          },
+          {
+            "tool_name": "waive_cancellation_fee",
+            "tool_input": {
+              "booking_id": 69891595,
+              "loyalty_points": 11133
+            }
+          },
+          {
+            "tool_name": "process_refund",
+            "tool_input": {
+              "booking_id": 69891595,
+              "payment_method": "Credit Card"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7638492,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6481734,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6481734
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6481734
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4328182,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 4328182
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 4328182
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2171282,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 2171282
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 2171282
+            }
+          },
+          {
+            "tool_name": "check_cancellation_policy",
+            "tool_input": {
+              "booking_id": 80088278
+            }
+          },
+          {
+            "tool_name": "complete_case",
+            "tool_input": {
+              "customer_id": 2171282
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8287897,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7305015,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 7305015
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 7305015
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8252872,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 8252872
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 8252872
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3916124,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 3916124
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 3916124
+            }
+          },
+          {
+            "tool_name": "complete_case",
+            "tool_input": {
+              "customer_id": 3916124
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6746975,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6541237,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6541237
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6541237
+            }
+          },
+          {
+            "tool_name": "offer_alternate_flight_options",
+            "tool_input": {
+              "customer_id": 6541237,
+              "original_booking_id": 52122742
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2134982,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8877843,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 8877843
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 8877843
+            }
+          },
+          {
+            "tool_name": "cancel_flight",
+            "tool_input": {
+              "booking_id": 52082538
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9822745,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 9822745
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 9822745
+            }
+          },
+          {
+            "tool_name": "calculate_cancellation_fee",
+            "tool_input": {
+              "booking_id": 50793083
+            }
+          },
+          {
+            "tool_name": "process_flight_change",
+            "tool_input": {
+              "old_booking_id": 50793083
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6156266,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 8207027,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 8207027
+            }
+          },
+          {
+            "tool_name": "complete_case",
+            "tool_input": {
+              "customer_id": 8207027
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2084149,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 2084149
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3761172,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 3761172
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 3761172
+            }
+          },
+          {
+            "tool_name": "check_cancellation_policy",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1917484,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 1917484
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 1917484
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2500003,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_customer_payment_method",
+            "tool_input": {
+              "customer_id": 2500003,
+              "booking_id": 34128858
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6310646,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6310646
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6310646
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6310646
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2849064,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 4654885,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 4654885
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 4654885
+            }
+          },
+          {
+            "tool_name": "waive_cancellation_fee",
+            "tool_input": {
+              "booking_id": 59661057,
+              "loyalty_points": 10251
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4340540,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 4340540
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5019877,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 5019877
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 5019877
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6100948,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6100948
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 6100948
+            }
+          },
+          {
+            "tool_name": "waive_cancellation_fee",
+            "tool_input": {
+              "booking_id": 9794684,
+              "loyalty_points": 10911
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8291541,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_cancellation_policy",
+            "tool_input": {
+              "booking_id": 57969251
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9139195,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "check_cancellation_policy",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_cancellation_policy",
+            "tool_input": {
+              "booking_id": 16419873
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5005801,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7901183,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 7912114,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1351343,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 1351343
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 1351343
+            }
+          },
+          {
+            "tool_name": "waive_cancellation_fee",
+            "tool_input": {
+              "booking_id": 26037424,
+              "loyalty_points": 11952
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8646784,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 1717159,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 1717159
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8658159,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 8658159
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 8658159
+            }
+          },
+          {
+            "tool_name": "calculate_cancellation_fee",
+            "tool_input": {
+              "booking_id": 57663997
+            }
+          },
+          {
+            "tool_name": "process_flight_change",
+            "tool_input": {
+              "old_booking_id": 57663997
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3219870,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 9528716,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 9528716
+            }
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 9528716
+            }
+          },
+          {
+            "tool_name": "process_flight_change",
+            "tool_input": {
+              "old_booking_id": 68798873
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3305081,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6400358,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6400358
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6400358
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7541546,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        []
+      ]
+    }
+  },
+  {
+    "customer_id": 6942139,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6942139
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 6942139
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2818135,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {
+              "customer_id": 2818135
+            }
+          },
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "offer_alternate_flight_options",
+            "tool_input": {
+              "customer_id": 2818135,
+              "original_booking_id": 9693253
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4101147,
+    "agent_sequence": "cancel_flight",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_customer_loyalty_info",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_booking_details",
+            "tool_input": {
+              "customer_id": 4101147
+            }
+          },
+          {
+            "tool_name": "waive_cancellation_fee",
+            "tool_input": {
+              "loyalty_points": 11051,
+              "booking_id": 90980319
+            }
+          },
+          {
+            "tool_name": "process_refund",
+            "tool_input": {
+              "booking_id": 90980319,
+              "payment_method": "Debit Card"
+            }
+          }
+        ]
+      ]
+    }
+  }
+]

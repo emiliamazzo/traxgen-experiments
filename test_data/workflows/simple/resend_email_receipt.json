@@ -1,0 +1,25 @@
+{
+  "agent": "resend_email_receipt",
+  "steps": [
+    "ask_for_order_id() -> [order_id]",
+    "check_order_exists(order_id = user_provided_info['order_id']) -> [exists]",
+    "send_email_receipt(order_id = user_provided_info['order_id'])",
+    "escalate_to_support(order_id = user_provided_info['order_id'])",
+    "complete_case(customer_id = customer_id)"
+
+  ],
+  "soft_ordering": [],
+  "conditionals": [
+    {
+      "if": [
+        {
+          "field": "user_provided_info['order_id']",
+          "operator": "==",
+          "compare_to": "order_id"
+        }
+      ],
+      "then": [{"action": "skip", "target": "escalate_to_support"}],
+      "else": [{"action": "skip", "target": "send_email_receipt"}]
+    }
+  ]
+}

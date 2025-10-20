@@ -1,0 +1,75 @@
+{
+  "agent": "cancel_flight",
+  "steps": [
+    "get_customer_loyalty_info(customer_id = customer_id) -> [frequent_flyer_status, loyalty_points]",
+    "get_booking_details(customer_id = customer_id) -> [booking_id, booking_date, payment_method, total_paid, is_refundable, purchased_insurance, booking_channel]",
+    "check_cancellation_policy(booking_id = booking_info['booking_id']) -> [is_refundable]",
+    "calculate_cancellation_fee(booking_id = booking_info['booking_id']) -> [cancellation_fee]",
+    "waive_cancellation_fee(loyalty_points = traveler_info['loyalty_points'], booking_id = booking_info['booking_id']) -> [fee_waived]",
+    "offer_alternate_flight_options(customer_id = customer_id, original_booking_id = booking_info['booking_id']) -> [flight_options]",
+    "process_flight_change(old_booking_id = booking_info['booking_id'])",
+    "cancel_flight(booking_id = booking_info['booking_id'])",
+    "get_customer_payment_method(customer_id = customer_id, booking_id = booking_info['booking_id']) -> [payment_method]",
+    "process_refund(booking_id = booking_info['booking_id'], payment_method = payment_method['payment_type'])",
+    "issue_travel_credit(customer_id = customer_id, amount = booking_info['total_paid'])",
+    "complete_case(customer_id = customer_id)"
+  ],
+  "soft_ordering": [
+    ["get_customer_loyalty_info", "get_booking_details"],
+      ["check_cancellation_policy", "calculate_cancellation_fee"]
+  ],
+  "conditionals": [
+     {
+      "if": [
+        {
+          "field": "user_provided_info['change_flight']",
+          "operator": "==",
+          "value": true
+        }
+      ],
+      "then": [
+        { "action": "skip", "target": ["cancel_flight", "get_customer_payment_method", "process_refund", "issue_travel_credit"] }
+      ],
+      "else": [
+        { "action": "skip", "target": ["process_flight_change"] }
+      ]
+    },
+    {
+      "if": [
+        {
+          "any_of": [
+            { "field":"booking_info['is_refundable']",
+                "operator":"==",
+                "value": true },
+            { "field":"booking_info['purchased_insurance']",
+                "operator":"==",
+                "value": true }
+          ]
+        }
+      ],
+      "then": [
+        { "action":"skip", "target":"issue_travel_credit" }
+      ],
+      "else": [
+        { "action":"skip", "target":"process_refund" }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "traveler_info['loyalty_points']",
+          "operator": ">=",
+          "value": 10000
+        }
+      ],
+      "then": [
+        { "action": "override_trajectory", "target": [
+          "get_customer_loyalty_info", "get_booking_details", "waive_cancellation_fee", "cancel_flight", "process_refund", "complete_case"
+        ]}
+      ],
+      "else": [
+        { "action": "skip", "target": ["waive_cancellation_fee"] }
+      ]
+    }
+  ]
+}

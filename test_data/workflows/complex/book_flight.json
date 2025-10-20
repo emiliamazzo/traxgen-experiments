@@ -1,0 +1,98 @@
+{
+  "agent": "book_flight",
+  "steps": [
+    "ask_for_basic_flight_details() -> [origin, destination, departure_date, return_date]",
+    "get_customer_preferences(customer_id = customer_id) -> [cabin_preference, seat_preference]",
+    "get_customer_frequent_traveler_status(customer_id = customer_id) -> frequent_traveler_status",
+    "search_regular_flights(origin = user_provided_info['origin'], destination = user_provided_info['destination'], departure_date = user_provided_info['departure_date'], return_date = user_provided_info['return_date'], cabin_preference = user_provided_info['cabin_preference'], seat_preference = user_provided_info['seat_preference']) -> [flight_number]",
+    "search_priority_flights(origin = user_provided_info['origin'], destination = user_provided_info['destination'], departure_date = user_provided_info['departure_date'], return_date = user_provided_info['return_date'], cabin_preference = user_provided_info['cabin_preference'], seat_preference = user_provided_info['seat_preference']) -> [flight_number]",
+    "get_passport_visa_info(customer_id = customer_id)",
+    "check_visa_requirements(customer_id = customer_id, destination = user_provided_info['destination']) -> [visa_status]",
+    "get_customer_payment_method(customer_id = customer_id) -> [payment_method]",
+    "create_booking(flight_number = user_provided_info['flight_number']) -> [booking_id]",
+    "create_booking_with_points(flight_number = user_provided_info['flight_number']) -> [booking_id]",
+    "add_special_services(booking_id = booking_info['booking_id'], service_type = traveler_info['special_assistance'])",
+    "notify_airport_ground_team(customer_id = customer_id, booking_id = booking_info['booking_id'], service_type = traveler_info['special_assistance'])",
+    "complete_case(customer_id = customer_id)"
+  ],
+  "soft_ordering": [],
+  "conditionals": [
+    {
+      "if": [
+        {
+          "field": "traveler_info['frequent_traveler_status']",
+          "operator": "==",
+          "value": null
+        }
+      ],
+      "then": [
+        { "action": "skip", "target": "search_priority_flights" }
+      ],
+      "else": [
+        { "action": "skip", "target": ["search_regular_flights", "get_passport_visa_info"] }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "payment_method['payment_type']",
+          "operator": "==",
+          "value": "Points"
+        }
+      ],
+      "then": [
+        { "action": "skip", "target": "create_booking" }
+      ],
+      "else": [
+        { "action": "skip", "target": "create_booking_with_points" }
+      ]
+    },
+    {
+      "if": [
+        {
+          "all_of": [
+            {
+              "field": "traveler_info['frequent_traveler_status']",
+              "operator": "in",
+              "value": ["Gold", "Platinum"]
+            },
+            {
+              "field": "traveler_info['special_assistance']",
+              "operator": "!=",
+              "value": null
+            }
+          ]
+        }
+      ],
+      "then": [
+      ],
+      "else": [
+        { "action": "skip", "target": "notify_airport_ground_team" }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "traveler_info['special_assistance']",
+          "operator": "==",
+          "value": null
+        }
+      ],
+      "then": [
+        { "action": "skip", "target": "add_special_services" }
+      ]
+    },
+    {
+      "if": [
+        {
+          "field": "traveler_info['is_blacklisted']",
+          "operator": "==",
+          "value": true
+        }
+      ],
+      "then": [
+        { "action": "end_after", "target": "check_visa_requirements" }
+      ]
+    }
+  ]
+}

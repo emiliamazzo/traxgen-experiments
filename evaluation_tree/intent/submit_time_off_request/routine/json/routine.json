@@ -1,0 +1,62 @@
+{
+    "agent": "submit_time_off_request",
+    "steps": [
+        "ask_for_pto_dates() -> [start_date, end_date]",
+        "get_pto_balance(customer_id = customer_id) -> [pto_balance]",
+        "inform_employee_balance_low()",
+        "check_conflicts(start_date = user_provided_info['start_date'], end_date = user_provided_info['end_date'], pto_balance = vacation['pto_balance']) -> [conflict_status]",
+        "inform_employee_conflict()",
+        "submit_leave_request(customer_id = customer_id, start_date = user_provided_info['start_date'], end_date = user_provided_info['end_date']) -> [leave_request_id]",
+        "notify_manager(manager_id = manager_id, leave_request_id = vacation['leave_request_id']) -> [manager_notification_status]",
+        "send_confirmation(customer_id = customer_id, leave_request_id = vacation['leave_request_id']) -> [confirmation_status]"    ],
+    "soft_ordering": [
+        [
+            "ask_for_pto_dates",
+            "get_pto_balance"
+        ]
+    ],
+    "conditionals": [
+        {
+            "if": [
+                {
+                    "field": "vacation['pto_balance']",
+                    "operator": "<",
+                    "value": 1
+                }
+            ],
+            "then": [
+                {
+                    "action": "end_after",
+                    "target": "inform_employee_balance_low"
+                }
+            ],
+            "else": [
+                {
+                    "action": "skip",
+                    "target": "inform_employee_balance_low"
+                }
+            ]
+        },
+        {
+            "if": [
+                {
+                    "field": "conflict_status",
+                    "operator": "==",
+                    "value": true
+                }
+            ],
+            "then": [
+                {
+                    "action": "end_after",
+                    "target": "inform_employee_conflict"
+                }
+            ],
+            "else": [
+                {
+                    "action": "skip",
+                    "target": "inform_employee_conflict"
+                }
+            ]
+        }
+    ]
+}

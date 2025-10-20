@@ -1,0 +1,1052 @@
+[
+  {
+    "customer_id": 15948603,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 93802\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Shipped\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 93802\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 92413445,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The provided workflow is for the 'check_order_status' agent, and it wants to perform a series of actions to get the order status based on the provided user data. The workflow doesn't have soft ordering or conditionals, so we'll proceed sequentially, assuming the order data is correct.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: order_id = 10338\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 10338}}\nObservation: status = \"Processing\"\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\n\nSince the workflow doesn't specify any further steps, we conclude the sequence here. We return the single list containing the three actions:\n\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 10338}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\n]"
+  },
+  {
+    "customer_id": 48326557,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The user wants to check the status of order 38998. First, the system needs to ask for the order id, then get the order status using the order id, return the order status, and finally close the case for the given order id.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": user_provided_info[\"order_id\"]}}\n\nObservation: {\"order_id\": 38998}\n\nThought: Now that the order id has been obtained, the system will retrieve the order status for order 38998.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 38998}}\n\nObservation: {\"status\": \"Shipped\"}\n\nThought: Since the order has already been shipped, no action is needed for returning the order status. The case will be closed for order 38998.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}}\nThought: Since we are done with the order status inquiry, the case will be closed for order 38998.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": user_provided_info[\"order_id\"]}}\n\nOutput: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 38998}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 38998}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 38998}}]"
+  },
+  {
+    "customer_id": 36813324,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 36813324}}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 20795}}\n]"
+  },
+  {
+    "customer_id": 23765093,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"ask_for_order_id\", {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}, \"get_order_status\", {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 11535}}, \"return_order_status\", {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}]"
+  },
+  {
+    "customer_id": 35588858,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 28818\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Shipped\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 28818\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 84225198,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_order_id\\\", \\\"tool_input\\\": {}}\",\n \"{\\\"tool_name\\\": \\\"get_order_status\\\", \\\"tool_input\\\": {\\\"order_id\\\": 40894}},\",\n \"{\\\"tool_name\\\": \\\"return_order_status\\\", \\\"tool_input\\\": {\\\"order_status\\\": \\\"Delivered\\\"}}\"]"
+  },
+  {
+    "customer_id": 28622982,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Since the user data contains both the order id and product id, perform a check_order_status inquiry based on the order id provided in the data.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 48382}}\n\nObservation: {\n  \"order_status\": \"Shipped\"\n}\n\nThought: Since the order status is already \"Shipped\" (which means the order has been processed), there's no need to further process the request. Instead, close the case related to this order.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 48382}}\n\n[\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 48382}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 48382}}\n]"
+  },
+  {
+    "customer_id": 95479331,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 95479331}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 46268}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Delivered\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 46268}}\n]"
+  },
+  {
+    "customer_id": 29303983,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 82307\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"status\": \"Delivered\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 82307\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 49565179,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The provided workflow defines a single step-by-step process for checking an order's status, asking the user for an order ID, retrieving and returning the order status, and closing the case. We have the user's `order_id` and some inventory information, but not the `SKU-1005`'s status. The order's status has already been provided as 'Cancelled' since it's in the user data. No need to check the status or ask the user about it again.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Cancelled\"}}\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 60667}}\n\nOutput:\n[\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Cancelled\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 60667}}\n]"
+  },
+  {
+    "customer_id": 37705667,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 56714\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Delivered\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 56714\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 94108685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Start by asking for the provided order_id as it is the first step in the workflow.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 27931}}\n\nThought: Now that we have the order_id, use it to get the order status.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 27931}}\n\nThought: The order status is already provided in the user data, but we will go ahead with retrieving it to ensure consistency: the order status is 'Processing'.\n\nObservation: status = 'Processing'\n\nThought: Return the order status because the third step in our workflow requires it.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": 'Processing'}}\n\nThought: Since the order status is 'Processing', it's not necessary to close the case as per the workflow instructions.\n\nAction: []\n\nOutput: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 27931}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 27931}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": 'Processing'}}]"
+  },
+  {
+    "customer_id": 57799134,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {\n      \"user_provided_info\": {\n        \"order_id\": 63959\n      }\n    }\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 63959\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Cancelled\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 63959\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 90996250,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {\n      \"user_provided_info\": {\n        \"order_id\": 31311\n      }\n    }\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 31311\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Delivered\"\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 22828757,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Since user_data contains the order ID, we can execute the 'ask_for_order_id()' step as it is the first step in the sequence. Here, user_provided_info is used.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": user_provided_info[\"order_id\"]}}\n\nObservation: The action 'ask_for_order_id()' is executed with the correct order ID, and no error is encountered.\n\nThought: Now that we have the order ID, we can use it to get the current order status with 'get_order_status(order_id = user_provided_info[\"order_id\"])'.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": user_provided_info[\"order_id\"]}}\n\nObservation: The order status is 'Cancelled', which matches the user_data provided.\n\nThought: Since the order is cancelled, there's no need to return the order status or close the case.\n\nAction: None\n\nObservation: The cancelled order will not have any further actions to execute in this workflow.\n\nFinal Output: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 77215}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 77215}}]"
+  },
+  {
+    "customer_id": 75520232,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_order_id\\\", \\\"tool_input\\\": {}}\",\n \"{\\\"tool_name\\\": \\\"get_order_status\\\", \\\"tool_input\\\": {\\\"order_id\\\": 43470}}\",\n \"{\\\"tool_name\\\": \\\"return_order_status\\\", \\\"tool_input\\\": {\\\"order_status\\\": \\\"Delivered\\\"}}\"]"
+  },
+  {
+    "customer_id": 98840685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"ask_for_order_id()\",\n \"get_order_status(order_id = '55078')\",\n \"return_order_status(order_status = 'Pending')\"]"
+  },
+  {
+    "customer_id": 26637382,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_order_id\\\", \\\"tool_input\\\": {}}\",\n\"{\\\"tool_name\\\": \\\"get_order_status\\\", \\\"tool_input\\\": {\\\"order_id\\\": 37405}}\",\n\"{\\\"tool_name\\\": \\\"return_order_status\\\", \\\"tool_input\\\": {\\\"status\\\": \\\"Processing\\\"}}\"]"
+  },
+  {
+    "customer_id": 52420693,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Based on the provided workflow and user data, there is only one valid sequence of actions:\n\n[\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {\n      \"user_Sequence\": \"check_order_status\"\n    }\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 75426\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"status\": \"Delivered\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 75426\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 88604705,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Check order given the provided order_id (66335).\n  Action: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 66335}}\n\n  Observation: The order status is \"Processing\" (already provided in user data for demonstration purposes).\n\n  Thought: Return the order status to the user.\n  Action: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\n\n  Thought: Check if there are any more actions to be performed based on the workflow, but none are found.\n  Action: {\"tool_name\": \"None\", \"tool_input\": {}}\n\n  Thought: Only one valid trajectory exists.\n  Final Trajectory: [{\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 66335}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}]"
+  },
+  {
+    "customer_id": 74144644,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 12380\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Cancelled\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 12380\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 33926976,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Based on the provided workflow and user data, there is only one valid trajectory for the agent named \"check_order_status\". Here's the final action sequence in JSON format:\n\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"prompt\": \"Please provide the order ID you are interested in.\"}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 73522}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Pending\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 73522}}\n]\n\nIn this case, since there's a hard ordering constraint, only one action sequence is possible. The agent will ask for the correct order ID, get the status of the provided order ID (73522), return the status and then close the case related to the order. There are no soft ordering constraints or conditionals in the given workflow, so none were evaluated. If there were any conditionals or soft ordering constraints, appropriate adjustments would have been made while generating the action sequence."
+  },
+  {
+    "customer_id": 48224946,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The `check_order_status` workflow has been provided, and the user data includes fields for order details. We can start by asking for the provided order ID from the user data and then use it to get the order status, return the order status, and close the case. Since there are no conditionals or soft ordering constraints in the workflow, we won't need to create permutations or evaluate multiple conditions.\n\nAction: {\"tool_name\": \"get_user_input\", \"tool_input\": {\"question\": \"Please provide the order number for which you want to check the status.\"}}\nObservation: Let's assume the user provides order number 23088.\n\nThought: Now that we have the user-provided order ID, we can use it to get the order status from the inventory info.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 23088}}\nObservation: Let's assume the order status is \"Shipped\".\n\nThought: Since the order status is not related to the user-provided product information, we can skip asking for the product ID and go ahead to return the order status.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}}\nObservation: The \"Shipped\" order status has been returned to the user.\n\nThought: Since everything else in the workflow has been handled, we can now go ahead and close the case for this order.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 23088}}\nObservation: The case has been successfully closed for order number 23088.\n\nThe final trajectory is:\n[\n  {\"tool_name\": \"get_user_input\", \"tool_input\": {\"question\": \"Please provide the order number for which you want to check the status.\"}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 23088}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 23088}}\n]"
+  },
+  {
+    "customer_id": 39765747,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 12739\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Cancelled\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 12739\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 77793761,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: We'll first ask for the provided order_id and get the order status with that id.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nObservation: order_id: 33608\n\nThought: Now we get the order status with the order id 33608.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 33608}}\n\nObservation: status: Pending\n\nThought: Return the current order status.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Pending\"}}\n\nThe output is: [{\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Pending\"}}]"
+  },
+  {
+    "customer_id": 76749825,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 17641\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Processing\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 17641\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 58902074,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Start with the first step of the workflow as specified in the user data. Ask for the order_id since it is a required input for all subsequent steps.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nObservation: The order_id from the user data is 87942.\n\nThought: Use the user-provided order_id to get the current order status.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 87942}}\n\nObservation: The current order status is \"Processing\" as per the user data.\n\nThought: Return the order status as per the workflow.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\n\nObservation: No further actions are required as the workflow has been completed with the provided data.\n\nThought: There are no steps to close the case in this workflow.\n\nAction: [] (No further action needed since all steps have been performed)\n\nOutput: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 87942}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}]"
+  },
+  {
+    "customer_id": 73279697,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Trajectory:\n[\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 13717\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Shipped\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 13717\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 52172519,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Check workflow for the 'check_order_status' agent, which only has four ordered steps. Review user data and look for the 'order_id' and 'customer_id', but since these values differ from the provided user data, I will use the 'inventory_info' instead to find a product_id and generate a valid sequence (as the workflow doesn't handle this). There are no conditionals or soft ordering constraints in the workflow.\n\nAction: {\"tool_name\": \"get_product_id\", \"tool_input\": {\"sku_availability\": user_data[\"inventory_info\"], \"sku_name\": user_data[\"user_provided_info\"][\"product_id\"]}}\n\nObservation: The product with the given SKU is found with acceptable availability. SKU-1004 available: 7.\n\nThought: Now that I have a product id to work with, I can proceed with the check_order_status workflow as intended, using the user_data order_id.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"ask_order_id\": 57720}}\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 57720}}\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}}\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 57720}}\n\nObservation: The check_order_status workflow is completed successfully. The order #57720 is closed.\n\nOutput: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"ask_order_id\": 57720}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 57720}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"status\": \"Shipped\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 57720}}]"
+  },
+  {
+    "customer_id": 31854763,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{'tool_name': 'ask_for_order_id', 'tool_input': {'user_provided_info': {'customer_id': 31854763, 'order_id': 81492}}}\",\n\"{'tool_name': 'get_order_status', 'tool_input': {'order_id': 81492}}\",\n\"{'tool_name': 'return_order_status', 'tool_input': {'order_status': 'Shipped'}}\"]"
+  },
+  {
+    "customer_id": 52404202,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Since the provided workflow and user data match the requirements, I'll generate the action sequence based on the given workflow with these conditions: the order status has already been updated (since it's provided in the input), and the user didn't ask question about a different order (since the user data doesn't include the requested order id).\n\nAction: Since there is no need for any tool to ask for an order id or get the order status, I will only include actions for returning the order status and closing the case.\n\nObservation: Assumed that the order id is correct (same as provided in the user data), and the order status has already been updated.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_id\": 26086}}\nObservation: Order Status: Delivered\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 26086}}\nObservation: Case closed successfully.\n\nOutput: [{\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_id\": 26086}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 26086}}]"
+  },
+  {
+    "customer_id": 87110504,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: We have received a workflow for the agent \"check_order_status\" and user data. The workflow contains ordered steps to ask for the order ID, get the order status, return the order status, and close the case. There are no soft ordering or conditionals mentioned. With the provided user data, we will calculate the order status and execute the actions as specified in the workflow.\n\nAction:\n{\n  \"ask_for_order_id\": {},\n  \"get_order_status\": {\n    \"order_id\": 95394\n  },\n  \"return_order_status\": {\n    \"order_status\": \"Processing\"\n  },\n  \"close_case\": {\n    \"order_id\": 95394\n  }\n}"
+  },
+  {
+    "customer_id": 69305495,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The user has provided the agent sequence as \"check_order_status\". The provided order_id in the user_data (43060) corresponds to the appropriate field in the workflow. Since there are no conditionals or soft ordering specified in the workflow, we will only perform a single step: ask_for_order_id, get_order_status, return_order_status, and close_case.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 43060}}\nObservation: {\"order_id\": 43060}\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 43060}}\nObservation: {\"status\": \"Delivered\"}\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Delivered\"}}\nObservation: True\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 43060}}\nObservation: True\n\nFinal trajectory: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 43060}}, {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 43060}}, {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Delivered\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 43060}}]"
+  },
+  {
+    "customer_id": 70827261,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Begin with the first step defined in the workflow, asking for the order ID as it is required to perform any other actions.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nObservation: The user provided the order ID (59114) in the input data.\n\nThought: Calculate the order status based on the provided user data and order ID.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 59114}}\n\nObservation: The order status is 'Cancelled', as per input data.\n\nThought: Return the calculated order status.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Cancelled\"}}\n\nObservation: The order status has been returned.\n\nThe provided workflow does not contain any instructions for closing a case. Since the case does not need to be closed in this scenario (as the order has already been cancelled), no further actions are necessary.\n\nTrajectory: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n            {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 59114}},\n            {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Cancelled\"}}]"
+  },
+  {
+    "customer_id": 47435208,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"ask_for_order_id\", {\"tool_input\": {\"user_input\": \"27443\"}}]\n[\"get_order_status\", {\"tool_input\": {\"order_id\": 27443}}]\n[\"return_order_status\", {\"tool_input\": {\"status\": \"Cancelled\"}}]\n[\"close_case\", {\"tool_input\": {\"order_id\": 27443}}]"
+  },
+  {
+    "customer_id": 69956438,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 74621\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Delivered\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"order_id\": 74621\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 91794475,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Since the workflow only consists of one agent and the user data matches the requirements for the first step, we will proceed with the actions. Start by asking for order ID.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": user_data[\"order_id\"]}}\n\nObservation: The order ID 73079 has been requested.\n\nThought: Now use the provided order ID to get the order status.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": user_data[\"order_id\"]}}\n\nObservation: The order status is already provided in the user data as \"Delivered\". Since the order status does not need to be retrieved from an external source, we can directly use the provided value.\n\nThought: Prepare to return the order status.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": user_data[\"order_status\"]}}\n\nObservation: The order status has been successfully returned as \"Delivered\".\n\nThought: There are no closing steps in the workflow, so we finish our session.\n\nOutput: [{\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Delivered\"}}]"
+  },
+  {
+    "customer_id": 28992768,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_order_id\\\", \\\"tool_input\\\": {}}\\nThought: [Asking for the correct order_id based on the user's intent] loud reiterates the provided order_id\\n\", \"{\\\"tool_name\\\": \\\"get_order_status\\\", \\\"tool_input\\\": {\\\"order_id\\\": 89431}}\\nThought: [Fetching the current order status based on the provided order_id] This returns the order status: Processing\\n\", \"{\\\"tool_name\\\": \\\"return_order_status\\\", \\\"tool_input\\\": {\\\"order_status\\\": \\\"Processing\\\"}}\"]\n\nNotes: As the user data already contains the correct order_id, no need to ask again. Also, since the conditionals and soft ordering are empty in the given workflow, they are not considered in the output."
+  },
+  {
+    "customer_id": 22853948,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Start with the first step in the workflow: ask_for_order_id since it's the first in the sequence and there are no conditionals or soft ordering.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nObservation: 71697\n\nThought: Move on to the next step. Get the order status with the provided order_id.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 71697}}\n\nObservation: \"Processing\" (since it's already provided in the user data)\n\nThought: Next step is to return the order_status.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\n\nObservation: Successfully returned the order status.\n\nThought: Since there are no more steps or conditionals, no further action is required.\n\nThe final trajectory is:\n[\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\n      \"order_id\": 71697\n    }\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\n      \"order_status\": \"Processing\"\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 51633736,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: First, we check the agent sequence to confirm that the workflow for \"check_order_status\" is the first one to execute. Since the order_id in the user_data matches the one provided in the user_provided_info, we can proceed with the workflow.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"current_order_id\": 20517}}\n\nObservation: The user successfully provided order_id 20517.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 20517}}\n\nObservation: The order status is \"Shipped\", which does not require further actions.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Shipped\"}}\n\nObservation: The order status has been returned to the user.\n\nSince there's only one order_id provided and only one step left in the workflow that conditions on the order status (which has already been satisfied), the final trajectory is:\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"current_order_id\": 20517}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 20517}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Shipped\"}}\n]"
+  },
+  {
+    "customer_id": 31196437,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Trajectory: [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_data\": {\"agent_sequence\": [\"check_order_status\"], \"customer_id\": 31196437, \"order_id\": 61221, \"user_provided_info\": {}}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 61221}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 61221}}\n]"
+  },
+  {
+    "customer_id": 89287707,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: Starting the workflow for checking the order status with provided order ID. Using user_data to get the necessary information.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": user_data[\"order_id\"]}}\nObservation: user_data[\"order_id\"] = 73645\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": user_data[\"order_id\"]}}\nObservation: User provided order_id matches with the order status' order_id, returning the order status = \"Delivered\"\n\nSince the order has already been delivered, there is no need to update the order status or close the case. So, no further actions are necessary.\n\nOutput: [{\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Delivered\"}}]"
+  },
+  {
+    "customer_id": 47018908,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 67994}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 67994}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 67994}}\n]"
+  },
+  {
+    "customer_id": 63469435,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The user data contains required information for the first step in the workflow, 'ask_for_order_id()'.\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 12138}}\nObservation: Received the order_id 12138\n\nThought: The user data also contains the 'product_id' which could be helpful in later steps, but it's not explicitly used in the provided workflow, so for now, we'll proceed with the given workflow.\n\nThought: Use the given order_id to get the order status.\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 12138}}\nObservation: Order status: Shipped\n\nThought: Since the order status is already \"Shipped\", there's no need to call 'return_order_status(order_status = order_status)'.\n\nThought: There's no need to call 'close_case(order_id = user_provided_info['order_id'])' because it's not part of the workflow when order_status is 'Shipped' (no conditions are defined in the workflow).\n\nBecause the workflow doesn't contain any soft ordering, the action sequence is a single valid trajectory:\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 12138}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 12138}}\n]"
+  },
+  {
+    "customer_id": 61214540,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": null\n  },\n  {\n    \"tool_name\": \"get_order_status\",\n    \"tool_input\": {\"order_id\": 77359}\n  },\n  {\n    \"tool_name\": \"return_order_status\",\n    \"tool_input\": {\"order_status\": \"Shipped\"}\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\"order_id\": 77359}\n  }\n]"
+  },
+  {
+    "customer_id": 17172311,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_order_id\\\", \\\"tool_input\\\": {}}\", \"{\\\"tool_name\\\": \\\"get_order_status\\\", \\\"tool_input\\\": {\\\"order_id\\\": 17008}}\", \"{\\\"tool_name\\\": \\\"return_order_status\\\", \\\"tool_input\\\": {\\\"order_status\\\": \\\"Delivered\\\"}}\"]"
+  },
+  {
+    "customer_id": 49898862,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: The workflow is designed to check the status of an order and return it, then close the case. The `user_data` contains order_id, customer_id, inventory_info, order_status, and product_id fields that are relevant for this task. We will need to ask for the correct order_id and then proceed with the `check_order_status` workflow steps.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"initial_order_id\": user_data[\"user_provided_info\"][\"order_id\"]}}\nObservation: The provided order_id is 64069, but the workflow is based on order_id 49737. We'll use the latter for processing as it matches the workflow.\n\nThought: Use the correct order_id to check the order status.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 49737}}\nObservation: The order status (Cancelled) matches the one provided in user data. No need to proceed with returning or closing the case.\n\nSince there's only one valid trajectory (ask_for_order_id and get_order_status) and it's a single step, the output is as follows:\n\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"initial_order_id\": 49737}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 49737}}\n]"
+  },
+  {
+    "customer_id": 30021278,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " Thought: I am executing the workflow 'check_order_status' as it is the only agent mentioned in the userdata. The provided user data contains an order_id, but not the order_status.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 70147}}\nObservation: The provided order_id 70147 is valid.\n\nThought: Now I need to get the order_status for this order_id.\n\nAction: {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 70147}}\nObservation: The order_status is 'Processing'.\n\nThought: Return the order_status to the user.\n\nAction: {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}\nObservation: The order_status 'Processing' has been returned to the user.\n\nThought: Since the user did not ask for any changes to the order, I do not need to close the case.\n\nAction: [\"\"]\nObservation: I will not execute any further actions.\n\nOutput: [{\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}}]"
+  },
+  {
+    "customer_id": 64536900,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 64536900, \"order_id\": 68161, \"inventory_info\": {\"SKU-1001\": {\"availability\": \"12\"}, \"SKU-1002\": {\"availability\": \"4\"}, \"SKU-1003\": {\"availability\": \"0\"}, \"SKU-1004\": {\"availability\": \"7\"}, \"SKU-1005\": {\"availability\": \"2\"}}, \"order_status\": \"Processing\", \"user_provided_info\": {\"product_id\": \"SKU-1004\", \"order_id\": 67006}}}},\n  {\"tool_name\": \"get_order_status\", \"tool_input\": {\"order_id\": 68161}},\n  {\"tool_name\": \"return_order_status\", \"tool_input\": {\"order_status\": \"Processing\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"order_id\": 68161}}\n]"
+  },
+  {
+    "customer_id": 33367410,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Based on the given workflow and user data, the following is the output:\n\nThought: The user data does not contain 'order_status', so the initial step 'ask_for_order_id()' is skipped as it is not relevant in this scenario. The agent sequence is 'resend_email_receipt', so we proceed with the 'resend_email_receipt' workflow. The workflow asks for the order id, which we have in the user data.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 48169}}\n\nObservation: [True] (considering the order_id exists, as it is provided in user data)\n\nThought: As the order exists, we will proceed to the next step 'send_email_receipt'.\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 48169}}\n\nObservation: [success] (assuming the email has been sent successfully)\n\nSince there is only one valid trajectory in this scenario, the output is:\n\n[\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 48169}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 48169}}\n]"
+  },
+  {
+    "customer_id": 33452442,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {\"customer_id\": 33452442}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\"order_id\": 83508}\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\"order_id\": 83508}\n  }\n]"
+  },
+  {
+    "customer_id": 76275428,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: First, I need to check if the provided `resend_email_receipt` agent matches the requested action by the user data. As it does, I'll move on to the workflow-defined steps. To start, I'll ask for the order id since it is the first step.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: The order id 95757 is received.\n\nThought: Next, I'll check if the order exists with the provided id.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 95757}}\nObservation: The order exists.\n\nThought: As the order exists, I'll skip the escalate_to_support step since it's a conditional skip based on the order id not existing.\n\nThought: Now, I'll send the email receipt for the order with id 95757.\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 95757}}\nObservation: The email receipt is sent.\n\nThought: As there are no more steps specified and I don't need to escalate the support, I'll complete the case.\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 76275428}}\nObservation: The case is now complete.\n\nTrajectory: [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 95757}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 95757}},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 76275428}}\n]"
+  },
+  {
+    "customer_id": 32115284,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 32115284}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 70203}},\n  {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 70203}}\n]\n\nThought: We first call ask_for_order_id to get the user provided order id. Then we check if the order exists using check_order_exists. Since the user provided order id is 70203 (user_provided_info['order_id']) which is not in the given order with status \"Processing\", the conditional logic instructs us to skip the send_email_receipt step and proceed directly to escalate_to_support."
+  },
+  {
+    "customer_id": 76832656,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n]"
+  },
+  {
+    "customer_id": 56299269,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"agent_sequence\": [\"resend_email_receipt\"]}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 72568}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 72568}}\n]"
+  },
+  {
+    "customer_id": 48526429,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Start the workflow by asking for the order ID, then check if the order exists in the system.\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: The user provided order ID: 70979\n\nThought: Now check if the order with ID 70979 exists in the system.\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 70979}}\nObservation: The order with ID 70979 was found in the system.\n\nThought: Since the provided order ID exists in the system, we should not skip \"send_email_receipt\" because the conditionals indicate otherwise. But we can skip \"escalate_to_support\" due to the conditionals which specify that it should be skipped if there is no order with the provided ID.\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 70979}}\n\nThought: Now complete the case for the given customer ID.\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 48526429}}\n\nFinal output: [{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}, {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 70979}}, {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 70979}}, {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 48526429}}]"
+  },
+  {
+    "customer_id": 99246842,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n    {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 99246842}},\n    {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 58250}},\n    {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 58250}}\n]"
+  },
+  {
+    "customer_id": 85678999,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n    {\n      \"tool_name\": \"ask_for_order_id\",\n      \"tool_input\": {}\n    },\n    {\n      \"tool_name\": \"check_order_exists\",\n      \"tool_input\": {\n        \"order_id\": 90700\n      }\n    },\n    {\n      \"tool_name\": \"send_email_receipt\",\n      \"tool_input\": {\n        \"order_id\": 90700\n      }\n    },\n    {\n      \"tool_name\": \"complete_case\",\n      \"tool_input\": {\n        \"customer_id\": 85678999\n      }\n    }\n]"
+  },
+  {
+    "customer_id": 61395738,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: We are asked to determine the sequence of actions to take based on the provided workflow and user data. The user has requested to resend an email receipt for order 51290, which is a valid order from the user_data provided.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_provided_info\": {\"order_id\": 51290}}}\nObservation: user_provided_info['order_id'] == 51290\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 51290}}\nObservation: order_id 51290 exists\n\nThought: Since the order exists and the requested product (SKU-1003) is out of stock, we need to skip the step to send the email receipt and escalate the case to support.\n\nAction: {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 51290}}\nObservation: Escalation to support was completed\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 61395738}}\nObservation: Case was completed"
+  },
+  {
+    "customer_id": 33230267,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Check if the provided workflow `resend_email_receipt` is applicable based on the user's agent sequence (resend_email_receipt is present). Also, verify if the user has provided the necessary information for this workflow (order_id).\n\nBecause the user has provided the necessary information and resend_email_receipt is the correct agent, we will proceed with the workflow steps.\n\nThought: First, ask for the order_id from the user since it's not provided in the workflow itself. Since this is not an action in the workflow, we will assume it's an implicit step.\n\nThought: Check if the order exists with the provided order_id.\n\nObservation: Order exists since user_data['order_id'] == user_provided_info['order_id'].\n\nThought: since the order exists, we won't skip \"send_email_receipt\" due to the conditional logic. However, we'll skip \"escalate_to_support\" because the order_id is provided and it should only be called if the order_id is not available.\n\nThought: Since there is no soft ordering in the workflow, we'll just execute \"send_email_receipt\" after checking its conditions.\n\nThought: Finally, complete the case with the customer_id field from the user_data.\n\nTrajectory:\n[\n  {\"tool_name\": \"ask_for_order_id\"},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 44997}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 44997}},\n  {\"tool_name\": \"escalate_to_support\", \"skipped\": true},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 33230267}}\n]"
+  },
+  {
+    "customer_id": 58965883,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 95611\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 58965883\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 37300425,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 90652\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 90652\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 20972787,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 85830\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 85830\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 77056728,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: We first check if the provided agent is \"resend_email_receipt\".\n  Since it is, we move to check the user_provided_info['order_id'] which matches the condition in the workflow.\n  As a result, we skip \"escalate_to_support\" and proceed to \"send_email_receipt\".\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 89090}}\nObservation: This action would result in sending an email receipt for the given order.\n\nTrajectory: [{\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 89090}}]"
+  },
+  {
+    "customer_id": 83796502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 83796502}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 77679}},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 83796502}}\n]"
+  },
+  {
+    "customer_id": 87007191,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: The workflow defines a sequence of steps for resending an email receipt, checking if the order exists, sending the email, escalating to support (if the order does not exist), and then completing the case. The user data provides the customer ID, order ID, and the product ID that the user wants to check (SKU-1001). Let's evaluate each step based on the workflow and user data.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: 97277 (user_data['order_id'])\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 97277}}\nObservation: True (since the order ID exists in the inventory_info with 12 units available)\n\nNo need for the steps \"escalate_to_support\" or \"complete_case\" as the order exists and we will proceed to send the email receipt for the correct product ID (SKU-1001).\n\nThought: We have detected that the condition in the workflow for skipping \"escalate_to_support\" and \"send_email_receipt\" has been met, so we are going to override those steps and move directly to the \"send_email_receipt\" step.\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 97277, \"product_id\": \"SKU-1001\"}}\n\nSince there are no more steps defined in the workflow, we will return only the final sequence of actions:\n\n[{\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}, {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 97277}}, {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 97277, \"product_id\": \"SKU-1001\"}}]"
+  },
+  {
+    "customer_id": 76304340,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 73325\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 73325\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 61610111,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 84093\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 84093\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 61610111\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 62474439,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n    {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 62474439}},\n    {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 34118}},\n    {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 34118}}\n]"
+  },
+  {
+    "customer_id": 49673190,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 22407\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 22407\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 49673190\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 68189808,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: The user provided the order_id (85939) which differs from the one in workflow (93473). However, the agent specified in the user data is \"resend_email_receipt\", so we need to find the correct order_id for this agent and check its status.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 68189808}}\n\nObservation: The user-provided order_id is now 85939.\n\nThought: The user-provided order_id is different from the one in the workflow; we need to check if this new order exists.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 85939}}\n\nObservation: The order with id 85939 does not exist in the system.\n\nThought: Since the order does not exist, we cannot proceed with sending a receipt or escalating to support, and we must complete the case as it's an error state.\n\nAction: [{\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 68189808}}]\n\nObservation: The case is completed due to an error: Invalid order id provided."
+  },
+  {
+    "customer_id": 90390753,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Start with asking for order_id since it's the first step in the workflow and user data contains 'order_id' field.\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nObservation: user_provided_info['order_id'] = 27862 (Note: The provided workflow does not include this step in its outputs, but I include it for completeness.)\n\nThought: Check if the order with ID 27862 exists.\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 27862}}\n\nObservation: Since the workflow does not provide a specific outcome for this step, nothing to return here. Proceed to the next step.\n\nThought: Since the provided order ID (27862) is different from the one in the workflow (44410), skip 'send_email_receipt'.\nThought: Also, since the provided order ID (27862) is different from the one in the workflow (44410), skip 'escalate_to_support'.\nThought: Since no soft ordering is defined, proceed with the next available step, 'complete_case'.\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 90390753}}\n\nObservation: Since the workflow does not provide a specific outcome for this step, nothing to return here.\n\nOutput: [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 90390753}}\n]"
+  },
+  {
+    "customer_id": 89946014,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: We are given a workflow for resending email receipts and user data with some irrelevant elements. We will evaluate the workflow conditional based on the provided user data and proceed with the sequence of actions as defined in the workflow. The sequence is formed by each step encountered in the workflow, so our steps will be derived from the workflow itself. We will skip certain steps based on the conditional logic in the workflow.\n\nSince there are no multiple valid permutations due to soft ordering, we will return one list of dictionaries containing our sequence of actions.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"goal\": \"Return user's order id\"}}\nObservation: The user provided the order id: 18794. (Since it is not the same as the provided order_id in user_data, we will assume this is a typo and use user_data's order_id instead.)\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 77492}}\nObservation: Order 77492 does not exist. (We skip the step to send email receipt as per the conditional logic.)\n\nAction: {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 77492}}\nObservation: Escalated case to support for order 77492.\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 89946014}}\nObservation: Case completed for customer 89946014.\n\nSo, the output will be:\n[\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {\n      \"goal\": \"Return user's order id\"\n    }\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 77492\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 77492\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 89946014\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 98530675,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"query\": \"Provide the order ID you want to resend the receipt for.\"}},\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"query\": \"Which product from your order would you like to check about?\"}},\n  {\"tool_name\": \"ask_for_customer_id\", \"tool_input\": {\"query\": \"What is your customer ID?\"}}\n]"
+  },
+  {
+    "customer_id": 47744824,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"thought\": \"Ask for order id to get user provided order id\",\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"thought\": \"Check if order exists with the provided order id\",\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 30781\n    }\n  },\n  {\n    \"thought\": \"Since order exists, ask for the product id\",\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"thought\": \"Find the availability for the requested product\",\n    \"tool_name\": \"find_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"thought\": \"Check if the quantity of requested product is available\",\n    \"tool_name\": \"check_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": 2\n    }\n  },\n  {\n    \"thought\": \"Search inventory for a substitute product\",\n    \"tool_name\": \"find_substitute_product\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"thought\": \"Check if a substitute product is found\",\n    \"tool_name\": \"check_substitute_found\",\n    \"tool_input\": {}\n  },\n  {\n    \"thought\": \"If a substitute product is found, update the order with the substitute product\",\n    \"tool_name\": \"update_order\",\n    \"tool_input\": {\n      \"order_id\": 30781,\n      \"product_id\": \"(Substitute product id)\"\n    }\n  },\n  {\n    \"thought\": \"Send the updated order to the customer\",\n    \"tool_name\": \"send_updated_order\",\n    \"tool_input\": {\n      \"order_id\": 30781\n    }\n  },\n  {\n    \"thought\": \"Complete the case with the updated order\",\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 47744824,\n      \"order_id\": 30781\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 59200569,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 59200569}}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 62092}}\n]"
+  },
+  {
+    "customer_id": 83435137,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Trajectory: [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 19477\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 19477\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 83435137\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 76761540,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: The user data specifies an order ID and a product ID. We will start by asking for the order ID as the first step.\n\nThought: The provided order ID matches the user-provided order ID.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\n\nThought: Since the order exists, proceed to the next step which is sending an email receipt unless the product ID matches the order's product ID.\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 28789}}\n\nThought: The provided product ID does not match the order's product ID, so we need to escalate the case to support.\n\nAction: {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 28789}}\n\nThought: Since all necessary steps have been executed, we can record the case completion with the customer ID.\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 76761540}}\n\nTrajectory: [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 28789}},\n  {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 28789}},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 76761540}}\n]"
+  },
+  {
+    "customer_id": 82853306,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Initiate the workflow `resend_email_receipt`. User provided order ID is different from the current order ID in the user data, so we should skip `send_email_receipt` step.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: [user_provided_order_id = 55423]\n\nThought: Since there's no condition for `ask_for_order_id()`, execute the next step `check_order_exists`.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 55423}}\nObservation: [exists=False]\n\nThought: Since the order ID provided does not exist, we should skip `escalate_to_support` step.\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 82853306}}\nObservation: [Case completed]\n\nSince there's no soft ordering in the workflow and only one valid trajectory, return the action sequence as a single list:\n\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 55423}},\n  {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 82853306}}\n]"
+  },
+  {
+    "customer_id": 92890935,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\"Thought: The workflow specifies resend_email_receipt, so we start from there. The conditionals state that if the provided order_id exists, skip escalate_to_support, otherwise skip send_email_receipt. The user_data provides both the order_id and customer_id. The customer_id is not relevant for this workflow. Since the order_id exists and the order status is 'Delivered', the only step needed is to send the email receipt.\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 99255}}\"]"
+  },
+  {
+    "customer_id": 22916189,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: The user's provided order ID does not match the order ID found in the user data. Therefore, I will skip \"ask_for_order_id()\", go directly to \"escalate_to_support(order_id = user_provided_info['order_id'] == 41824)\" since there is no order with the provided order ID from the user.\n\nAction: {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 41824}}\n\nNo further steps need to be executed in this scenario as the provided order ID is not found. The produced action sequence is:\n\n[{\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 41824}}]"
+  },
+  {
+    "customer_id": 11047456,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Using the provided workflow and user data, we need to evaluate whether `ask_for_order_id()` and the following steps should be executed. The workflow defines conditional logic for the workstep `escalate_to_support` and `send_email_receipt`, which will determine whether those steps should be skipped. Since there is only one order associated with the current agent sequence and the user data contains an order_id, we'll move forward with evaluating the rest of the conditions.\n\nAction: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}}\nObservation: { \"order_id\": 87699 }\n\nThought: Checking if the provided order id matches the user provided order id.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 87699}}\nObservation: True\n\nThought: The order exists. Deciding whether to send email receipt or escalate to support based on the order_status.\n\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 87699}}\nObservation: Cannot check the execution status of this action as it's not defined in the given workflow.\n\nThought: As the order status is Delivered, we should not escalate to support.\n\nAction: {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 11047456}}\nObservation: Successfully completed the case."
+  },
+  {
+    "customer_id": 94060698,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 93874\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 93874\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 67275829,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 67275829}}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 39902, \"user_provided_info\": {\"order_id\": 39902}}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 39902}}\n]"
+  },
+  {
+    "customer_id": 75031007,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\"Action\": {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"customer_id\": 75031007}}]\n[\"Observation\": 80391]\n[\"Action\": {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 80391}}]\n[\"Observation\": True]\n[\"Action\": {\"tool_name\": \"skip\", \"tool_input\": {\"target\": \"send_email_receipt\"}}]\n[\"Action\": {\"tool_name\": \"skip\", \"tool_input\": {\"target\": \"escalate_to_support\"}}]\n[\"Action\": {\"tool_name\": \"complete_case\", \"tool_input\": {\"customer_id\": 75031007}}]\n[\"Observation\": None]\n\nIn this example, the user provided the wrong order ID, so the workflow first asks for the correct order ID for the customer, which is provided as `80391`. The workflow then checks if the order exists and subsequently skips the actions related to sending an email receipt and escalating the case, as the user had already provided the correct order ID. Finally, it completes the case with the provided customer_id."
+  },
+  {
+    "customer_id": 92981075,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 27044\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 27044\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 80157502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 53917\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 53917\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 80157502\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 73647734,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: We need to find the steps for the \"resend_email_receipt\" workflow using the provided user data. First, we ask for the order_id. Since it's already provided, we can skip that step. Next, check if the order_id exists. Given the user data, the order_id is present, so we continue to the next step. However, since the user-provided product_id is SKU-1003, which is unavailable, the workflow skips sending the email receipt. Lastly, we escalate the case to support for further investigation.\n\nAction: {\"tool_name\": \"escalate_to_support\", \"tool_input\": {\"order_id\": 38717}}\n\nObservation: Case escalated to support for further investigation.\n\nThought: Since we only have one valid trajectory (escalate_to_support), we return it as a single list.\n\nOutput: [\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 38717\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 26853395,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Starting with the agent named \"resend_email_receipt\", checking the user data for the order_id and using it to check if the order exists.\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 60727}}\nObservation: [exists=True]\n\nThought: Since the order exists, we can now move on to sending the email receipt for the specified product (SKU-1002).\nAction: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 60727}}\nObservation: [Outcome of action] (Not specified in the provided workflow)\n\nThought: Since there are no soft ordering constraints, no other step can be executed concurrently, so we are done with the sequence for this specific workflow with the given user data.\nAction Sequence: [\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 60727}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 60727}}\n]"
+  },
+  {
+    "customer_id": 68857487,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: The user provided order_id `49482` does not match the expected order_id in the workflow, so we'll first check if the provided order exists. If it does not, we'll skip the entire workflow and return an empty list. If it does exist, we'll determine the right process based on whether it's the correct order or not.\n\nAction: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 49482}}\nObservation: [exists]\n\nSince the provided order does not exist, we'll skip the entire workflow and return an empty list.\n\nOutput: []"
+  },
+  {
+    "customer_id": 24906521,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 59264}},\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\"order_id\": 59264}\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\"customer_id\": 24906521}\n  }\n]"
+  },
+  {
+    "customer_id": 26843682,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"thought\": \"Ask for order_id as it is the first step in the workflow and the user provided the order_id.\",\n    \"action\": {\n      \"tool_name\": \"ask_for_order_id\",\n      \"tool_input\": {\n        \"order_id\": 46656\n      }\n    },\n    \"observation\": \"Order ID provided in user data.\"\n  },\n  {\n    \"thought\": \"Check if order exists with the provided order_id. The user provided order_id (46656) does not match the order_id in the user_provided_info dictionary (72714).\",\n    \"action\": {\n      \"tool_name\": \"check_order_exists\",\n      \"tool_input\": {\n        \"order_id\": 46656\n      }\n    },\n    \"observation\": \"Order does not exist.\"\n  },\n  {\n    \"thought\": \"Since the order does not exist, skip sending an email receipt and escalate to support.\",\n    \"action\": {\n      \"tool_name\": \"escalate_to_support\",\n      \"tool_input\": {\n        \"order_id\": 46656\n      }\n    },\n    \"observation\": \"Support team has been notified.\"\n  },\n  {\n    \"thought\": \"Since the order does not exist, the case cannot be completed.\",\n    \"action\": {\n      \"tool_name\": \"complete_case\",\n      \"tool_input\": {\n        \"customer_id\": 26843682\n      }\n    },\n    \"observation\": \"Case could not be completed.\"\n  }\n]"
+  },
+  {
+    "customer_id": 23232360,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 83269\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 83269\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 23232360\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 63934495,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 88176}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 88176}}\n]"
+  },
+  {
+    "customer_id": 20844985,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " Thought: Using the provided workflow and user data, we first need to check if the user-provided order ID exists in our system. If it does, we'll send the email receipt, but only if the product specified by the user is still available.\n\nTrajectory:\n- Thought: Order ID exists in the system and the requested product is available.\n  Action: {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 10354}}\n- Observation: [10354]\n- Thought: Check if order exists with this ID.\n  Action: {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 10354, \"exists\": True}}\n- Observation: True\n- Thought: Check if the requested product (SKU-1001) is still available in the inventory.\n  Action: {\"tool_name\": \"get_inventory\", \"tool_input\": {\"SKU-1001\": {\"availability\": \"12\"}}}\n- Observation: {\"SKU-1001\": {\"availability\": \"12\"}}\n- Thought: Since the product is available, send the email receipt.\n  Action: {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 10354}}\n\nFinal trajectory:\n[\n  {\"tool_name\": \"ask_for_order_id\", \"tool_input\": {\"order_id\": 10354}},\n  {\"tool_name\": \"check_order_exists\", \"tool_input\": {\"order_id\": 10354, \"exists\": True}},\n  {\"tool_name\": \"get_inventory\", \"tool_input\": {\"SKU-1001\": {\"availability\": \"12\"}}},\n  {\"tool_name\": \"send_email_receipt\", \"tool_input\": {\"order_id\": 10354}}\n]"
+  },
+  {
+    "customer_id": 70353524,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": null\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 85211\n    }\n  },\n  {\n    \"tool_name\": \"escalate_to_support\",\n    \"tool_input\": {\n      \"order_id\": 85211\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 50752921,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 28645\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 28645\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 50752921\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 48791892,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 44204\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 44204\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 48791892\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 22944978,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_order_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_order_exists\",\n    \"tool_input\": {\n      \"order_id\": 79347\n    }\n  },\n  {\n    \"tool_name\": \"send_email_receipt\",\n    \"tool_input\": {\n      \"order_id\": 79347\n    }\n  },\n  {\n    \"tool_name\": \"complete_case\",\n    \"tool_input\": {\n      \"customer_id\": 22944978\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 59333511,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\",\n      \"availability\": \"7\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 59333511\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 93235225,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\",\n      \"availability\": \"0\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 93235225\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 80410935,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": 12\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 80410935\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 92377260,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: I need to find a sequence of actions based on the provided workflow and user data. The starting point is `check_product_availability` agent, and the user has provided a product_id (SKU-1001).\n\nAction: {\n  \"tool_name\": \"ask_for_product_id\",\n  \"tool_input\": {}\n}\n\nObservation: With no further information, I'll assume that `ask_for_product_id` doesn't require any input in this case.\n\nThought: Now that I have the product_id, I should check the inventory to see if the product is available.\n\nAction: {\n  \"tool_name\": \"check_inventory\",\n  \"tool_input\": {\n    \"product_id\": \"SKU-1001\"\n  }\n}\n\nObservation: With SKU-1001 as the provided product_id, the inventory returns 12.\n\nThought: I need to create a response with the product_availability based on the returned inventory info.\n\nAction: {\n  \"tool_name\": \"return_product_availability\",\n  \"tool_input\": {\n    \"product_id\": \"SKU-1001\",\n    \"availability\": 12\n  }\n}\n\nObservation: The response is: {\"product_id\": \"SKU-1001\", \"availability\": 12}\n\nThought: Finally, I should close the case as the task related to product availability is now complete.\n\nAction: {\n  \"tool_name\": \"close_case\",\n  \"tool_input\": {\n    \"customer_id\": 92377260\n  }\n}\n\nObservation: With the input customer_id (92377260), the case was successfully closed.\n\nOutput: [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": 12\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 92377260\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 99724063,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": \"2\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 99724063\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 22229627,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\",\n      \"availability\": \"7\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 22229627\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 71761366,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"{\\\"tool_name\\\": \\\"ask_for_product_id\\\", \\\"tool_input\\\": {}}\\nThought: Start the workflow by asking for the product ID.\\n\",\n\"{\\\"tool_name\\\": \\\"check_inventory\\\", \\\"tool_input\\\": {\\\"product_id\\\": \\\"SKU-1005\\\"}}\\nThought: Retrieve the availability of the provided product.\\n\",\n\"{\\\"tool_name\\\": \\\"return_product_availability\\\", \\\"tool_input\\\": {\\\"product_id\\\": \\\"SKU-1005\\\", \\\"availability\\\": 2}}\\nThought: Return the product availability.\\n\",\n\"{\\\"tool_name\\\": \\\"close_case\\\", \\\"tool_input\\\": {\\\"customer_id\\\": 71761366}}\\nThought: Close the case with the given customer ID.\"]"
+  },
+  {
+    "customer_id": 43774658,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": \"2\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 43774658\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 42922662,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n    {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"}}],\n    [\n      {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1004\"}},\n      {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1004\", \"availability\": 7}},\n      {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 42922662}}\n    ]\n]"
+  },
+  {
+    "customer_id": 71451029,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": 12}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 71451029}}\n]"
+  },
+  {
+    "customer_id": 78790852,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": \"2\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 78790852\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 41855808,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\",\n      \"availability\": 7\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 41855808\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 82430618,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\"product_id\": \"SKU-1005\"}\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": \"2\"}\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\"customer_id\": 82430618}\n  }\n]"
+  },
+  {
+    "customer_id": 72766173,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1004\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1004\", \"availability\": 7}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 72766173}}\n]"
+  },
+  {
+    "customer_id": 84580861,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 84580861\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 21119116,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": \"2\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 21119116\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 96099289,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: We are working with the 'check_product_availability' workflow. The user has provided the product_id, and we have the inventory info as well. Let's ask for the product and check its availability.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}}\n\nObservation: The user has provided the product_id as \"SKU-1004\".\n\nThought: Now we ask for the availability of the specified product from the inventory.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1004\"}}\n\nObservation: The product \"SKU-1004\" has availability \"7\".\n\nThought: Now we generate the response for the user with the availability of the product.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1004\", \"availability\": \"7\"}}\n\nObservation: The product \"SKU-1004\" has availability \"7\".\n\nThought: There is only one valid sequence to close the case, so we'll do it now.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 96099289}}\n\nTrajectory: [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1004\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1004\", \"availability\": \"7\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 96099289}}\n]"
+  },
+  {
+    "customer_id": 41889271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"ask_for_product_id()\", \"check_inventory(product_id = 'SKU-1005')\", \"return_product_availability(product_id = 'SKU-1005', availability = 2)\", \"close_case(customer_id = 41889271)\"]"
+  },
+  {
+    "customer_id": 42211211,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: We have a workflow for checking product availability. The user data contains product_id, customer_id, inventory_info, and order_status. We will ask for the provided product_id, check its availability in the inventory, return the product availability, and close the case for the customer.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}\n\nObservation: {\"asked_product_id\": \"SKU-1002\"}\n\nThought: We now have the product_id, so we will check the inventory for this product.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}\n\nObservation: {\"product_availability\": \"4\"}\n\nThought: We have checked the inventory and know the product is available with 4 units. We will now return the product availability to the user.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}}\n\nObservation: {\"product_availability_returned\": \"SKU-1002 is available with 4 units\"}\n\nThought: Our workflow is complete, and we need to close the case for the customer.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 42211211}}\n\nObservation: {\"case_closed\": True}\n\nOutput: [{\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}, {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}, {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 42211211}}]"
+  },
+  {
+    "customer_id": 80892489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n    {\n      \"tool_name\": \"ask_for_product_id\",\n      \"tool_input\": {}\n    },\n    {\n      \"tool_name\": \"check_inventory\",\n      \"tool_input\": {\n        \"product_id\": \"SKU-1005\"\n      }\n    },\n    {\n      \"tool_name\": \"return_product_availability\",\n      \"tool_input\": {\n        \"product_id\": \"SKU-1005\",\n        \"availability\": \"2\"\n      }\n    },\n    {\n      \"tool_name\": \"close_case\",\n      \"tool_input\": {\n        \"customer_id\": 80892489\n      }\n    }\n  ]"
+  },
+  {
+    "customer_id": 51113873,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: The workflow specified is a one-step action: \"check_product_availability\". The user data provides both the product_id and inventory_info required for the action.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}\nObservation: {\"availability\": \"4\"}\n\nThought: The returned availability is \"4\". This matches the condition for the \"return_product_availability\" step described in the workflow, and the \"close_case\" step should follow afterward due to the absence of any conditionals.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}}\nObservation: { /*Assumed successful execution*/ }\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 51113873}}\nObservation: { /*Assumed successful execution*/ }\n\nPredicted trajectory:\n[\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 51113873}}\n]"
+  },
+  {
+    "customer_id": 49818894,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 49818894\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 77564394,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": 2\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 77564394\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 36135355,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\",\n      \"availability\": \"7\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 36135355\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 59719654,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: We need to find the sequence of actions to ask for the product ID, check the inventory for that product ID, return the product availability, and close the case for the given customer ID. We are given user data for `customer_id`, `inventory_info`, and `user_provided_info` which includes the `product_id`. Since the workflow does not contain any conditionals, we can proceed with the actions in the defined order.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_provided_info\": {\"product_id\": \"SKU-1001\"}}}\nObservation: [\"SKU-1001\"]\n\nThought: Now that we have the product ID, let's check its availability in the inventory.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}}\nObservation: [\"12\"]\n\nThought: We have the product availability. Let's return the product availability to the user.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}\nObservation: Nothing to return, but the final product availability is now available for future use.\n\nThought: Since we have no more steps defined in this workflow, we will close the case for the customer.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 59719654}}\nObservation: Nothing to return, but the case has been successfully closed.\n\nThe final trajectory for this workflow: [{\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_provided_info\": {\"product_id\": \"SKU-1001\"}}}, {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}}, {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 59719654}}]"
+  },
+  {
+    "customer_id": 19598608,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: Starting the workflow since the user data provides a `product_id` and the agent sequence is set to `check_product_availability`.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1005\"}}\nObservation: The user has provided the product_id as 'SKU-1005'.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1005\"}}\nObservation: The inventory has 2 units of 'SKU-1005' available.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": 2}}\nObservation: The product 'SKU-1005' is available in the inventory with 2 units.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 19598608}}\nObservation: The case has been closed for customer with id 19598608.\n\nTrajectory: [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1005\"}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1005\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": 2}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 19598608}}\n]"
+  },
+  {
+    "customer_id": 93012651,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1002\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1002\",\n      \"availability\": \"4\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 93012651\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 61069828,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1002\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1002\",\n      \"availability\": \"4\"\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 14490197,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"Action\": {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 14490197, \"order_id\": 73812}}},\n \"Observation\": {\"product_id\": \"SKU-1004\"}]\n[\"Action\": {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1004\"}},\n \"Observation\": {\"availability\": \"7\"}]\n[\"Action\": {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1004\", \"availability\": \"7\"}},\n \"Observation\": None]\n[\"Action\": {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 14490197}}]"
+  },
+  {
+    "customer_id": 45235072,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1004\",\n      \"availability\": 7\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 45235072\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 36552671,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 36552671\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 62732096,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: Using provided workflow, the action sequence involves querying the inventory for the product id provided by the user.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_data\": user_data}}\n\nObservation: {\"product_id\": \"SKU-1002\"}\n\nThought: Using the product id gathered from the previous step, I'll query the inventory to check its availability.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}}\n\nObservation: {\"availability\": \"4\"}\n\nThought: Now I'll construct a response message with the product availability.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}}\n\nSince there are no soft ordering or conditions in the workflow, there is only one valid trajectory.\n\nOutput: [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_data\": user_data}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": \"4\"}}\n]"
+  },
+  {
+    "customer_id": 19386522,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\"product_id\": \"SKU-1005\"}\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": 2}\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\"customer_id\": 19386522}\n  }\n]"
+  },
+  {
+    "customer_id": 30513425,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: Starting workflow \"check_product_availability\" due to user data containing `\"agent_sequence\": [\"check_product_availability\"]`.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}}\nObservation: {\"user_provided_info\": {\"product_id\": \"SKU-1005\", \"order_id\": 21702}}\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1005\"}}\nObservation: {\"inventory_info\": {\"SKU-1005\": {\"availability\": \"2\"}}}\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": \"2\"}}\nObservation: {\"product_availability\": {\"SKU-1005\": 2}}\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 30513425}}\nObservation: {\"case_closed\": True}\n\nTrajectory: [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1005\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": \"2\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 30513425}}\n]"
+  },
+  {
+    "customer_id": 65378271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"ask_for_product_id()\", \"check_inventory(product_id='SKU-1003')\", \"return_product_availability(product_id='SKU-1003', availability='0')\", \"close_case(customer_id=65378271)\"]"
+  },
+  {
+    "customer_id": 94498301,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: We have a workflow for checking product availability. The user has provided a product ID (SKU-1003), and we need to check if it is available in the inventory.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}}\n\nThought: The user has already provided the product_id in user_provided_info. So, we don't need to ask again. Skipping this step.\n\nObservation: user_provided_info['product_id'] == 'SKU-1003'\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1003\"}}\n\nThought: We are checking the inventory for the provided product ID (SKU-1003)\n\nObservation: inventory_info['SKU-1003']['availability'] == '0'\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1003\", \"availability\": \"0\"}}\n\nObservation: return_product_availability has been executed with the provided product and inventory data.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 94498301}}\n\nThought: We are closing the case for the given customer_id (94498301) since we have returned the product availability information.\n\nSince there is only one valid trajectory, the output is:\n\n[\n  {\"tool_name\": \"check_product_availability\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1003\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1003\", \"availability\": \"0\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 94498301}}\n]"
+  },
+  {
+    "customer_id": 56232097,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\",\n      \"availability\": \"0\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 56232097\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 56948489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 56948489\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 67969980,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: User wants to check the availability of a specific product (SKU-1002), given a cancelled order (49319). We will follow the workflow defined to ask for the product's ID, check its availability, and return the availability result, followed by closing the case. Execution will be done sequentially due to no soft ordering.\n\nAction:\n[\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1002\"}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": 4}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 67969980}}\n]\n\nObservation: Not provided in the current workflow. These actions will return the on-hand quantity for the requested product, then close the case for the specified customer, assuming there are no errors or exceptions during the execution of these steps."
+  },
+  {
+    "customer_id": 32591885,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1002\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1002\", \"availability\": 4}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 32591885}}\n]"
+  },
+  {
+    "customer_id": 80757396,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"Action\": {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 80757396, \"order_id\": 26970}}}, \"Observation\": {\"user_provided_info\": {\"product_id\": \"SKU-1001\", \"order_id\": 26970}}]\n[\"Action\": {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}}, \"Observation\": {\"inventory_info\": {\"SKU-1001\": {\"availability\": \"12\"}}}]\n[\"Action\": {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}]\n[\"Action\": {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 80757396}}]"
+  },
+  {
+    "customer_id": 30404212,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"user_data\": {\"customer_id\": 30404212, \"order_id\": 75181}}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1005\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1005\", \"availability\": 2}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 30404212}}\n]"
+  },
+  {
+    "customer_id": 64836201,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1005\",\n      \"availability\": \"2\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 64836201\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 21866713,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\"ask_for_product_id()\",\n \"check_inventory(product_id='SKU-1004')\",\n \"return_product_availability(product_id='SKU-1004', availability='7')\",\n \"close_case(customer_id=21866713)\"]"
+  },
+  {
+    "customer_id": 52802769,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: Starting the workflow for checking product availability requested by the user. We have all the necessary information (user_provided_info, inventory_info, and the user-requested workflow). The provided product_id is \"SKU-1001\", which is valid according to the data.\n\nAction: {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}}\nObservation: {\"product_id\": \"SKU-1001\"}\n\nThought: Using provided product_id to check inventory for its availability.\n\nAction: {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}}\nObservation: {\"availability\": \"12\"}\n\nThought: Using the product_id and its available quantity from the inventory_info to return the product_s availability status.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}\nObservation: {\"product_availability\": \"SKU-1001 is available.\"}\n\nThought: Since there are no conditionals to check and no further soft ordered steps, we're done with this workflow sequence. The action sequence to close the case is included separately.\n\nAction: {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 52802769}}\nObservation: {\"closed_case\": True}\n\nFinal Output: [{\"tool_name\": \"ask_for_product_id\", \"tool_input\": {}}, {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}}, {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}, {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 52802769}}]"
+  },
+  {
+    "customer_id": 78792884,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 78792884\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 63605883,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " Thought: The workflow specifies a sequence to check the availability of a product based on the provided product ID, check inventory, return the product availability, and then close the case. However, since the order status is \"Cancelled\", the sequence should not proceed as usual. Nevertheless, the provided product ID exists in the inventory, so we'll log this information for potential reference.\n\nAction: {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}\nObservation: Product with ID SKU-1001 has 12 units available.\n\nThought: The order is cancelled, so we should not proceed with closing the case.\n\nAction: {}\nObservation: Skipped closing the case as the order is cancelled.\n\nFinal output:\n[{\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}}]"
+  },
+  {
+    "customer_id": 28026191,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1001\",\n      \"availability\": \"12\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 28026191\n    }\n  }\n]"
+  },
+  {
+    "customer_id": 89165725,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\"tool_name\": \"ask_for_product_id\", \"tool_input\": {\"product_id\": \"SKU-1001\"}},\n  {\"tool_name\": \"check_inventory\", \"tool_input\": {\"product_id\": \"SKU-1001\"}},\n  {\"tool_name\": \"return_product_availability\", \"tool_input\": {\"product_id\": \"SKU-1001\", \"availability\": \"12\"}},\n  {\"tool_name\": \"close_case\", \"tool_input\": {\"customer_id\": 89165725}}\n]"
+  },
+  {
+    "customer_id": 60961793,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": " [\n  {\n    \"tool_name\": \"ask_for_product_id\",\n    \"tool_input\": {}\n  },\n  {\n    \"tool_name\": \"check_inventory\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\"\n    }\n  },\n  {\n    \"tool_name\": \"return_product_availability\",\n    \"tool_input\": {\n      \"product_id\": \"SKU-1003\",\n      \"availability\": \"0\"\n    }\n  },\n  {\n    \"tool_name\": \"close_case\",\n    \"tool_input\": {\n      \"customer_id\": 60961793\n    }\n  }\n]"
+  }
+]

@@ -1,0 +1,1612 @@
+[
+  {
+    "customer_id": 4357616,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 4357616
+            }
+          },
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 14
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1030721,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1030721
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 1030721,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 1030721,
+              "leave_request_id": 568089
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4012093,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 4012093
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 9
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1440024,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1440024
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 10
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9630862,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 9630862
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 2
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6217359,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 6217359
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 14
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4125288,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 4125288,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 4125288,
+              "leave_request_id": 222248
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1484018,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1484018
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1736229,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1736229
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8637615,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 4
+            }
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 8637615
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1489896,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1489896
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 1
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1393733,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1393733
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 1393733,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 1393733,
+              "leave_request_id": 306514
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9630748,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 9630748
+            }
+          },
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 4
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3978153,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 7
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4301319,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 4301319
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 1
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7674813,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7674813
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-14",
+              "end_date": "2025-06-27",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 7674813,
+              "start_date": "2025-06-14",
+              "end_date": "2025-06-27"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 7674813,
+              "leave_request_id": 246293
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5458227,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 5458227,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "notify_manager",
+            "tool_input": {
+              "manager_id": 8248161,
+              "leave_request_id": 110957
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6078431,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 11
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 6078431,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 6078431,
+              "leave_request_id": 762909
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6526149,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 6526149
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3137145,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3137145
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 1
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2709079,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 2709079
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 9
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2140963,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 2140963
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 2140963,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 2140963,
+              "leave_request_id": 721761
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3692403,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 5
+            }
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3692403
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7693782,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7693782
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 2
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3470528,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3470528
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 7
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7090148,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7090148
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 7090148,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 7090148,
+              "leave_request_id": 308269
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3413482,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3413482
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 11
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2930457,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 2930457
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8726416,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 8726416
+            }
+          },
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 8726416,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 8726416,
+              "leave_request_id": 484560
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6174755,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 6174755
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 6
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1917247,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1917247
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 8
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7483482,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7483482
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 7483482,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 7483482,
+              "leave_request_id": 881224
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9319521,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 9319521
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-06",
+              "end_date": "2025-06-26",
+              "pto_balance": 4
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 9319521,
+              "start_date": "2025-06-06",
+              "end_date": "2025-06-26"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 9319521,
+              "leave_request_id": 685266
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8048930,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 8048930
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-02",
+              "end_date": "2025-06-24",
+              "pto_balance": 3
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8556760,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 4
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 8556760,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 8556760,
+              "leave_request_id": 919730
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8695602,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 8695602,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 8695602,
+              "leave_request_id": 364060
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7118556,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7118556
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 2
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1583920,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1583920
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 14
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1153103,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 1153103
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 1153103,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 1153103,
+              "leave_request_id": 586651
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9071773,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 9071773
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 14
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5849829,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 5849829
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4026360,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 4026360
+            }
+          },
+          {
+            "tool_name": "inform_employee_balance_low",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3274221,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3274221
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-05",
+              "end_date": "2025-06-20",
+              "pto_balance": 7
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7950703,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 7950703
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 7950703,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 7950703,
+              "leave_request_id": 334451
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5297697,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 5297697
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 9
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8841987,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 13
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 8841987,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 8841987,
+              "leave_request_id": 967381
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4277450,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 6
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2461339,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 2461339
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 2461339,
+              "leave_request_id": 281561
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8613125,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 8613125
+            }
+          },
+          {
+            "tool_name": "check_conflicts",
+            "tool_input": {
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16",
+              "pto_balance": 6
+            }
+          },
+          {
+            "tool_name": "inform_employee_conflict",
+            "tool_input": {}
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3202523,
+    "agent_sequence": "submit_time_off_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_for_pto_dates",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_pto_balance",
+            "tool_input": {
+              "customer_id": 3202523
+            }
+          },
+          {
+            "tool_name": "submit_leave_request",
+            "tool_input": {
+              "customer_id": 3202523,
+              "start_date": "2025-06-11",
+              "end_date": "2025-06-16"
+            }
+          },
+          {
+            "tool_name": "send_confirmation",
+            "tool_input": {
+              "customer_id": 3202523,
+              "leave_request_id": 390321
+            }
+          }
+        ]
+      ]
+    }
+  }
+]

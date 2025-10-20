@@ -1,0 +1,4599 @@
+[
+  {
+    "customer_id": 15948603,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 93802
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 93802
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 92413445,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 97707
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 97707
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 48326557,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 38998
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 38998
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 36813324,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 79199
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 79199
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 23765093,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 11535
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 11535
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 35588858,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 28818
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 28818
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 84225198,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 40894
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 40894
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 28622982,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 42097
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 42097
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 95479331,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 46268
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 46268
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 29303983,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 82307
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 82307
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 49565179,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 60667
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 60667
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 37705667,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 63920
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 63920
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 94108685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 27931
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 27931
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 57799134,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 53437
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 53437
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 90996250,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 31311
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 31311
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 22828757,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 77215
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 77215
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 75520232,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 43470
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 43470
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 98840685,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 88248
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Pending"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 88248
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 26637382,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 71804
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 71804
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 52420693,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 93450
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 93450
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 88604705,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 90019
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 90019
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 74144644,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 12380
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 12380
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 33926976,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 79687
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Pending"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 79687
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 48224946,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 86258
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 86258
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 39765747,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 91893
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 91893
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 77793761,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 33608
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Pending"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 33608
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 76749825,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 48873
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 48873
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 58902074,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 87942
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 87942
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 73279697,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 13717
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 13717
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 52172519,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 23564
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 23564
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 31854763,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 81492
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 81492
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 52404202,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 19698
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 19698
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 87110504,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 69305495,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 21780
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 21780
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 70827261,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 39687
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 39687
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 47435208,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 34920
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 34920
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 69956438,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 74621
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 74621
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 91794475,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 73079
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 73079
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 28992768,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 63373
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 63373
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 22853948,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 59104
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 59104
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 51633736,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 60160
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 60160
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 31196437,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 61221
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 61221
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 89287707,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 17056
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 17056
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 47018908,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 55915
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 55915
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 63469435,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 12138
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 12138
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 61214540,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 77359
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Shipped"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 77359
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 17172311,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 17008
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Delivered"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 17008
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 49898862,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 64069
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Cancelled"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 64069
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 30021278,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 56940
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 56940
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 64536900,
+    "agent_sequence": [
+      "check_order_status"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "get_order_status",
+          "tool_input": {
+            "order_id": 67006
+          }
+        },
+        {
+          "tool_name": "return_order_status",
+          "tool_input": {
+            "order_status": "Processing"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "order_id": 67006
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 33367410,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 33452442,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 83508
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 83508
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 33452442
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 76275428,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 90920
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 90920
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 76275428
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 32115284,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 70203
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 70203
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 32115284
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 76832656,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 89805
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 89805
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 76832656
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 56299269,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 72568
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 72568
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 56299269
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 48526429,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 70979
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 70979
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 48526429
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 99246842,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 78686
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 78686
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 99246842
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 85678999,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 95493
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 95493
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 85678999
+          }
+        }
+      ],
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 95493
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 95493
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 85678999
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 61395738,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 51290
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 51290
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 61395738
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 33230267,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 44997
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 44997
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 33230267
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 58965883,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 37300425,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 90652
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 90652
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 37300425
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 20972787,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 56919
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 56919
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 20972787
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 77056728,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 89090
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 89090
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 77056728
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 83796502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 77679
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 77679
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 83796502
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 87007191,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 97277
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 97277
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 87007191
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 76304340,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 73325
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 73325
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 76304340
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 61610111,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 84093
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 84093
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 61610111
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 62474439,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 34118
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 34118
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 62474439
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 49673190,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 22407
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 22407
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 49673190
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 68189808,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 85939
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 85939
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 68189808
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 90390753,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 27862
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 27862
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 90390753
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 89946014,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 98530675,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 95690
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 95690
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 98530675
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 47744824,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 30781
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 30781
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 47744824
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 59200569,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 83435137,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 58555
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 58555
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 83435137
+          }
+        }
+      ],
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 58555
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 58555
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 83435137
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 76761540,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 82853306,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 55423
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 55423
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 82853306
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 92890935,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 99255
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 99255
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 92890935
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 22916189,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 41824
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 41824
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 22916189
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 11047456,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 61353
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 61353
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 11047456
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 94060698,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 67275829,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 75031007,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      {
+        "tool_name": "ask_for_order_id",
+        "tool_input": {}
+      },
+      {
+        "tool_name": "check_order_exists",
+        "tool_input": {
+          "order_id": 63559
+        }
+      },
+      {
+        "tool_name": "escalate_to_support",
+        "tool_input": {
+          "order_id": 63559
+        }
+      },
+      {
+        "tool_name": "send_email_receipt",
+        "tool_input": {
+          "order_id": 63559
+        }
+      },
+      {
+        "tool_name": "complete_case",
+        "tool_input": {
+          "customer_id": 75031007
+        }
+      }
+    ]
+  },
+  {
+    "customer_id": 92981075,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 80157502,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 75328
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 75328
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 80157502
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 73647734,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 26853395,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 60727
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 60727
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 26853395
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 68857487,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 24906521,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 59264
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 59264
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 24906521
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 26843682,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 72714
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 72714
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 26843682
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 23232360,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 83269
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 83269
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 23232360
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 63934495,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 88176
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 88176
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 63934495
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 20844985,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 70353524,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 85211
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 85211
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 70353524
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 50752921,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      "incorrect_output_format_returned"
+    ]
+  },
+  {
+    "customer_id": 48791892,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 44204
+          }
+        },
+        {
+          "tool_name": "send_email_receipt",
+          "tool_input": {
+            "order_id": 44204
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 48791892
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 22944978,
+    "agent_sequence": [
+      "resend_email_receipt"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_order_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_order_exists",
+          "tool_input": {
+            "order_id": 85448
+          }
+        },
+        {
+          "tool_name": "escalate_to_support",
+          "tool_input": {
+            "order_id": 85448
+          }
+        },
+        {
+          "tool_name": "complete_case",
+          "tool_input": {
+            "customer_id": 22944978
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 59333511,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 59333511
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 93235225,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1003"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1003",
+            "availability": "0"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 93235225
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 80410935,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 80410935
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 92377260,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 92377260
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 99724063,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 99724063
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 22229627,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 22229627
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 71761366,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 71761366
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 43774658,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 43774658
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 42922662,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 42922662
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 71451029,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 71451029
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 78790852,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 78790852
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 41855808,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 41855808
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 82430618,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 82430618
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 72766173,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 72766173
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 84580861,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 84580861
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 21119116,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 21119116
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 96099289,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 96099289
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 41889271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 41889271
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 42211211,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 42211211
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 80892489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 80892489
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 51113873,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 51113873
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 49818894,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 49818894
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 77564394,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 77564394
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 36135355,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 36135355
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 59719654,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 59719654
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 19598608,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 19598608
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 93012651,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 93012651
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 61069828,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 61069828
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 14490197,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 14490197
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 45235072,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 45235072
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 36552671,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 36552671
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 62732096,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 62732096
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 19386522,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 19386522
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 30513425,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 30513425
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 65378271,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1003"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1003",
+            "availability": "0"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 65378271
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 94498301,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1003"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1003",
+            "availability": "0"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 94498301
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 56232097,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1003"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1003",
+            "availability": "0"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 56232097
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 56948489,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 56948489
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 67969980,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 67969980
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 32591885,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1002"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1002",
+            "availability": "4"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 32591885
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 80757396,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 80757396
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 30404212,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 30404212
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 64836201,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1005"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1005",
+            "availability": "2"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 64836201
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 21866713,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1004"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1004",
+            "availability": "7"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 21866713
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 52802769,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 52802769
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 78792884,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 78792884
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 63605883,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 63605883
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 28026191,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 28026191
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 89165725,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1001"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1001",
+            "availability": "12"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 89165725
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "customer_id": 60961793,
+    "agent_sequence": [
+      "check_product_availability"
+    ],
+    "trajectory": [
+      [
+        {
+          "tool_name": "ask_for_product_id",
+          "tool_input": {}
+        },
+        {
+          "tool_name": "check_inventory",
+          "tool_input": {
+            "product_id": "SKU-1003"
+          }
+        },
+        {
+          "tool_name": "return_product_availability",
+          "tool_input": {
+            "product_id": "SKU-1003",
+            "availability": "0"
+          }
+        },
+        {
+          "tool_name": "close_case",
+          "tool_input": {
+            "customer_id": 60961793
+          }
+        }
+      ]
+    ]
+  }
+]

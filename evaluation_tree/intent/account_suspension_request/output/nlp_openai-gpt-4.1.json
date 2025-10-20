@@ -1,0 +1,1567 @@
+[
+  {
+    "customer_id": 3389425,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3389425
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 3389425,
+              "type": "permanent",
+              "reason": "Security Concern"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1612328,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1612328
+            }
+          },
+          {
+            "tool_name": "ask_reactivation_date",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 1612328
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6025114,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 6025114
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 6025114
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8073343,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 8073343
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 8073343,
+              "type": "temporary",
+              "reason": "Extended Vacation",
+              "reactivation_date": "2025-06-11"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1852751,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1852751
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1852751,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-06-15"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 1852751
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5751791,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 5751791
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 5751791,
+              "type": "permanent",
+              "reason": "Security Concern"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2782595,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 2782595
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 2782595
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7314593,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_reactivation_date",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 7314593,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-05-20"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5935138,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 5935138
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 5935138
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7327494,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 7327494
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 7327494,
+              "type": "permanent",
+              "reason": "Leave of Absence"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4391661,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4391661
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4391661,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-06-01"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3093609,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3093609
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 3093609,
+              "type": "permanent",
+              "reason": "Leave of Absence"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4482109,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4482109
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4482109,
+              "type": "permanent",
+              "reason": "Leave of Absence"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 4482109
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4370860,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4370860
+            }
+          },
+          {
+            "tool_name": "ask_reactivation_date",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4370860,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-05-20"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2279392,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 2279392
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 2279392,
+              "type": "permanent",
+              "reason": "Account Compromise"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9113821,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 9113821
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 9113821
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8216436,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 8216436,
+              "type": "permanent",
+              "reason": "Extended Vacation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 8216436
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1251821,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1251821
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1251821,
+              "type": "temporary",
+              "reason": "Policy Violation",
+              "reactivation_date": "2025-06-14"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7594091,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 7594091
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 7594091,
+              "type": "permanent",
+              "reason": "Extended Vacation"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3638913,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3638913
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 3638913,
+              "type": "permanent",
+              "reason": "Account Compromise",
+              "reactivation_date": "2025-06-08"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2843972,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 2843972
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 2843972,
+              "type": "permanent",
+              "reason": "Policy Violation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 2843972
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9799966,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 9799966
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 9799966
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7555518,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 7555518
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 7555518
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 6018964,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 6018964
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 6018964
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1423266,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1423266
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1423266,
+              "type": "temporary",
+              "reason": "Security Concern",
+              "reactivation_date": "2025-06-11"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5473068,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 5473068
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 5473068,
+              "type": "permanent",
+              "reason": "Security Concern"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 5473068
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7051343,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 7051343
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 7051343,
+              "type": "temporary",
+              "reason": "Security Concern",
+              "reactivation_date": "2025-06-08"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3318794,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3318794
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 3318794,
+              "type": "permanent",
+              "reason": "Policy Violation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 3318794
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1316550,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1316550
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1316550,
+              "type": "permanent",
+              "reason": "Leave of Absence"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8955955,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 8955955
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 8955955,
+              "type": "temporary",
+              "reason": "Security Concern",
+              "reactivation_date": "2025-06-11"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1548251,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1548251
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1548251,
+              "type": "permanent",
+              "reason": "Security Concern"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4723435,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4723435
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4723435,
+              "type": "permanent",
+              "reason": "Security Concern"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1543756,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1543756
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 1543756
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1681313,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1681313
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 1681313
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2350833,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 2350833
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 2350833
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5583597,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 5583597
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 5583597
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4120231,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4120231
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4120231,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-06-13"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1357474,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1357474,
+              "type": "permanent",
+              "reason": "Extended Vacation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 1357474
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 9842288,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 9842288
+            }
+          },
+          {
+            "tool_name": "ask_reactivation_date",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 9842288,
+              "type": "temporary",
+              "reason": "Policy Violation",
+              "reactivation_date": "2025-06-03"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 9842288
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2729817,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 2729817
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 2729817,
+              "type": "permanent",
+              "reason": "Account Compromise"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3305569,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3305569
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 3305569
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4449905,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4449905
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4449905,
+              "type": "temporary",
+              "reason": "Leave of Absence",
+              "reactivation_date": "2025-06-06"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4655109,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4655109
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 4655109,
+              "type": "permanent",
+              "reason": "Policy Violation"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 5681458,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 5681458
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 5681458
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 1462056,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 1462056
+            }
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 1462056,
+              "type": "permanent",
+              "reason": "Policy Violation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 1462056
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 3854061,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 3854061
+            }
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 3854061,
+              "type": "permanent",
+              "reason": "Account Compromise"
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 7624919,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 7624919
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 7624919
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 4242751,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "get_user_status",
+            "tool_input": {
+              "customer_id": 4242751
+            }
+          },
+          {
+            "tool_name": "notify_already_suspended",
+            "tool_input": {
+              "customer_id": 4242751
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 2044418,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 2044418,
+              "type": "permanent",
+              "reason": "Policy Violation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 2044418
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "customer_id": 8011629,
+    "agent_sequence": "account_suspension_request",
+    "trajectories": {
+      "google": [
+        [
+          {
+            "tool_name": "ask_suspension_reason",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "ask_suspension_type",
+            "tool_input": {}
+          },
+          {
+            "tool_name": "suspend_account",
+            "tool_input": {
+              "customer_id": 8011629,
+              "type": "permanent",
+              "reason": "Extended Vacation"
+            }
+          },
+          {
+            "tool_name": "send_suspension_confirmation",
+            "tool_input": {
+              "customer_id": 8011629
+            }
+          }
+        ]
+      ]
+    }
+  }
+]
